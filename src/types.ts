@@ -5,8 +5,8 @@
  *
  *   public/scenes/<sceneId>/
  *     meta.json   – Pflicht: beschreibt das Bild und alle Overlays (Annotationen)
+ *                  inklusive der Geschichte (story) je Zone/Objekt
  *     <bild>      – Pflicht: das Szenenbild (z.B. scene.png)
- *     story.json  – optional: eine Geschichte zu der Szene (wird später generiert)
  *     task.json   – optional: Aufgaben/Suchspiel (wird später generiert)
  */
 
