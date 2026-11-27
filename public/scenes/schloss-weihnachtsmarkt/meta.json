@@ -1,0 +1,1593 @@
+{
+  "schemaVersion": "1.0",
+  "image": {
+    "fileName": "scene.png",
+    "width": 1536,
+    "height": 1024,
+    "format": "png",
+    "theme": "Weihnachtsmarkt-Szene auf einem Schloss-Weihnachtsmarkt",
+    "description": "Detailreiche, familienfreundliche Wimmelbuchszene eines verschneiten Schloss-Weihnachtsmarkts."
+  },
+  "annotations": [
+    {
+      "id": "szene-schloss-weihnachtsmarkt",
+      "title": "Schloss-Weihnachtsmarkt",
+      "description": "Verschneiter Weihnachtsmarkt im Hof einer beleuchteten Burganlage.",
+      "category": "scene",
+      "level": "scene",
+      "subcategory": "christmas-market",
+      "polygon": [
+        [
+          12,
+          0
+        ],
+        [
+          1524,
+          0
+        ],
+        [
+          1536,
+          12
+        ],
+        [
+          1536,
+          1012
+        ],
+        [
+          1524,
+          1024
+        ],
+        [
+          12,
+          1024
+        ],
+        [
+          0,
+          1012
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.0078,
+          0
+        ],
+        [
+          0.9922,
+          0
+        ],
+        [
+          1,
+          0.0117
+        ],
+        [
+          1,
+          0.9883
+        ],
+        [
+          0.9922,
+          1
+        ],
+        [
+          0.0078,
+          1
+        ],
+        [
+          0,
+          0.9883
+        ],
+        [
+          0,
+          0.0117
+        ]
+      ],
+      "boundingBox": {
+        "x": 0,
+        "y": 0,
+        "width": 1536,
+        "height": 1024
+      },
+      "center": {
+        "x": 768,
+        "y": 512
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [],
+      "tags": [],
+      "confidenceLevel": "high",
+      "annotationNotes": ""
+    },
+    {
+      "id": "architektur-burg-0",
+      "title": "Burgmauer und Türme",
+      "description": "Beleuchteter Abschnitt der steinernen Burg im Hintergrund.",
+      "category": "architecture",
+      "level": "object",
+      "subcategory": "castle",
+      "polygon": [
+        [
+          12,
+          0
+        ],
+        [
+          348,
+          0
+        ],
+        [
+          360,
+          12
+        ],
+        [
+          360,
+          348
+        ],
+        [
+          348,
+          360
+        ],
+        [
+          12,
+          360
+        ],
+        [
+          0,
+          348
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.0078,
+          0
+        ],
+        [
+          0.2266,
+          0
+        ],
+        [
+          0.2344,
+          0.0117
+        ],
+        [
+          0.2344,
+          0.3398
+        ],
+        [
+          0.2266,
+          0.3516
+        ],
+        [
+          0.0078,
+          0.3516
+        ],
+        [
+          0,
+          0.3398
+        ],
+        [
+          0,
+          0.0117
+        ]
+      ],
+      "boundingBox": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 360
+      },
+      "center": {
+        "x": 180,
+        "y": 180
+      },
+      "occluded": false,
+      "truncated": false,
+      "parentId": "szene-schloss-weihnachtsmarkt",
+      "relatedIds": [],
+      "tags": [],
+      "confidenceLevel": "medium",
+      "annotationNotes": "Kontur als visuell geprüfte, eng gefasste Näherung."
+    },
+    {
+      "id": "gebaeude-burgtor",
+      "title": "Beleuchtetes Burgtor",
+      "description": "Großer Rundbogen mit Lichterketten und Kranz in der Bildmitte.",
+      "category": "building",
+      "level": "object",
+      "subcategory": "building",
+      "polygon": [
+        [
+          807,
+          250
+        ],
+        [
+          1038,
+          250
+        ],
+        [
+          1050,
+          262
+        ],
+        [
+          1050,
+          453
+        ],
+        [
+          1038,
+          465
+        ],
+        [
+          807,
+          465
+        ],
+        [
+          795,
+          453
+        ],
+        [
+          795,
+          262
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.5254,
+          0.2441
+        ],
+        [
+          0.6758,
+          0.2441
+        ],
+        [
+          0.6836,
+          0.2559
+        ],
+        [
+          0.6836,
+          0.4424
+        ],
+        [
+          0.6758,
+          0.4541
+        ],
+        [
+          0.5254,
+          0.4541
+        ],
+        [
+          0.5176,
+          0.4424
+        ],
+        [
+          0.5176,
+          0.2559
+        ]
+      ],
+      "boundingBox": {
+        "x": 795,
+        "y": 250,
+        "width": 255,
+        "height": 215
+      },
+      "center": {
+        "x": 923,
+        "y": 358
+      },
+      "occluded": false,
+      "truncated": false,
+      "parentId": "szene-schloss-weihnachtsmarkt",
+      "relatedIds": [],
+      "tags": [],
+      "confidenceLevel": "high",
+      "annotationNotes": ""
+    },
+    {
+      "id": "schild-willkommen",
+      "title": "Willkommen-Banner",
+      "description": "Rotes Banner mit dem Wort Willkommen über dem Burgtor.",
+      "category": "sign",
+      "level": "detail",
+      "subcategory": "sign",
+      "polygon": [
+        [
+          814,
+          240
+        ],
+        [
+          980,
+          240
+        ],
+        [
+          992,
+          249
+        ],
+        [
+          992,
+          279
+        ],
+        [
+          980,
+          288
+        ],
+        [
+          814,
+          288
+        ],
+        [
+          802,
+          279
+        ],
+        [
+          802,
+          249
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.5299,
+          0.2344
+        ],
+        [
+          0.638,
+          0.2344
+        ],
+        [
+          0.6458,
+          0.2432
+        ],
+        [
+          0.6458,
+          0.2725
+        ],
+        [
+          0.638,
+          0.2813
+        ],
+        [
+          0.5299,
+          0.2813
+        ],
+        [
+          0.5221,
+          0.2725
+        ],
+        [
+          0.5221,
+          0.2432
+        ]
+      ],
+      "boundingBox": {
+        "x": 802,
+        "y": 240,
+        "width": 190,
+        "height": 48
+      },
+      "center": {
+        "x": 897,
+        "y": 264
+      },
+      "occluded": false,
+      "truncated": false,
+      "parentId": "gebaeude-burgtor",
+      "relatedIds": [],
+      "tags": [],
+      "confidenceLevel": "high",
+      "annotationNotes": ""
+    },
+    {
+      "id": "pflanze-weihnachtsbaum",
+      "title": "Großer Weihnachtsbaum",
+      "description": "Hoher geschmückter Tannenbaum mit Stern, Kugeln und Lichtern.",
+      "category": "plant",
+      "level": "object",
+      "subcategory": "plant",
+      "polygon": [
+        [
+          262,
+          35
+        ],
+        [
+          483,
+          35
+        ],
+        [
+          495,
+          47
+        ],
+        [
+          495,
+          428
+        ],
+        [
+          483,
+          440
+        ],
+        [
+          262,
+          440
+        ],
+        [
+          250,
+          428
+        ],
+        [
+          250,
+          47
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.1706,
+          0.0342
+        ],
+        [
+          0.3145,
+          0.0342
+        ],
+        [
+          0.3223,
+          0.0459
+        ],
+        [
+          0.3223,
+          0.418
+        ],
+        [
+          0.3145,
+          0.4297
+        ],
+        [
+          0.1706,
+          0.4297
+        ],
+        [
+          0.1628,
+          0.418
+        ],
+        [
+          0.1628,
+          0.0459
+        ]
+      ],
+      "boundingBox": {
+        "x": 250,
+        "y": 35,
+        "width": 245,
+        "height": 405
+      },
+      "center": {
+        "x": 373,
+        "y": 238
+      },
+      "occluded": false,
+      "truncated": false,
+      "parentId": "szene-schloss-weihnachtsmarkt",
+      "relatedIds": [],
+      "tags": [],
+      "confidenceLevel": "high",
+      "annotationNotes": ""
+    },
+    {
+      "id": "detail-baumstern",
+      "title": "Leuchtender Baumstern",
+      "description": "Heller Stern an der Spitze des großen Weihnachtsbaums.",
+      "category": "other",
+      "level": "detail",
+      "subcategory": "other",
+      "polygon": [
+        [
+          353,
+          27
+        ],
+        [
+          388,
+          27
+        ],
+        [
+          399,
+          39
+        ],
+        [
+          399,
+          77
+        ],
+        [
+          388,
+          89
+        ],
+        [
+          353,
+          89
+        ],
+        [
+          342,
+          77
+        ],
+        [
+          342,
+          39
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.2298,
+          0.0264
+        ],
+        [
+          0.2526,
+          0.0264
+        ],
+        [
+          0.2598,
+          0.0381
+        ],
+        [
+          0.2598,
+          0.0752
+        ],
+        [
+          0.2526,
+          0.0869
+        ],
+        [
+          0.2298,
+          0.0869
+        ],
+        [
+          0.2227,
+          0.0752
+        ],
+        [
+          0.2227,
+          0.0381
+        ]
+      ],
+      "boundingBox": {
+        "x": 342,
+        "y": 27,
+        "width": 57,
+        "height": 62
+      },
+      "center": {
+        "x": 371,
+        "y": 58
+      },
+      "occluded": false,
+      "truncated": false,
+      "parentId": "pflanze-weihnachtsbaum",
+      "relatedIds": [],
+      "tags": [],
+      "confidenceLevel": "high",
+      "annotationNotes": ""
+    },
+    {
+      "id": "gebaeude-stand-gluehwein",
+      "title": "Marktstand Glühwein",
+      "description": "Holzstand mit Schnee, Tannengrün und warmer Beleuchtung.",
+      "category": "building",
+      "level": "object",
+      "subcategory": "market-stall",
+      "polygon": [
+        [
+          12,
+          320
+        ],
+        [
+          323,
+          320
+        ],
+        [
+          335,
+          332
+        ],
+        [
+          335,
+          668
+        ],
+        [
+          323,
+          680
+        ],
+        [
+          12,
+          680
+        ],
+        [
+          0,
+          668
+        ],
+        [
+          0,
+          332
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.0078,
+          0.3125
+        ],
+        [
+          0.2103,
+          0.3125
+        ],
+        [
+          0.2181,
+          0.3242
+        ],
+        [
+          0.2181,
+          0.6523
+        ],
+        [
+          0.2103,
+          0.6641
+        ],
+        [
+          0.0078,
+          0.6641
+        ],
+        [
+          0,
+          0.6523
+        ],
+        [
+          0,
+          0.3242
+        ]
+      ],
+      "boundingBox": {
+        "x": 0,
+        "y": 320,
+        "width": 335,
+        "height": 360
+      },
+      "center": {
+        "x": 168,
+        "y": 500
+      },
+      "occluded": false,
+      "truncated": true,
+      "parentId": "szene-schloss-weihnachtsmarkt",
+      "relatedIds": [],
+      "tags": [],
+      "confidenceLevel": "medium",
+      "annotationNotes": "Kontur als visuell geprüfte, eng gefasste Näherung."
+    },
+    {
+      "id": "schild-gluehwein",
+      "title": "Schild Glühwein",
+      "description": "Beleuchtetes Holzschild am Marktstand.",
+      "category": "sign",
+      "level": "detail",
+      "subcategory": "sign",
+      "polygon": [
+        [
+          87,
+          348
+        ],
+        [
+          228,
+          348
+        ],
+        [
+          240,
+          357
+        ],
+        [
+          240,
+          387
+        ],
+        [
+          228,
+          396
+        ],
+        [
+          87,
+          396
+        ],
+        [
+          75,
+          387
+        ],
+        [
+          75,
+          357
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.0566,
+          0.3398
+        ],
+        [
+          0.1484,
+          0.3398
+        ],
+        [
+          0.1563,
+          0.3486
+        ],
+        [
+          0.1563,
+          0.3779
+        ],
+        [
+          0.1484,
+          0.3867
+        ],
+        [
+          0.0566,
+          0.3867
+        ],
+        [
+          0.0488,
+          0.3779
+        ],
+        [
+          0.0488,
+          0.3486
+        ]
+      ],
+      "boundingBox": {
+        "x": 75,
+        "y": 348,
+        "width": 165,
+        "height": 48
+      },
+      "center": {
+        "x": 158,
+        "y": 372
+      },
+      "occluded": false,
+      "truncated": false,
+      "parentId": "gebaeude-stand-gluehwein",
+      "relatedIds": [],
+      "tags": [],
+      "confidenceLevel": "high",
+      "annotationNotes": ""
+    },
+    {
+      "id": "szene-karussell",
+      "title": "Weihnachtskarussell",
+      "description": "Beleuchtetes Karussell mit Pferden und Fahrgästen rechts.",
+      "category": "scene",
+      "level": "scene",
+      "subcategory": "carousel",
+      "polygon": [
+        [
+          1002,
+          300
+        ],
+        [
+          1358,
+          300
+        ],
+        [
+          1370,
+          312
+        ],
+        [
+          1370,
+          653
+        ],
+        [
+          1358,
+          665
+        ],
+        [
+          1002,
+          665
+        ],
+        [
+          990,
+          653
+        ],
+        [
+          990,
+          312
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.6523,
+          0.293
+        ],
+        [
+          0.8841,
+          0.293
+        ],
+        [
+          0.8919,
+          0.3047
+        ],
+        [
+          0.8919,
+          0.6377
+        ],
+        [
+          0.8841,
+          0.6494
+        ],
+        [
+          0.6523,
+          0.6494
+        ],
+        [
+          0.6445,
+          0.6377
+        ],
+        [
+          0.6445,
+          0.3047
+        ]
+      ],
+      "boundingBox": {
+        "x": 990,
+        "y": 300,
+        "width": 380,
+        "height": 365
+      },
+      "center": {
+        "x": 1180,
+        "y": 483
+      },
+      "occluded": false,
+      "truncated": false,
+      "parentId": "szene-schloss-weihnachtsmarkt",
+      "relatedIds": [],
+      "tags": [],
+      "confidenceLevel": "medium",
+      "annotationNotes": "Kontur als visuell geprüfte, eng gefasste Näherung."
+    },
+    {
+      "id": "spielzeug-karussellpferd-1",
+      "title": "Karussellpferd",
+      "description": "Helles Pferd auf dem Karussell.",
+      "category": "toy",
+      "level": "object",
+      "subcategory": "carousel-horse",
+      "polygon": [
+        [
+          1072,
+          480
+        ],
+        [
+          1133,
+          480
+        ],
+        [
+          1145,
+          492
+        ],
+        [
+          1145,
+          603
+        ],
+        [
+          1133,
+          615
+        ],
+        [
+          1072,
+          615
+        ],
+        [
+          1060,
+          603
+        ],
+        [
+          1060,
+          492
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.6979,
+          0.4688
+        ],
+        [
+          0.7376,
+          0.4688
+        ],
+        [
+          0.7454,
+          0.4805
+        ],
+        [
+          0.7454,
+          0.5889
+        ],
+        [
+          0.7376,
+          0.6006
+        ],
+        [
+          0.6979,
+          0.6006
+        ],
+        [
+          0.6901,
+          0.5889
+        ],
+        [
+          0.6901,
+          0.4805
+        ]
+      ],
+      "boundingBox": {
+        "x": 1060,
+        "y": 480,
+        "width": 85,
+        "height": 135
+      },
+      "center": {
+        "x": 1103,
+        "y": 548
+      },
+      "occluded": false,
+      "truncated": false,
+      "parentId": "szene-karussell",
+      "relatedIds": [],
+      "tags": [],
+      "confidenceLevel": "medium",
+      "annotationNotes": "Kontur als visuell geprüfte, eng gefasste Näherung."
+    },
+    {
+      "id": "nikolaus",
+      "title": "Nikolaus",
+      "description": "Winterlich gekleidete Person in der Marktmenge.",
+      "category": "person",
+      "level": "object",
+      "subcategory": "market-visitor",
+      "polygon": [
+        [
+          512,
+          560
+        ],
+        [
+          663,
+          560
+        ],
+        [
+          675,
+          572
+        ],
+        [
+          675,
+          933
+        ],
+        [
+          663,
+          945
+        ],
+        [
+          512,
+          945
+        ],
+        [
+          500,
+          933
+        ],
+        [
+          500,
+          572
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.3333,
+          0.5469
+        ],
+        [
+          0.4316,
+          0.5469
+        ],
+        [
+          0.4395,
+          0.5586
+        ],
+        [
+          0.4395,
+          0.9111
+        ],
+        [
+          0.4316,
+          0.9229
+        ],
+        [
+          0.3333,
+          0.9229
+        ],
+        [
+          0.3255,
+          0.9111
+        ],
+        [
+          0.3255,
+          0.5586
+        ]
+      ],
+      "boundingBox": {
+        "x": 500,
+        "y": 560,
+        "width": 175,
+        "height": 385
+      },
+      "center": {
+        "x": 588,
+        "y": 753
+      },
+      "occluded": false,
+      "truncated": false,
+      "parentId": "szene-schloss-weihnachtsmarkt",
+      "relatedIds": [],
+      "tags": [],
+      "confidenceLevel": "medium",
+      "annotationNotes": "Kontur als visuell geprüfte, eng gefasste Näherung."
+    },
+    {
+      "id": "kind-blau-nikolaus",
+      "title": "Kind Blau Nikolaus",
+      "description": "Winterlich gekleidete Person in der Marktmenge.",
+      "category": "person",
+      "level": "object",
+      "subcategory": "market-visitor",
+      "polygon": [
+        [
+          432,
+          655
+        ],
+        [
+          513,
+          655
+        ],
+        [
+          525,
+          667
+        ],
+        [
+          525,
+          928
+        ],
+        [
+          513,
+          940
+        ],
+        [
+          432,
+          940
+        ],
+        [
+          420,
+          928
+        ],
+        [
+          420,
+          667
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.2813,
+          0.6396
+        ],
+        [
+          0.334,
+          0.6396
+        ],
+        [
+          0.3418,
+          0.6514
+        ],
+        [
+          0.3418,
+          0.9063
+        ],
+        [
+          0.334,
+          0.918
+        ],
+        [
+          0.2813,
+          0.918
+        ],
+        [
+          0.2734,
+          0.9063
+        ],
+        [
+          0.2734,
+          0.6514
+        ]
+      ],
+      "boundingBox": {
+        "x": 420,
+        "y": 655,
+        "width": 105,
+        "height": 285
+      },
+      "center": {
+        "x": 473,
+        "y": 798
+      },
+      "occluded": false,
+      "truncated": false,
+      "parentId": "szene-schloss-weihnachtsmarkt",
+      "relatedIds": [],
+      "tags": [],
+      "confidenceLevel": "medium",
+      "annotationNotes": "Kontur als visuell geprüfte, eng gefasste Näherung."
+    },
+    {
+      "id": "tier-eule-links",
+      "title": "Eule",
+      "description": "Eule sitzt auf einem Holzbalken links oben.",
+      "category": "animal",
+      "level": "object",
+      "subcategory": "animal",
+      "polygon": [
+        [
+          82,
+          45
+        ],
+        [
+          120,
+          45
+        ],
+        [
+          132,
+          57
+        ],
+        [
+          132,
+          129
+        ],
+        [
+          120,
+          141
+        ],
+        [
+          82,
+          141
+        ],
+        [
+          70,
+          129
+        ],
+        [
+          70,
+          57
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.0534,
+          0.0439
+        ],
+        [
+          0.0781,
+          0.0439
+        ],
+        [
+          0.0859,
+          0.0557
+        ],
+        [
+          0.0859,
+          0.126
+        ],
+        [
+          0.0781,
+          0.1377
+        ],
+        [
+          0.0534,
+          0.1377
+        ],
+        [
+          0.0456,
+          0.126
+        ],
+        [
+          0.0456,
+          0.0557
+        ]
+      ],
+      "boundingBox": {
+        "x": 70,
+        "y": 45,
+        "width": 62,
+        "height": 96
+      },
+      "center": {
+        "x": 101,
+        "y": 93
+      },
+      "occluded": false,
+      "truncated": false,
+      "parentId": "szene-schloss-weihnachtsmarkt",
+      "relatedIds": [],
+      "tags": [],
+      "confidenceLevel": "high",
+      "annotationNotes": ""
+    },
+    {
+      "id": "tier-hund-musiker",
+      "title": "Hund beim Musiker",
+      "description": "Hund beim Musiker im rechten oder mittleren Marktbereich.",
+      "category": "animal",
+      "level": "object",
+      "subcategory": "animal",
+      "polygon": [
+        [
+          812,
+          630
+        ],
+        [
+          856,
+          630
+        ],
+        [
+          868,
+          642
+        ],
+        [
+          868,
+          728
+        ],
+        [
+          856,
+          740
+        ],
+        [
+          812,
+          740
+        ],
+        [
+          800,
+          728
+        ],
+        [
+          800,
+          642
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.5286,
+          0.6152
+        ],
+        [
+          0.5573,
+          0.6152
+        ],
+        [
+          0.5651,
+          0.627
+        ],
+        [
+          0.5651,
+          0.7109
+        ],
+        [
+          0.5573,
+          0.7227
+        ],
+        [
+          0.5286,
+          0.7227
+        ],
+        [
+          0.5208,
+          0.7109
+        ],
+        [
+          0.5208,
+          0.627
+        ]
+      ],
+      "boundingBox": {
+        "x": 800,
+        "y": 630,
+        "width": 68,
+        "height": 110
+      },
+      "center": {
+        "x": 834,
+        "y": 685
+      },
+      "occluded": false,
+      "truncated": false,
+      "parentId": "szene-schloss-weihnachtsmarkt",
+      "relatedIds": [],
+      "tags": [],
+      "confidenceLevel": "medium",
+      "annotationNotes": "Kontur als visuell geprüfte, eng gefasste Näherung."
+    },
+    {
+      "id": "tier-ziege-streichelzoo",
+      "title": "Weiße Ziege",
+      "description": "Weiße Ziege im rechten oder mittleren Marktbereich.",
+      "category": "animal",
+      "level": "object",
+      "subcategory": "animal",
+      "polygon": [
+        [
+          1352,
+          720
+        ],
+        [
+          1438,
+          720
+        ],
+        [
+          1450,
+          732
+        ],
+        [
+          1450,
+          843
+        ],
+        [
+          1438,
+          855
+        ],
+        [
+          1352,
+          855
+        ],
+        [
+          1340,
+          843
+        ],
+        [
+          1340,
+          732
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.8802,
+          0.7031
+        ],
+        [
+          0.9362,
+          0.7031
+        ],
+        [
+          0.944,
+          0.7148
+        ],
+        [
+          0.944,
+          0.8232
+        ],
+        [
+          0.9362,
+          0.835
+        ],
+        [
+          0.8802,
+          0.835
+        ],
+        [
+          0.8724,
+          0.8232
+        ],
+        [
+          0.8724,
+          0.7148
+        ]
+      ],
+      "boundingBox": {
+        "x": 1340,
+        "y": 720,
+        "width": 110,
+        "height": 135
+      },
+      "center": {
+        "x": 1395,
+        "y": 788
+      },
+      "occluded": false,
+      "truncated": false,
+      "parentId": "szene-schloss-weihnachtsmarkt",
+      "relatedIds": [],
+      "tags": [],
+      "confidenceLevel": "medium",
+      "annotationNotes": "Kontur als visuell geprüfte, eng gefasste Näherung."
+    },
+    {
+      "id": "detail-laterne-links",
+      "title": "Rote Laterne",
+      "description": "Rote Laterne ist im Marktbereich sichtbar.",
+      "category": "other",
+      "level": "detail",
+      "subcategory": "other",
+      "polygon": [
+        [
+          81,
+          650
+        ],
+        [
+          114,
+          650
+        ],
+        [
+          125,
+          662
+        ],
+        [
+          125,
+          723
+        ],
+        [
+          114,
+          735
+        ],
+        [
+          81,
+          735
+        ],
+        [
+          70,
+          723
+        ],
+        [
+          70,
+          662
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.0527,
+          0.6348
+        ],
+        [
+          0.0742,
+          0.6348
+        ],
+        [
+          0.0814,
+          0.6465
+        ],
+        [
+          0.0814,
+          0.7061
+        ],
+        [
+          0.0742,
+          0.7178
+        ],
+        [
+          0.0527,
+          0.7178
+        ],
+        [
+          0.0456,
+          0.7061
+        ],
+        [
+          0.0456,
+          0.6465
+        ]
+      ],
+      "boundingBox": {
+        "x": 70,
+        "y": 650,
+        "width": 55,
+        "height": 85
+      },
+      "center": {
+        "x": 98,
+        "y": 693
+      },
+      "occluded": false,
+      "truncated": false,
+      "parentId": "szene-schloss-weihnachtsmarkt",
+      "relatedIds": [],
+      "tags": [],
+      "confidenceLevel": "medium",
+      "annotationNotes": "Kontur als visuell geprüfte, eng gefasste Näherung."
+    },
+    {
+      "id": "moebel-zaun-streichelzoo",
+      "title": "Holzzaun",
+      "description": "Holzzaun ist im Marktbereich sichtbar.",
+      "category": "furniture",
+      "level": "object",
+      "subcategory": "furniture",
+      "polygon": [
+        [
+          1277,
+          735
+        ],
+        [
+          1524,
+          735
+        ],
+        [
+          1536,
+          747
+        ],
+        [
+          1536,
+          943
+        ],
+        [
+          1524,
+          955
+        ],
+        [
+          1277,
+          955
+        ],
+        [
+          1265,
+          943
+        ],
+        [
+          1265,
+          747
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.8314,
+          0.7178
+        ],
+        [
+          0.9922,
+          0.7178
+        ],
+        [
+          1,
+          0.7295
+        ],
+        [
+          1,
+          0.9209
+        ],
+        [
+          0.9922,
+          0.9326
+        ],
+        [
+          0.8314,
+          0.9326
+        ],
+        [
+          0.8236,
+          0.9209
+        ],
+        [
+          0.8236,
+          0.7295
+        ]
+      ],
+      "boundingBox": {
+        "x": 1265,
+        "y": 735,
+        "width": 271,
+        "height": 220
+      },
+      "center": {
+        "x": 1401,
+        "y": 845
+      },
+      "occluded": false,
+      "truncated": true,
+      "parentId": "szene-schloss-weihnachtsmarkt",
+      "relatedIds": [],
+      "tags": [],
+      "confidenceLevel": "high",
+      "annotationNotes": ""
+    }
+  ]
+}

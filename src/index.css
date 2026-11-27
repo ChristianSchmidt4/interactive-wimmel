@@ -1,0 +1,44 @@
+:root {
+  --text: #4a4a4a;
+  --text-h: #2d2d2d;
+  --bg: #FFF8DC;
+  --border: #e0d5c0;
+  --code-bg: #f5f0e0;
+  --accent: #FF8C00;
+  --accent-bg: rgba(255, 140, 0, 0.1);
+  --accent-border: rgba(255, 140, 0, 0.5);
+  --shadow: rgba(0, 0, 0, 0.1) 0 4px 12px;
+
+  --sans: 'Segoe UI', 'Comic Sans MS', system-ui, sans-serif;
+  --heading: 'Segoe UI', 'Comic Sans MS', system-ui, sans-serif;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  width: 100%;
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+body {
+  font-family: var(--sans);
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: var(--heading);
+  color: var(--text-h);
+}
