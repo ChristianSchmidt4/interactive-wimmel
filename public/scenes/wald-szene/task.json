@@ -1,0 +1,712 @@
+{
+  "schemaVersion": "1.0",
+  "sceneId": "wald-szene",
+  "generatedFrom": "meta.json",
+  "description": "Kuratierte Suchaufgaben aus den Objekt-Annotationen der wald-szene.",
+  "tasks": [
+    {
+      "id": "task-gebaeude-baumhaus-links",
+      "instruction": "Finde: Baumstammhaus",
+      "targetId": "gebaeude-baumhaus-links",
+      "hint": "Baumstammhaus ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „baumstammhaus“ gefunden! 🎉",
+      "targetName": "Baumstammhaus"
+    },
+    {
+      "id": "task-tier-eichhoernchen-ast",
+      "instruction": "Finde: Eichhörnchen auf dem Ast",
+      "targetId": "tier-eichhoernchen-ast",
+      "hint": "Eichhörnchen auf dem Ast ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „eichhörnchen auf dem ast“ gefunden! 🎉",
+      "targetName": "Eichhörnchen auf dem Ast"
+    },
+    {
+      "id": "task-tier-eule-ast",
+      "instruction": "Finde: Eule auf dem Ast",
+      "targetId": "tier-eule-ast",
+      "hint": "Eule auf dem Ast ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „eule auf dem ast“ gefunden! 🎉",
+      "targetName": "Eule auf dem Ast"
+    },
+    {
+      "id": "task-gebaeude-vogelhaus",
+      "instruction": "Finde: Vogelhaus",
+      "targetId": "gebaeude-vogelhaus",
+      "hint": "Vogelhaus ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „vogelhaus“ gefunden! 🎉",
+      "targetName": "Vogelhaus"
+    },
+    {
+      "id": "task-tier-schmetterling-gelb",
+      "instruction": "Finde: Gelber Schmetterling",
+      "targetId": "tier-schmetterling-gelb",
+      "hint": "Gelber Schmetterling ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „gelber schmetterling“ gefunden! 🎉",
+      "targetName": "Gelber Schmetterling"
+    },
+    {
+      "id": "task-schild-willkommen",
+      "instruction": "Finde: Willkommensschild",
+      "targetId": "schild-willkommen",
+      "hint": "Willkommensschild ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „willkommensschild“ gefunden! 🎉",
+      "targetName": "Willkommensschild"
+    },
+    {
+      "id": "task-detail-blumenkasten-links",
+      "instruction": "Finde: Blumenkasten links",
+      "targetId": "detail-blumenkasten-links",
+      "hint": "Blumenkasten links ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „blumenkasten links“ gefunden! 🎉",
+      "targetName": "Blumenkasten links"
+    },
+    {
+      "id": "task-detail-blumentopf-rechts",
+      "instruction": "Finde: Blumentopf am Fenster",
+      "targetId": "detail-blumentopf-rechts",
+      "hint": "Blumentopf am Fenster ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „blumentopf am fenster“ gefunden! 🎉",
+      "targetName": "Blumentopf am Fenster"
+    },
+    {
+      "id": "task-person-wichtel-gitarre",
+      "instruction": "Finde: Wichtel mit Gitarre",
+      "targetId": "person-wichtel-gitarre",
+      "hint": "Wichtel mit Gitarre ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „wichtel mit gitarre“ gefunden! 🎉",
+      "targetName": "Wichtel mit Gitarre"
+    },
+    {
+      "id": "task-furniture-bank-gitarre",
+      "instruction": "Finde: Holzbank am Baum",
+      "targetId": "furniture-bank-gitarre",
+      "hint": "Holzbank am Baum ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „holzbank am baum“ gefunden! 🎉",
+      "targetName": "Holzbank am Baum"
+    },
+    {
+      "id": "task-detail-pilze-baum-links",
+      "instruction": "Finde: Pilzgruppe am Baum",
+      "targetId": "detail-pilze-baum-links",
+      "hint": "Pilzgruppe am Baum ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „pilzgruppe am baum“ gefunden! 🎉",
+      "targetName": "Pilzgruppe am Baum"
+    },
+    {
+      "id": "task-furniture-pilztisch",
+      "instruction": "Finde: Kleiner Pilztisch",
+      "targetId": "furniture-pilztisch",
+      "hint": "Kleiner Pilztisch ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „kleiner pilztisch“ gefunden! 🎉",
+      "targetName": "Kleiner Pilztisch"
+    },
+    {
+      "id": "task-person-wichtel-becher",
+      "instruction": "Finde: Wichtel mit Becher",
+      "targetId": "person-wichtel-becher",
+      "hint": "Wichtel mit Becher ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „wichtel mit becher“ gefunden! 🎉",
+      "targetName": "Wichtel mit Becher"
+    },
+    {
+      "id": "task-person-wichtel-lila",
+      "instruction": "Finde: Tanzwichtel in Lila",
+      "targetId": "person-wichtel-lila",
+      "hint": "Tanzwichtel in Lila ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „tanzwichtel in lila“ gefunden! 🎉",
+      "targetName": "Tanzwichtel in Lila"
+    },
+    {
+      "id": "task-person-wichtel-gelb",
+      "instruction": "Finde: Wichtel mit gelber Mütze",
+      "targetId": "person-wichtel-gelb",
+      "hint": "Wichtel mit gelber Mütze ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „wichtel mit gelber mütze“ gefunden! 🎉",
+      "targetName": "Wichtel mit gelber Mütze"
+    },
+    {
+      "id": "task-person-wichtel-gruen",
+      "instruction": "Finde: Wichtel am Baumstumpf",
+      "targetId": "person-wichtel-gruen",
+      "hint": "Wichtel am Baumstumpf ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „wichtel am baumstumpf“ gefunden! 🎉",
+      "targetName": "Wichtel am Baumstumpf"
+    },
+    {
+      "id": "task-natural-object-lagerfeuer",
+      "instruction": "Finde: Lagerfeuer",
+      "targetId": "natural-object-lagerfeuer",
+      "hint": "Lagerfeuer ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „lagerfeuer“ gefunden! 🎉",
+      "targetName": "Lagerfeuer"
+    },
+    {
+      "id": "task-detail-feuersteine",
+      "instruction": "Finde: Steinring am Feuer",
+      "targetId": "detail-feuersteine",
+      "hint": "Steinring am Feuer ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „steinring am feuer“ gefunden! 🎉",
+      "targetName": "Steinring am Feuer"
+    },
+    {
+      "id": "task-furniture-holztisch-links",
+      "instruction": "Finde: Holztisch mit Krug",
+      "targetId": "furniture-holztisch-links",
+      "hint": "Holztisch mit Krug ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „holztisch mit krug“ gefunden! 🎉",
+      "targetName": "Holztisch mit Krug"
+    },
+    {
+      "id": "task-food-bierkrug",
+      "instruction": "Finde: Großer Trinkkrug",
+      "targetId": "food-bierkrug",
+      "hint": "Großer Trinkkrug ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „großer trinkkrug“ gefunden! 🎉",
+      "targetName": "Großer Trinkkrug"
+    },
+    {
+      "id": "task-furniture-baumstumpf-tisch",
+      "instruction": "Finde: Baumstumpftisch",
+      "targetId": "furniture-baumstumpf-tisch",
+      "hint": "Baumstumpftisch ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „baumstumpftisch“ gefunden! 🎉",
+      "targetName": "Baumstumpftisch"
+    },
+    {
+      "id": "task-food-tasse-stumpf",
+      "instruction": "Finde: Tasse auf dem Baumstumpf",
+      "targetId": "food-tasse-stumpf",
+      "hint": "Tasse auf dem Baumstumpf ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „tasse auf dem baumstumpf“ gefunden! 🎉",
+      "targetName": "Tasse auf dem Baumstumpf"
+    },
+    {
+      "id": "task-tier-kaninchen-feuer",
+      "instruction": "Finde: Kaninchen am Feuer",
+      "targetId": "tier-kaninchen-feuer",
+      "hint": "Kaninchen am Feuer ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „kaninchen am feuer“ gefunden! 🎉",
+      "targetName": "Kaninchen am Feuer"
+    },
+    {
+      "id": "task-tier-igel",
+      "instruction": "Finde: Igel auf dem Weg",
+      "targetId": "tier-igel",
+      "hint": "Igel auf dem Weg ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „igel auf dem weg“ gefunden! 🎉",
+      "targetName": "Igel auf dem Weg"
+    },
+    {
+      "id": "task-tier-maus-eimer",
+      "instruction": "Finde: Maus beim Eimer",
+      "targetId": "tier-maus-eimer",
+      "hint": "Maus beim Eimer ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „maus beim eimer“ gefunden! 🎉",
+      "targetName": "Maus beim Eimer"
+    },
+    {
+      "id": "task-tool-kleiner-eimer",
+      "instruction": "Finde: Kleiner Eimer",
+      "targetId": "tool-kleiner-eimer",
+      "hint": "Kleiner Eimer ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „kleiner eimer“ gefunden! 🎉",
+      "targetName": "Kleiner Eimer"
+    },
+    {
+      "id": "task-tier-fuchs-vorne",
+      "instruction": "Finde: Fuchs im Vordergrund",
+      "targetId": "tier-fuchs-vorne",
+      "hint": "Fuchs im Vordergrund ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „fuchs im vordergrund“ gefunden! 🎉",
+      "targetName": "Fuchs im Vordergrund"
+    },
+    {
+      "id": "task-tier-maus-blaubeeren",
+      "instruction": "Finde: Maus bei den Blaubeeren",
+      "targetId": "tier-maus-blaubeeren",
+      "hint": "Maus bei den Blaubeeren ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „maus bei den blaubeeren“ gefunden! 🎉",
+      "targetName": "Maus bei den Blaubeeren"
+    },
+    {
+      "id": "task-tier-maus-weg",
+      "instruction": "Finde: Maus auf dem Weg",
+      "targetId": "tier-maus-weg",
+      "hint": "Maus auf dem Weg ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „maus auf dem weg“ gefunden! 🎉",
+      "targetName": "Maus auf dem Weg"
+    },
+    {
+      "id": "task-food-beerenkorb-links",
+      "instruction": "Finde: Beerenkorb links",
+      "targetId": "food-beerenkorb-links",
+      "hint": "Beerenkorb links ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „beerenkorb links“ gefunden! 🎉",
+      "targetName": "Beerenkorb links"
+    },
+    {
+      "id": "task-food-beerenkorb-rechts",
+      "instruction": "Finde: Beerenkorb rechts",
+      "targetId": "food-beerenkorb-rechts",
+      "hint": "Beerenkorb rechts ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „beerenkorb rechts“ gefunden! 🎉",
+      "targetName": "Beerenkorb rechts"
+    },
+    {
+      "id": "task-plant-fliegenpilz-vorne-links",
+      "instruction": "Finde: Großer Fliegenpilz links",
+      "targetId": "plant-fliegenpilz-vorne-links",
+      "hint": "Großer Fliegenpilz links ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „großer fliegenpilz links“ gefunden! 🎉",
+      "targetName": "Großer Fliegenpilz links"
+    },
+    {
+      "id": "task-plant-fliegenpilze-mitte",
+      "instruction": "Finde: Fliegenpilzgruppe Mitte",
+      "targetId": "plant-fliegenpilze-mitte",
+      "hint": "Fliegenpilzgruppe Mitte ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „fliegenpilzgruppe mitte“ gefunden! 🎉",
+      "targetName": "Fliegenpilzgruppe Mitte"
+    },
+    {
+      "id": "task-plant-fliegenpilze-rechts",
+      "instruction": "Finde: Fliegenpilze rechts",
+      "targetId": "plant-fliegenpilze-rechts",
+      "hint": "Fliegenpilze rechts ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „fliegenpilze rechts“ gefunden! 🎉",
+      "targetName": "Fliegenpilze rechts"
+    },
+    {
+      "id": "task-plant-blaue-blumen-vorne",
+      "instruction": "Finde: Blaue Waldblumen",
+      "targetId": "plant-blaue-blumen-vorne",
+      "hint": "Blaue Waldblumen ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „blaue waldblumen“ gefunden! 🎉",
+      "targetName": "Blaue Waldblumen"
+    },
+    {
+      "id": "task-schild-wegweiser-gesamt",
+      "instruction": "Finde: Wegweiser",
+      "targetId": "schild-wegweiser-gesamt",
+      "hint": "Wegweiser ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „wegweiser“ gefunden! 🎉",
+      "targetName": "Wegweiser"
+    },
+    {
+      "id": "task-detail-schild-abenteuer",
+      "instruction": "Finde: Schild Abenteuer",
+      "targetId": "detail-schild-abenteuer",
+      "hint": "Schild Abenteuer ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „schild abenteuer“ gefunden! 🎉",
+      "targetName": "Schild Abenteuer"
+    },
+    {
+      "id": "task-detail-schild-see",
+      "instruction": "Finde: Schild See",
+      "targetId": "detail-schild-see",
+      "hint": "Schild See ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „schild see“ gefunden! 🎉",
+      "targetName": "Schild See"
+    },
+    {
+      "id": "task-detail-schild-wichteldorf",
+      "instruction": "Finde: Schild Wichteldorf",
+      "targetId": "detail-schild-wichteldorf",
+      "hint": "Schild Wichteldorf ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „schild wichteldorf“ gefunden! 🎉",
+      "targetName": "Schild Wichteldorf"
+    },
+    {
+      "id": "task-detail-schild-berge",
+      "instruction": "Finde: Schild Berge",
+      "targetId": "detail-schild-berge",
+      "hint": "Schild Berge ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „schild berge“ gefunden! 🎉",
+      "targetName": "Schild Berge"
+    },
+    {
+      "id": "task-tier-hirsch",
+      "instruction": "Finde: Hirsch",
+      "targetId": "tier-hirsch",
+      "hint": "Hirsch ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „hirsch“ gefunden! 🎉",
+      "targetName": "Hirsch"
+    },
+    {
+      "id": "task-tier-rehkitz",
+      "instruction": "Finde: Rehkitz",
+      "targetId": "tier-rehkitz",
+      "hint": "Rehkitz ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „rehkitz“ gefunden! 🎉",
+      "targetName": "Rehkitz"
+    },
+    {
+      "id": "task-tier-reh-hinten",
+      "instruction": "Finde: Reh im Hintergrund",
+      "targetId": "tier-reh-hinten",
+      "hint": "Reh im Hintergrund ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „reh im hintergrund“ gefunden! 🎉",
+      "targetName": "Reh im Hintergrund"
+    },
+    {
+      "id": "task-tier-waschbaer",
+      "instruction": "Finde: Waschbär am Weg",
+      "targetId": "tier-waschbaer",
+      "hint": "Waschbär am Weg ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „waschbär am weg“ gefunden! 🎉",
+      "targetName": "Waschbär am Weg"
+    },
+    {
+      "id": "task-gebaeude-seehuette",
+      "instruction": "Finde: Hütte am See",
+      "targetId": "gebaeude-seehuette",
+      "hint": "Hütte am See ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „hütte am see“ gefunden! 🎉",
+      "targetName": "Hütte am See"
+    },
+    {
+      "id": "task-vehicle-segelboot",
+      "instruction": "Finde: Segelboot",
+      "targetId": "vehicle-segelboot",
+      "hint": "Segelboot ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „segelboot“ gefunden! 🎉",
+      "targetName": "Segelboot"
+    },
+    {
+      "id": "task-furniture-holzsteg-see",
+      "instruction": "Finde: Holzsteg am See",
+      "targetId": "furniture-holzsteg-see",
+      "hint": "Holzsteg am See ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „holzsteg am see“ gefunden! 🎉",
+      "targetName": "Holzsteg am See"
+    },
+    {
+      "id": "task-natural-object-berge",
+      "instruction": "Finde: Bergkette",
+      "targetId": "natural-object-berge",
+      "hint": "Bergkette ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „bergkette“ gefunden! 🎉",
+      "targetName": "Bergkette"
+    },
+    {
+      "id": "task-plant-tannenwald-hinten",
+      "instruction": "Finde: Tannenwald am See",
+      "targetId": "plant-tannenwald-hinten",
+      "hint": "Tannenwald am See ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „tannenwald am see“ gefunden! 🎉",
+      "targetName": "Tannenwald am See"
+    },
+    {
+      "id": "task-tier-bergziege",
+      "instruction": "Finde: Bergziege auf Felsen",
+      "targetId": "tier-bergziege",
+      "hint": "Bergziege auf Felsen ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „bergziege auf felsen“ gefunden! 🎉",
+      "targetName": "Bergziege auf Felsen"
+    },
+    {
+      "id": "task-architecture-steinbruecke",
+      "instruction": "Finde: Steinbrücke",
+      "targetId": "architecture-steinbruecke",
+      "hint": "Steinbrücke ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „steinbrücke“ gefunden! 🎉",
+      "targetName": "Steinbrücke"
+    },
+    {
+      "id": "task-detail-brueckengelaender",
+      "instruction": "Finde: Brückengeländer",
+      "targetId": "detail-brueckengelaender",
+      "hint": "Brückengeländer ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „brückengeländer“ gefunden! 🎉",
+      "targetName": "Brückengeländer"
+    },
+    {
+      "id": "task-person-wichtel-wanderer",
+      "instruction": "Finde: Wanderwichtel mit blauer Mütze",
+      "targetId": "person-wichtel-wanderer",
+      "hint": "Wanderwichtel mit blauer Mütze ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „wanderwichtel mit blauer mütze“ gefunden! 🎉",
+      "targetName": "Wanderwichtel mit blauer Mütze"
+    },
+    {
+      "id": "task-clothing-rucksack-wanderer",
+      "instruction": "Finde: Rucksack des Wanderwichtels",
+      "targetId": "clothing-rucksack-wanderer",
+      "hint": "Rucksack des Wanderwichtels ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „rucksack des wanderwichtels“ gefunden! 🎉",
+      "targetName": "Rucksack des Wanderwichtels"
+    },
+    {
+      "id": "task-tool-wanderstock",
+      "instruction": "Finde: Wanderstock",
+      "targetId": "tool-wanderstock",
+      "hint": "Wanderstock ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „wanderstock“ gefunden! 🎉",
+      "targetName": "Wanderstock"
+    },
+    {
+      "id": "task-person-wichtel-angler",
+      "instruction": "Finde: Angelnder Wichtel",
+      "targetId": "person-wichtel-angler",
+      "hint": "Angelnder Wichtel ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „angelnder wichtel“ gefunden! 🎉",
+      "targetName": "Angelnder Wichtel"
+    },
+    {
+      "id": "task-tool-angelrute",
+      "instruction": "Finde: Angelrute",
+      "targetId": "tool-angelrute",
+      "hint": "Angelrute ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „angelrute“ gefunden! 🎉",
+      "targetName": "Angelrute"
+    },
+    {
+      "id": "task-tool-blecheimer",
+      "instruction": "Finde: Blecheimer",
+      "targetId": "tool-blecheimer",
+      "hint": "Blecheimer ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „blecheimer“ gefunden! 🎉",
+      "targetName": "Blecheimer"
+    },
+    {
+      "id": "task-tier-fisch-springend",
+      "instruction": "Finde: Springender Fisch",
+      "targetId": "tier-fisch-springend",
+      "hint": "Springender Fisch ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „springender fisch“ gefunden! 🎉",
+      "targetName": "Springender Fisch"
+    },
+    {
+      "id": "task-natural-object-bach",
+      "instruction": "Finde: Bachlauf",
+      "targetId": "natural-object-bach",
+      "hint": "Bachlauf ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „bachlauf“ gefunden! 🎉",
+      "targetName": "Bachlauf"
+    },
+    {
+      "id": "task-natural-object-kleiner-wasserfall",
+      "instruction": "Finde: Kleine Stromschnelle",
+      "targetId": "natural-object-kleiner-wasserfall",
+      "hint": "Kleine Stromschnelle ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „kleine stromschnelle“ gefunden! 🎉",
+      "targetName": "Kleine Stromschnelle"
+    },
+    {
+      "id": "task-natural-object-felsen-mitte",
+      "instruction": "Finde: Großer Felsen Mitte",
+      "targetId": "natural-object-felsen-mitte",
+      "hint": "Großer Felsen Mitte ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „großer felsen mitte“ gefunden! 🎉",
+      "targetName": "Großer Felsen Mitte"
+    },
+    {
+      "id": "task-plant-rote-blumen-bruecke",
+      "instruction": "Finde: Rote Blumen an der Brücke",
+      "targetId": "plant-rote-blumen-bruecke",
+      "hint": "Rote Blumen an der Brücke ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „rote blumen an der brücke“ gefunden! 🎉",
+      "targetName": "Rote Blumen an der Brücke"
+    },
+    {
+      "id": "task-tier-ente-maennlich",
+      "instruction": "Finde: Grünköpfige Ente",
+      "targetId": "tier-ente-maennlich",
+      "hint": "Grünköpfige Ente ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „grünköpfige ente“ gefunden! 🎉",
+      "targetName": "Grünköpfige Ente"
+    },
+    {
+      "id": "task-tier-ente-weiblich",
+      "instruction": "Finde: Braune Ente",
+      "targetId": "tier-ente-weiblich",
+      "hint": "Braune Ente ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „braune ente“ gefunden! 🎉",
+      "targetName": "Braune Ente"
+    },
+    {
+      "id": "task-tier-entenkueken-mitte",
+      "instruction": "Finde: Entenküken in der Mitte",
+      "targetId": "tier-entenkueken-mitte",
+      "hint": "Entenküken in der Mitte ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „entenküken in der mitte“ gefunden! 🎉",
+      "targetName": "Entenküken in der Mitte"
+    },
+    {
+      "id": "task-tier-entenkueken-rechts",
+      "instruction": "Finde: Gelbes Entenküken",
+      "targetId": "tier-entenkueken-rechts",
+      "hint": "Gelbes Entenküken ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „gelbes entenküken“ gefunden! 🎉",
+      "targetName": "Gelbes Entenküken"
+    },
+    {
+      "id": "task-tier-frosch-stein",
+      "instruction": "Finde: Frosch auf dem Stein",
+      "targetId": "tier-frosch-stein",
+      "hint": "Frosch auf dem Stein ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „frosch auf dem stein“ gefunden! 🎉",
+      "targetName": "Frosch auf dem Stein"
+    },
+    {
+      "id": "task-natural-object-froschstein",
+      "instruction": "Finde: Stein unter dem Frosch",
+      "targetId": "natural-object-froschstein",
+      "hint": "Stein unter dem Frosch ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „stein unter dem frosch“ gefunden! 🎉",
+      "targetName": "Stein unter dem Frosch"
+    },
+    {
+      "id": "task-tier-schildkroete",
+      "instruction": "Finde: Schildkröte am Wasser",
+      "targetId": "tier-schildkroete",
+      "hint": "Schildkröte am Wasser ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „schildkröte am wasser“ gefunden! 🎉",
+      "targetName": "Schildkröte am Wasser"
+    },
+    {
+      "id": "task-plant-schilf-vorne",
+      "instruction": "Finde: Schilf im Vordergrund",
+      "targetId": "plant-schilf-vorne",
+      "hint": "Schilf im Vordergrund ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „schilf im vordergrund“ gefunden! 🎉",
+      "targetName": "Schilf im Vordergrund"
+    },
+    {
+      "id": "task-plant-weisse-blumen-bach",
+      "instruction": "Finde: Weiße Blumen am Bach",
+      "targetId": "plant-weisse-blumen-bach",
+      "hint": "Weiße Blumen am Bach ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „weiße blumen am bach“ gefunden! 🎉",
+      "targetName": "Weiße Blumen am Bach"
+    },
+    {
+      "id": "task-natural-object-wasserfall",
+      "instruction": "Finde: Großer Wasserfall",
+      "targetId": "natural-object-wasserfall",
+      "hint": "Großer Wasserfall ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „großer wasserfall“ gefunden! 🎉",
+      "targetName": "Großer Wasserfall"
+    },
+    {
+      "id": "task-natural-object-felsen-wasserfall",
+      "instruction": "Finde: Felsen am Wasserfall",
+      "targetId": "natural-object-felsen-wasserfall",
+      "hint": "Felsen am Wasserfall ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „felsen am wasserfall“ gefunden! 🎉",
+      "targetName": "Felsen am Wasserfall"
+    },
+    {
+      "id": "task-tier-baer-gross",
+      "instruction": "Finde: Großer Braunbär",
+      "targetId": "tier-baer-gross",
+      "hint": "Großer Braunbär ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „großer braunbär“ gefunden! 🎉",
+      "targetName": "Großer Braunbär"
+    },
+    {
+      "id": "task-tier-baerenjunges",
+      "instruction": "Finde: Bärenjunges",
+      "targetId": "tier-baerenjunges",
+      "hint": "Bärenjunges ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „bärenjunges“ gefunden! 🎉",
+      "targetName": "Bärenjunges"
+    },
+    {
+      "id": "task-tier-dachs",
+      "instruction": "Finde: Dachs am rechten Ufer",
+      "targetId": "tier-dachs",
+      "hint": "Dachs am rechten Ufer ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „dachs am rechten ufer“ gefunden! 🎉",
+      "targetName": "Dachs am rechten Ufer"
+    },
+    {
+      "id": "task-schild-natur-gluecklich",
+      "instruction": "Finde: Schild Natur macht glücklich",
+      "targetId": "schild-natur-gluecklich",
+      "hint": "Schild Natur macht glücklich ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „schild natur macht glücklich“ gefunden! 🎉",
+      "targetName": "Schild Natur macht glücklich"
+    },
+    {
+      "id": "task-tier-specht",
+      "instruction": "Finde: Specht am Baum",
+      "targetId": "tier-specht",
+      "hint": "Specht am Baum ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „specht am baum“ gefunden! 🎉",
+      "targetName": "Specht am Baum"
+    },
+    {
+      "id": "task-tier-eichhoernchen-felsen",
+      "instruction": "Finde: Eichhörnchen am Felsen",
+      "targetId": "tier-eichhoernchen-felsen",
+      "hint": "Eichhörnchen am Felsen ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „eichhörnchen am felsen“ gefunden! 🎉",
+      "targetName": "Eichhörnchen am Felsen"
+    },
+    {
+      "id": "task-natural-object-fels-angler",
+      "instruction": "Finde: Felsen des Anglers",
+      "targetId": "natural-object-fels-angler",
+      "hint": "Felsen des Anglers ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „felsen des anglers“ gefunden! 🎉",
+      "targetName": "Felsen des Anglers"
+    },
+    {
+      "id": "task-natural-object-wasserbecken",
+      "instruction": "Finde: Wasserbecken am Fall",
+      "targetId": "natural-object-wasserbecken",
+      "hint": "Wasserbecken am Fall ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „wasserbecken am fall“ gefunden! 🎉",
+      "targetName": "Wasserbecken am Fall"
+    },
+    {
+      "id": "task-gebaeude-baumhaus-rechts",
+      "instruction": "Finde: Baumhaus rechts",
+      "targetId": "gebaeude-baumhaus-rechts",
+      "hint": "Baumhaus rechts ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „baumhaus rechts“ gefunden! 🎉",
+      "targetName": "Baumhaus rechts"
+    },
+    {
+      "id": "task-architecture-seilbruecke",
+      "instruction": "Finde: Seilbrücke",
+      "targetId": "architecture-seilbruecke",
+      "hint": "Seilbrücke ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „seilbrücke“ gefunden! 🎉",
+      "targetName": "Seilbrücke"
+    },
+    {
+      "id": "task-person-wichtel-baumhaus-links",
+      "instruction": "Finde: Wichtel auf der Seilbrücke",
+      "targetId": "person-wichtel-baumhaus-links",
+      "hint": "Wichtel auf der Seilbrücke ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „wichtel auf der seilbrücke“ gefunden! 🎉",
+      "targetName": "Wichtel auf der Seilbrücke"
+    },
+    {
+      "id": "task-person-wichtel-baumhaus-rechts",
+      "instruction": "Finde: Wichtel am rechten Brückenende",
+      "targetId": "person-wichtel-baumhaus-rechts",
+      "hint": "Wichtel am rechten Brückenende ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „wichtel am rechten brückenende“ gefunden! 🎉",
+      "targetName": "Wichtel am rechten Brückenende"
+    },
+    {
+      "id": "task-detail-fenster-baumhaus-rechts",
+      "instruction": "Finde: Leuchtendes Baumhausfenster",
+      "targetId": "detail-fenster-baumhaus-rechts",
+      "hint": "Leuchtendes Baumhausfenster ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „leuchtendes baumhausfenster“ gefunden! 🎉",
+      "targetName": "Leuchtendes Baumhausfenster"
+    },
+    {
+      "id": "task-plant-baumkrone-rechts",
+      "instruction": "Finde: Baumkrone rechts",
+      "targetId": "plant-baumkrone-rechts",
+      "hint": "Baumkrone rechts ist in der Waldszene sichtbar. in der Szene 👀",
+      "praise": "Super gemacht! Du hast „baumkrone rechts“ gefunden! 🎉",
+      "targetName": "Baumkrone rechts"
+    }
+  ]
+}

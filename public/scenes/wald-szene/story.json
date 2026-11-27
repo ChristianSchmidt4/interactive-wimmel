@@ -1,0 +1,423 @@
+{
+  "schemaVersion": "1.0",
+  "sceneId": "wald-szene",
+  "generatedFrom": "meta.json",
+  "stories": {
+    "szene-wichtelbaum": {
+      "title": "Wichtelbaum und Feuerstelle",
+      "text": "Wichtelbaum und Feuerstelle gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "szene-waldsee": {
+      "title": "Waldsee und Bergpanorama",
+      "text": "Waldsee und Bergpanorama gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "szene-bachbruecke": {
+      "title": "Bach mit Steinbrücke",
+      "text": "Bach mit Steinbrücke gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "szene-wasserfall": {
+      "title": "Wasserfall und Bärenfelsen",
+      "text": "Wasserfall und Bärenfelsen gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "szene-baumhaus": {
+      "title": "Baumhaus am Seilsteg",
+      "text": "Baumhaus am Seilsteg gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "gebaeude-baumhaus-links": {
+      "title": "Baumstammhaus",
+      "text": "Baumstammhaus gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "detail-fenster-oben-links": {
+      "title": "Oberes Rundfenster",
+      "text": "Oberes Rundfenster gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-eichhoernchen-ast": {
+      "title": "Eichhörnchen auf dem Ast",
+      "text": "Eichhörnchen auf dem Ast gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "detail-fenster-oben-mitte": {
+      "title": "Fenster im Stamm",
+      "text": "Fenster im Stamm gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-eule-ast": {
+      "title": "Eule auf dem Ast",
+      "text": "Eule auf dem Ast gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "gebaeude-vogelhaus": {
+      "title": "Vogelhaus",
+      "text": "Vogelhaus gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-schmetterling-gelb": {
+      "title": "Gelber Schmetterling",
+      "text": "Gelber Schmetterling gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "schild-willkommen": {
+      "title": "Willkommensschild",
+      "text": "Willkommensschild gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "detail-laterne-haengend": {
+      "title": "Hängende Laterne",
+      "text": "Hängende Laterne gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "fenster-baumhaus-links": {
+      "title": "Beleuchtetes Fenster links",
+      "text": "Beleuchtetes Fenster links gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tuer-baumhaus": {
+      "title": "Grüne Baumhaustür",
+      "text": "Grüne Baumhaustür gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "fenster-baumhaus-rechts": {
+      "title": "Beleuchtetes Fenster rechts",
+      "text": "Beleuchtetes Fenster rechts gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "detail-blumenkasten-links": {
+      "title": "Blumenkasten links",
+      "text": "Blumenkasten links gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "detail-blumentopf-rechts": {
+      "title": "Blumentopf am Fenster",
+      "text": "Blumentopf am Fenster gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "detail-tuerlampe": {
+      "title": "Leuchtstern an der Tür",
+      "text": "Leuchtstern an der Tür gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "detail-tuerklinke": {
+      "title": "Türklinke",
+      "text": "Türklinke gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "person-wichtel-gitarre": {
+      "title": "Wichtel mit Gitarre",
+      "text": "Wichtel mit Gitarre gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "detail-gitarre": {
+      "title": "Gitarre",
+      "text": "Gitarre gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "furniture-bank-gitarre": {
+      "title": "Holzbank am Baum",
+      "text": "Holzbank am Baum gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "food-korb-gemuese": {
+      "title": "Gemüsekorb am Fenster",
+      "text": "Gemüsekorb am Fenster gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "detail-pilze-baum-links": {
+      "title": "Pilzgruppe am Baum",
+      "text": "Pilzgruppe am Baum gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "furniture-pilztisch": {
+      "title": "Kleiner Pilztisch",
+      "text": "Kleiner Pilztisch gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "person-wichtel-becher": {
+      "title": "Wichtel mit Becher",
+      "text": "Wichtel mit Becher gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "person-wichtel-lila": {
+      "title": "Tanzwichtel in Lila",
+      "text": "Tanzwichtel in Lila gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "person-wichtel-gelb": {
+      "title": "Wichtel mit gelber Mütze",
+      "text": "Wichtel mit gelber Mütze gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "person-wichtel-gruen": {
+      "title": "Wichtel am Baumstumpf",
+      "text": "Wichtel am Baumstumpf gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "szene-lagerfeuer": {
+      "title": "Lagerfeuerplatz",
+      "text": "Lagerfeuerplatz gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "natural-object-lagerfeuer": {
+      "title": "Lagerfeuer",
+      "text": "Lagerfeuer gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "detail-feuersteine": {
+      "title": "Steinring am Feuer",
+      "text": "Steinring am Feuer gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "furniture-holztisch-links": {
+      "title": "Holztisch mit Krug",
+      "text": "Holztisch mit Krug gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "food-bierkrug": {
+      "title": "Großer Trinkkrug",
+      "text": "Großer Trinkkrug gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "furniture-baumstumpf-tisch": {
+      "title": "Baumstumpftisch",
+      "text": "Baumstumpftisch gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "food-tasse-stumpf": {
+      "title": "Tasse auf dem Baumstumpf",
+      "text": "Tasse auf dem Baumstumpf gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-kaninchen-feuer": {
+      "title": "Kaninchen am Feuer",
+      "text": "Kaninchen am Feuer gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-igel": {
+      "title": "Igel auf dem Weg",
+      "text": "Igel auf dem Weg gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-maus-eimer": {
+      "title": "Maus beim Eimer",
+      "text": "Maus beim Eimer gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tool-kleiner-eimer": {
+      "title": "Kleiner Eimer",
+      "text": "Kleiner Eimer gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-fuchs-vorne": {
+      "title": "Fuchs im Vordergrund",
+      "text": "Fuchs im Vordergrund gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-maus-blaubeeren": {
+      "title": "Maus bei den Blaubeeren",
+      "text": "Maus bei den Blaubeeren gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-maus-weg": {
+      "title": "Maus auf dem Weg",
+      "text": "Maus auf dem Weg gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "food-beerenkorb-links": {
+      "title": "Beerenkorb links",
+      "text": "Beerenkorb links gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "food-beerenkorb-rechts": {
+      "title": "Beerenkorb rechts",
+      "text": "Beerenkorb rechts gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "plant-fliegenpilz-vorne-links": {
+      "title": "Großer Fliegenpilz links",
+      "text": "Großer Fliegenpilz links gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "plant-fliegenpilze-mitte": {
+      "title": "Fliegenpilzgruppe Mitte",
+      "text": "Fliegenpilzgruppe Mitte gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "plant-fliegenpilze-rechts": {
+      "title": "Fliegenpilze rechts",
+      "text": "Fliegenpilze rechts gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "plant-blaue-blumen-vorne": {
+      "title": "Blaue Waldblumen",
+      "text": "Blaue Waldblumen gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "schild-wegweiser-gesamt": {
+      "title": "Wegweiser",
+      "text": "Wegweiser gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "detail-schild-abenteuer": {
+      "title": "Schild Abenteuer",
+      "text": "Schild Abenteuer gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "detail-schild-see": {
+      "title": "Schild See",
+      "text": "Schild See gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "detail-schild-wichteldorf": {
+      "title": "Schild Wichteldorf",
+      "text": "Schild Wichteldorf gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "detail-schild-berge": {
+      "title": "Schild Berge",
+      "text": "Schild Berge gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-hirsch": {
+      "title": "Hirsch",
+      "text": "Hirsch gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-rehkitz": {
+      "title": "Rehkitz",
+      "text": "Rehkitz gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-reh-hinten": {
+      "title": "Reh im Hintergrund",
+      "text": "Reh im Hintergrund gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-waschbaer": {
+      "title": "Waschbär am Weg",
+      "text": "Waschbär am Weg gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "gebaeude-seehuette": {
+      "title": "Hütte am See",
+      "text": "Hütte am See gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "vehicle-segelboot": {
+      "title": "Segelboot",
+      "text": "Segelboot gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "furniture-holzsteg-see": {
+      "title": "Holzsteg am See",
+      "text": "Holzsteg am See gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "natural-object-berge": {
+      "title": "Bergkette",
+      "text": "Bergkette gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "plant-tannenwald-hinten": {
+      "title": "Tannenwald am See",
+      "text": "Tannenwald am See gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-bergziege": {
+      "title": "Bergziege auf Felsen",
+      "text": "Bergziege auf Felsen gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "architecture-steinbruecke": {
+      "title": "Steinbrücke",
+      "text": "Steinbrücke gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "detail-brueckengelaender": {
+      "title": "Brückengeländer",
+      "text": "Brückengeländer gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "person-wichtel-wanderer": {
+      "title": "Wanderwichtel mit blauer Mütze",
+      "text": "Wanderwichtel mit blauer Mütze gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "clothing-rucksack-wanderer": {
+      "title": "Rucksack des Wanderwichtels",
+      "text": "Rucksack des Wanderwichtels gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tool-wanderstock": {
+      "title": "Wanderstock",
+      "text": "Wanderstock gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "person-wichtel-angler": {
+      "title": "Angelnder Wichtel",
+      "text": "Angelnder Wichtel gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tool-angelrute": {
+      "title": "Angelrute",
+      "text": "Angelrute gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tool-blecheimer": {
+      "title": "Blecheimer",
+      "text": "Blecheimer gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-fisch-springend": {
+      "title": "Springender Fisch",
+      "text": "Springender Fisch gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "natural-object-bach": {
+      "title": "Bachlauf",
+      "text": "Bachlauf gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "natural-object-kleiner-wasserfall": {
+      "title": "Kleine Stromschnelle",
+      "text": "Kleine Stromschnelle gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "natural-object-felsen-mitte": {
+      "title": "Großer Felsen Mitte",
+      "text": "Großer Felsen Mitte gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "plant-rote-blumen-bruecke": {
+      "title": "Rote Blumen an der Brücke",
+      "text": "Rote Blumen an der Brücke gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-ente-maennlich": {
+      "title": "Grünköpfige Ente",
+      "text": "Grünköpfige Ente gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-ente-weiblich": {
+      "title": "Braune Ente",
+      "text": "Braune Ente gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-entenkueken-mitte": {
+      "title": "Entenküken in der Mitte",
+      "text": "Entenküken in der Mitte gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-entenkueken-rechts": {
+      "title": "Gelbes Entenküken",
+      "text": "Gelbes Entenküken gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-frosch-stein": {
+      "title": "Frosch auf dem Stein",
+      "text": "Frosch auf dem Stein gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "natural-object-froschstein": {
+      "title": "Stein unter dem Frosch",
+      "text": "Stein unter dem Frosch gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-schildkroete": {
+      "title": "Schildkröte am Wasser",
+      "text": "Schildkröte am Wasser gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "plant-schilf-vorne": {
+      "title": "Schilf im Vordergrund",
+      "text": "Schilf im Vordergrund gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "plant-weisse-blumen-bach": {
+      "title": "Weiße Blumen am Bach",
+      "text": "Weiße Blumen am Bach gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "natural-object-wasserfall": {
+      "title": "Großer Wasserfall",
+      "text": "Großer Wasserfall gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "natural-object-felsen-wasserfall": {
+      "title": "Felsen am Wasserfall",
+      "text": "Felsen am Wasserfall gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-baer-gross": {
+      "title": "Großer Braunbär",
+      "text": "Großer Braunbär gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-baerenjunges": {
+      "title": "Bärenjunges",
+      "text": "Bärenjunges gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-dachs": {
+      "title": "Dachs am rechten Ufer",
+      "text": "Dachs am rechten Ufer gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "schild-natur-gluecklich": {
+      "title": "Schild Natur macht glücklich",
+      "text": "Schild Natur macht glücklich gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-specht": {
+      "title": "Specht am Baum",
+      "text": "Specht am Baum gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "tier-eichhoernchen-felsen": {
+      "title": "Eichhörnchen am Felsen",
+      "text": "Eichhörnchen am Felsen gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "natural-object-fels-angler": {
+      "title": "Felsen des Anglers",
+      "text": "Felsen des Anglers gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "natural-object-wasserbecken": {
+      "title": "Wasserbecken am Fall",
+      "text": "Wasserbecken am Fall gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "gebaeude-baumhaus-rechts": {
+      "title": "Baumhaus rechts",
+      "text": "Baumhaus rechts gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "architecture-seilbruecke": {
+      "title": "Seilbrücke",
+      "text": "Seilbrücke gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "person-wichtel-baumhaus-links": {
+      "title": "Wichtel auf der Seilbrücke",
+      "text": "Wichtel auf der Seilbrücke gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "person-wichtel-baumhaus-rechts": {
+      "title": "Wichtel am rechten Brückenende",
+      "text": "Wichtel am rechten Brückenende gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "detail-fenster-baumhaus-rechts": {
+      "title": "Leuchtendes Baumhausfenster",
+      "text": "Leuchtendes Baumhausfenster gehört zu einem kleinen Abenteuer im Wichtelwald."
+    },
+    "plant-baumkrone-rechts": {
+      "title": "Baumkrone rechts",
+      "text": "Baumkrone rechts gehört zu einem kleinen Abenteuer im Wichtelwald."
+    }
+  }
+}

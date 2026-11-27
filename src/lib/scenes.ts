@@ -6,7 +6,6 @@ import type {
   Annotation,
   SearchTask,
 } from '../types';
-
 /** Basis-URL unter der die Szenenordner liegen (relative zu public/). */
 const SCENES_BASE = 'scenes';
 
@@ -39,7 +38,7 @@ export async function loadScene(entry: SceneEntry): Promise<Scene> {
     .filter((a) => a.id !== root?.id)
     .sort(byInteractionPriority(byId));
 
-  const stories = await loadStories(entry.id);
+  const searchTasks = await loadTasks(entry.id);
 
   return {
     id: entry.id,
@@ -47,29 +46,45 @@ export async function loadScene(entry: SceneEntry): Promise<Scene> {
     imageSrc: `${dir}/${meta.image.fileName}`,
     hotspots,
     root,
-    stories,
+    searchTasks: searchTasks ?? undefined,
   };
 }
 
+/** Gibt die Geschichte für eine Annotation zurück. Quelle ist die in `meta.json`
+ * eingebettete `story`-Eigenschaft der Annotation; `title` wird aus der
+ * Annotation selbst übernommen. Liefert `undefined`, wenn keine Geschichte
+ * hinterlegt ist. */
+export function storyFor(scene: Scene, annotationId: string): SceneStory | undefined {
+  const annotation = scene.meta.annotations.find((a) => a.id === annotationId);
+  if (!annotation?.story) return undefined;
+  return { title: annotation.title, text: annotation.story };
+}
+
 /**
- * Lädt die optionale story.json eines Szenenordners.
- * Struktur: { "stories": { "<annotationId>": { "title", "text" }, ... } }
- * Gibt ein leeres Objekt zurück, wenn keine story.json vorhanden ist.
+ * Lädt die optionale task.json eines Szenenordners.
+ * Struktur: { "tasks": [ { "id", "targetId", "targetName", "instruction",
+ * "hint", "praise" }, ... ] }
+ * Gibt null zurück, wenn keine task.json vorhanden ist oder sie keine
+ * Aufgaben enthält (dann greift die automatische Generierung).
  */
-async function loadStories(sceneId: string): Promise<Record<string, SceneStory>> {
+async function loadTasks(sceneId: string): Promise<SearchTask[] | null> {
   try {
-    const res = await fetch(`${SCENES_BASE}/${sceneId}/story.json`);
-    if (!res.ok) return {};
-    const data = (await res.json()) as { stories?: Record<string, SceneStory> };
-    return data.stories ?? {};
+    const res = await fetch(`${SCENES_BASE}/${sceneId}/task.json`);
+    if (!res.ok) return null;
+    const data = (await res.json()) as { tasks?: SearchTask[] };
+    return data.tasks && data.tasks.length ? data.tasks : null;
   } catch {
-    return {};
+    return null;
   }
 }
 
-/** Gibt die Geschichte für eine Annotation zurück, falls vorhanden. */
-export function storyFor(scene: Scene, annotationId: string): SceneStory | undefined {
-  return scene.stories[annotationId];
+/**
+ * Gibt die Such-Aufgaben einer Szene zurück. Kuratierte Aufgaben aus der
+ * task.json (falls vorhanden) haben Vorrang; sonst werden Aufgaben
+ * automatisch aus den Annotationen generiert.
+ */
+export function tasksFor(scene: Scene): SearchTask[] {
+  return scene.searchTasks ?? generateSearchTasks(scene);
 }
 
 /** Lädt alle registrierten Szenen parallel. */

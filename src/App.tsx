@@ -3,7 +3,7 @@ import type { Scene, Annotation, SceneStory, SearchTask } from './types';
 import { useSceneData } from './hooks/useSceneData';
 import { useSpeech } from './hooks/useSpeech';
 import { SceneOverlay } from './components/SceneOverlay';
-import { generateSearchTasks, sceneDisplayName, storyFor } from './lib/scenes';
+import { tasksFor, sceneDisplayName, storyFor } from './lib/scenes';
 import './App.css';
 
 /* ─── tiny confetti burst component ─── */
@@ -52,10 +52,10 @@ function App() {
 
   const scene: Scene | undefined = scenes[currentSceneIndex];
 
-  // Aufgaben pro Szene werden aus den Annotationen generiert (bis task.json existiert).
+  // Aufgaben pro Szene: kuratierte Aufgaben aus task.json, sonst generiert.
   const tasksByScene = useMemo(() => {
     const map = new Map<string, SearchTask[]>();
-    for (const s of scenes) map.set(s.id, generateSearchTasks(s));
+    for (const s of scenes) map.set(s.id, tasksFor(s));
     return map;
   }, [scenes]);
 

@@ -27,6 +27,8 @@ export interface Annotation {
   title: string;
   /** Kurzbeschreibung, die auch für Geschichten/Aufgaben genutzt wird */
   description: string;
+  /** Geschichte zu dieser Zone/Annotation (optional, eingebettet in meta.json) */
+  story?: string;
   /**
    * Semantische Kategorie:
    * "scene" | "architecture" | "building" | "sign" | "plant" | "natural-object" |
@@ -127,9 +129,16 @@ export interface Scene {
    * Schlüssel = Annotation-<id>. Leeres Objekt, wenn keine story.json vorhanden ist.
    */
   stories: Record<string, SceneStory>;
+  /**
+   * Kuratierte Such-Aufgaben aus der optionalen task.json.
+   * Gesetzt, wenn eine task.json mit Aufgaben vorhanden ist – sonst fallen
+   * die Aufgaben auf die automatische Generierung (generateSearchTasks) zurück.
+   */
+  searchTasks?: SearchTask[];
 }
 
-/** Eine Geschichte zu einer Zone/Annotation (aus story.json) */
+/** Eine Geschichte zu einer Zone/Annotation. Wird zur Laufzeit aus der
+ * `story`-Eigenschaft der jeweiligen Annotation in `meta.json` abgeleitet. */
 export interface SceneStory {
   title: string;
   text: string;
