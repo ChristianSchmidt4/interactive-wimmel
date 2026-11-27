@@ -17,6 +17,6 @@ import type { SceneEntry } from '../types';
 export const sceneIndex: SceneEntry[] = [
   {
     id: 'schloss-weihnachtsmarkt',
-    metaPath: '/scenes/schloss-weihnachtsmarkt/meta.json',
+    metaPath: 'scenes/schloss-weihnachtsmarkt/meta.json',
   },
 ];
