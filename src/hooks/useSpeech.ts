@@ -125,6 +125,11 @@ export function useSpeech() {
 
       const synth = window.speechSynthesis;
 
+      // MDN Best Practice: synth.speaking-Check – verhindert doppelte Aufrufe
+      if (synth.speaking) {
+        log('Sprache läuft bereits – vorheriger Aufruf wird beendet');
+      }
+
       // Vorherige Jobs bereinigen – wichtig auf iOS, wo Pufferung passieren kann
       synth.cancel();
 
