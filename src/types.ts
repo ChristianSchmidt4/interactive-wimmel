@@ -125,11 +125,6 @@ export interface Scene {
   /** Die scene-Annotation (burn-out) der gesamten Szene, falls vorhanden */
   root: Annotation | null;
   /**
-   * Geschichten je Annotation (aus der optionalen story.json).
-   * Schlüssel = Annotation-<id>. Leeres Objekt, wenn keine story.json vorhanden ist.
-   */
-  stories: Record<string, SceneStory>;
-  /**
    * Kuratierte Such-Aufgaben aus der optionalen task.json.
    * Gesetzt, wenn eine task.json mit Aufgaben vorhanden ist – sonst fallen
    * die Aufgaben auf die automatische Generierung (generateSearchTasks) zurück.

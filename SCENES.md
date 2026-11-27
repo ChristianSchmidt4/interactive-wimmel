@@ -13,17 +13,20 @@ geladen):
 ```
 public/scenes/
 └── schloss-weihnachtsmarkt/          ← eine Szene = ein Ordner
-    ├── meta.json                     ← Pflicht: beschreibt Bild + Overlays
+    ├── meta.json                     ← Pflicht: Bild + Overlays + Geschichten
     ├── scene.png                     ← Pflicht: das Szenenbild
-    ├── story.json                    ← optional: Geschichte (wird generiert)
     └── task.json                     ← optional: Such-Aufgaben (wird generiert)
 ```
 
-- **`meta.json`** – das Herzstück. Enthält Bild-Metadaten und alle Overlays
-  (Annotationen mit Polygonen).
+- **`meta.json`** – das Herzstück. Enthält Bild-Metadaten, alle Overlays
+  (Annotationen mit Polygonen) sowie – direkt in jeder Annotation – deren
+  **Geschichte** (`story`).
 - **Bild** – das Szenenbild in Pixelgröße, die in `meta.json.image` steht.
-- **`story.json` / `task.json`** – optional. Vorgesehen für automatisch aus der
-  Meta-Datei generierte Geschichte und Aufgaben.
+- **`task.json`** – optional. Vorgesehen für automatisch aus der Meta-Datei
+  generierte Such-Aufgaben.
+
+> **Wichtig:** Geschichten liegen **ausschließlich** in `meta.json` (Feld
+> `story` je Annotation). Eine separate `story.json` gibt es **nicht** mehr.
 
 ## Eine neue Szene hinzufügen
 
@@ -62,7 +65,8 @@ Jede Annotation beschreibt einen klickbaren Bereich auf dem Bild:
 {
   "id": "gebaeude-burgtor",            // eindeutig innerhalb der Szene
   "title": "Beleuchtetes Burgtor",     // Anzeigename
-  "description": "Großer Rundbogen ...", // Kurzbeschreibung (auch für Story/Aufgaben)
+  "description": "Großer Rundbogen ...", // Kurzbeschreibung (auch für Aufgaben)
+  "story": "Großer Rundbogen ...",     // optionale Geschichte dieser Zone/Annotation
   "category": "building",              // scene|architecture|building|sign|plant|
                                        // natural-object|person|group|animal|
                                        // furniture|toy|tool|food|other
@@ -94,45 +98,50 @@ Jede Annotation beschreibt einen klickbaren Bereich auf dem Bild:
 
 ## Aufgabengenerierung (aktueller Stand)
 
-`src/lib/scenes.ts` → `generateSearchTasks(scene)` erzeugt **automatisch**
-Such-Aufgaben aus den Annotationen der Szene (eine Aufgabe je Objekt-Overlay,
-mit Instruktion, Hinweis und Lob). Solange noch keine `task.json` im
-Szenenordner liegt, ist dies der Standardweg.
+`src/lib/scenes.ts` → `tasksFor(scene)` liefert die Such-Aufgaben einer Szene:
 
-Geplante, optionale Erweiterung:
+- Liegt eine **`task.json`** im Szenenordner vor, haben diese **kuratierten**
+  Aufgaben Vorrang (Laden per `loadTasks`).
+- Sonst erzeugt `generateSearchTasks(scene)` die Aufgaben **automatisch** aus
+  den Objekt-Annotationen (eine Aufgabe je Objekt-Overlay, mit Instruktion,
+  Hinweis und Lob).
 
-- **`task.json`** – handkuratierte Aufgaben, die Vorrang vor der Generierung
-  haben.
-
-## Geschichten je Zone / Objekt (umgesetzt)
-
-Jede Szene kann eine optionale **`story.json`** enthalten. Sie wird beim Laden
-mit ausgelesen, und beim **Klick auf ein Overlay** (Bild) im Spiel wird die
-Geschichte des angeklickten Objekts/Bereichs eingeblendet und vorgelesen.
-
-`story.json`-Struktur:
+`task.json`-Struktur:
 
 ```jsonc
 {
   "schemaVersion": "1.0",
-  "sceneId": "schloss-weihnachtsmarkt",
-  "stories": {
-    "<annotationId>": {
-      "title": "Weihnachtskarussell",
-      "text": "Beleuchtetes Karussell mit Pferden ..."
+  "sceneId": "wald-szene",
+  "tasks": [
+    {
+      "id": "task-<annotationId>",
+      "targetId": "<annotationId>",
+      "targetName": "Eule auf dem Ast",
+      "instruction": "Finde: Eule auf dem Ast",
+      "hint": "Eule auf dem Ast ... 👀",
+      "praise": "Super gemacht! Du hast „eule auf dem ast“ gefunden! 🎉"
     }
-  }
+  ]
 }
 ```
 
-- Schlüssel ist die `id` einer Annotation aus `meta.json`.
+## Geschichten je Zone / Objekt (umgesetzt)
+
+Die Geschichte jeder Zone/Annotation wird **direkt in `meta.json`** als Feld
+`story` an der jeweiligen Annotation hinterlegt (kein separates `story.json`).
+Beim **Klick auf ein Overlay** (Bild) im Spiel wird die Geschichte des
+angeklickten Objekts/Bereichs eingeblendet und vorgelesen.
+
+In `src/lib/scenes.ts` liest `storyFor(scene, annotationId)` das Feld:
+`title` wird aus der Annotation übernommen, `text` ist der Feldwert `story`.
+
 - **Jede Annotation** (Objekte wie Burgtor, Weihnachtsbaum, Marktstände,
   Personen, Tiere – aber auch die **Zonen** mit `level: "scene"`, z. B.
   Karussell/Streichelzoo) erhält ihre eigene Geschichte.
 - Zonen (`scene`-Level, außer der Root-Szene) werden zusätzlich als klickbare
   Overlays dargestellt, damit auch ihre Geschichte abrufbar ist.
-- Fehlt `story.json`, bleibt das Spiel wie bisher funktionsfähig und zeigt nur
-  Hinweis + Lob an.
+- Fehlt `story` an einer Annotation, bleibt das Spiel funktionsfähig und zeigt
+  nur Hinweis + Lob an.
 
 ## Klick-Priorität bei überlappenden Overlays
 
@@ -158,9 +167,9 @@ und bleibt klickbar, ohne dass der Zaun seine Geschichte verliert.
 
 | Datei | Zweck |
 |-------|-------|
-| `src/types.ts` | Typen: `SceneMeta`, `Annotation`, `Scene`, `SearchTask` |
+| `src/types.ts` | Typen: `SceneMeta`, `Annotation` (inkl. `story`), `Scene`, `SearchTask` |
 | `src/data/sceneIndex.ts` | Registrierung aller Szenenordner |
-| `src/lib/scenes.ts` | Laden der Meta-Dateien + Aufgabengenerierung |
+| `src/lib/scenes.ts` | Laden der Meta-Dateien, Story-Quelle (`storyFor`), Aufgabengenerierung (`tasksFor`) |
 | `src/hooks/useSceneData.ts` | Lädt alle Szenen beim App-Start |
 | `src/components/SceneOverlay.tsx` | Zeichnet Bild + klickbare Overlays |
 | `src/App.tsx` | Start-/Spielansicht |

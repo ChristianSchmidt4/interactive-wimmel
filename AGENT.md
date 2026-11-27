@@ -17,10 +17,10 @@ hartcodierten Szenen**.
 
 ```
 public/scenes/<sceneId>/
-├── meta.json   Pflicht: beschreibt Bild + alle Overlays (Annotationen mit Polygonen)
+├── meta.json   Pflicht: beschreibt Bild + alle Overlays (Annotationen).
+│               Jede Annotation enthält optional ihre Geschichte (`story`).
 ├── <bild>      Pflicht: das Szenenbild (z. B. scene.png)
-├── story.json  optional: Geschichten je Annotation
-└── task.json   optional: kuratierte Such-Aufgaben (noch nicht implementiert)
+└── task.json   optional: kuratierte Such-Aufgaben (Vorrang vor Generierung)
 ```
 
 - Die App wurde **komplett umgestellt** auf diese dateibasierte Struktur
@@ -38,6 +38,9 @@ public/scenes/<sceneId>/
 - Weitere Annotationen mit `level: "scene"` sind **Zonen** (z. B. Karussell,
   Streichelzoo). Diese SIND klickbare Overlays, damit man ihre Geschichte
   abrufen kann.
+- **Geschichten liegen ausschließlich in `meta.json`** als optionales Feld
+  `story` an jeder Annotation (kein separates `story.json`). `storyFor` in
+  `src/lib/scenes.ts` liest diesen Wert aus.
 - `polygon` = Pixelkoordinaten; `boundingBox` = Pixel; `center` = Pixel;
   `normalizedPolygon` = auf [0,1] normalisiert (x/width, y/height) und muss
   konsistent dazu sein.
@@ -59,26 +62,27 @@ verhaltensrelevant (alle überlappenden Elemente sollen erreichbar bleiben).
 
 ## Geschichten (umgesetzt)
 
-- `story.json` pro Szene, Struktur:
-  `{ "schemaVersion", "sceneId", "stories": { "<annotationId>": { "title", "text" } } }`.
-- **Jede Annotation** (Objekte, Details und Zonen) hat eine eigene Geschichte.
+- Geschichten sind **in `meta.json`** als `story`-Feld an jeder Annotation
+  hinterlegt (es gibt **kein** separates `story.json` mehr).
 - Beim **Klick auf ein Overlay** in der App wird die Geschichte eingeblendet und
-  per `useSpeech` vorgelesen (deutsch).
-- Fehlt `story.json`, funktioniert das Spiel weiterhin (nur Hinweis + Lob).
+  per `useSpeech` vorgelesen (deutsch). `storyFor(scene, id)` in
+  `src/lib/scenes.ts` liest `title` und `story` aus der Annotation.
+- Fehlt `story`, funktioniert das Spiel weiterhin (nur Hinweis + Lob).
 
 ## Aufgaben (Stand)
 
-- `generateSearchTasks(scene)` in `src/lib/scenes.ts` erzeugt **automatisch**
-  Such-Aufgaben aus den Objekt-Annotationen (`level: "object"`).
-- Später optional: `task.json` (kuratierte Aufgaben) mit Vorrang.
+- `tasksFor(scene)` in `src/lib/scenes.ts`: Hat eine Szene eine **`task.json`**,
+  werden deren kuratierte Aufgaben verwendet (Vorrang).
+- Ohne `task.json` erzeugt `generateSearchTasks(scene)` die Such-Aufgaben
+  automatisch aus den Objekt-Annotationen (`level: "object"`).
 
 ## Zuordnung im Code
 
 | Datei | Zweck |
 |-------|-------|
-| `src/types.ts` | Typen `SceneMeta`, `Annotation`, `Scene`, `SceneStory`, `SearchTask` |
+| `src/types.ts` | Typen `SceneMeta`, `Annotation` (inkl. `story`), `Scene`, `SceneStory`, `SearchTask` |
 | `src/data/sceneIndex.ts` | Registrierung aller Szenenordner |
-| `src/lib/scenes.ts` | Laden von `meta.json` + `story.json`, Aufgabengenerierung, Klick-Priorität |
+| `src/lib/scenes.ts` | Laden von `meta.json`, Story-Quelle (`storyFor`), Aufgaben (`tasksFor`/`generateSearchTasks`), Klick-Priorität |
 | `src/hooks/useSceneData.ts` | Lädt alle Szenen beim App-Start |
 | `src/components/SceneOverlay.tsx` | Zeichnet Bild + klickbare Overlays |
 | `src/App.tsx` | Start-/Spielansicht, Story-Panel |
