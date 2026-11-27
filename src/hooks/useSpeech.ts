@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef } from 'react';
 
 /* ──────────────────────────────────────────────────────────────
  *  useSpeech – iOS-sichere Web Speech API (speechSynthesis)
@@ -20,8 +20,6 @@ import { useCallback, useEffect, useRef, useState } from 'react';
  *  4. Pufferung / Queuing durch speechSynthesis
  *     => cancel() vor speak() räumt den Puffer auf.
  * ────────────────────────────────────────────────────────────── */
-
-type VoiceInfo = { voice: SpeechSynthesisVoice; label: string };
 
 const DEBUG = true; // Auf iOS in Safari: DevTools → Console anzeigen
 
@@ -71,7 +69,6 @@ function findGermanVoice(voices: SpeechSynthesisVoice[]): SpeechSynthesisVoice |
 
 export function useSpeech() {
   /* ── State ─────────────────────────────────────────────── */
-  const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
   const voicesReadyRef = useRef(false);
 
   /* ── Stimmen initialisieren ────────────────────────────── */
@@ -83,11 +80,10 @@ export function useSpeech() {
 
     const synth = window.speechSynthesis;
 
-    /** Stimmen holen und im State speichern */
+    /** Stimmen holen und bereitzuhalten */
     const loadVoices = () => {
       const loaded = synth.getVoices();
       log('Stimmen geladen:', loaded.length, loaded.map((v) => `${v.name} (${v.lang})`));
-      setVoices(loaded);
       if (loaded.length > 0) {
         voicesReadyRef.current = true;
       }
@@ -147,7 +143,6 @@ export function useSpeech() {
         log('Voices noch leer, versuche Nachladen...');
         const refreshed = synth.getVoices();
         if (refreshed.length > 0) {
-          setVoices(refreshed);
           voicesReadyRef.current = true;
         }
       }
