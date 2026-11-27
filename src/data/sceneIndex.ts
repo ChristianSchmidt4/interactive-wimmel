@@ -19,4 +19,8 @@ export const sceneIndex: SceneEntry[] = [
     id: 'schloss-weihnachtsmarkt',
     metaPath: 'scenes/schloss-weihnachtsmarkt/meta.json',
   },
+  {
+    id: 'wald-szene',
+    metaPath: 'scenes/wald-szene/meta.json',
+  },
 ];

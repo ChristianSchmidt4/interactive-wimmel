@@ -1,0 +1,10294 @@
+{
+  "schemaVersion": "1.0",
+  "image": {
+    "fileName": "scene.png",
+    "width": 3072,
+    "height": 2048,
+    "format": "png",
+    "theme": "Lustige Waldtiere und Wichtel",
+    "description": "Detailreiche, familienfreundliche Wimmelbuchszene in einem märchenhaften Wald."
+  },
+  "annotations": [
+    {
+      "id": "szene-wichtelbaum",
+      "title": "Wichtelbaum und Feuerstelle",
+      "description": "Großer bewohnter Baum mit Wichteln, Feuerstelle und Waldtieren im linken Bildbereich.",
+      "story": "Wichtelbaum und Feuerstelle gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "scene",
+      "subcategory": "scene",
+      "level": "scene",
+      "polygon": [
+        [
+          148,
+          0
+        ],
+        [
+          1092,
+          0
+        ],
+        [
+          1240,
+          196
+        ],
+        [
+          1240,
+          1444
+        ],
+        [
+          1092,
+          1640
+        ],
+        [
+          148,
+          1640
+        ],
+        [
+          0,
+          1444
+        ],
+        [
+          0,
+          196
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.0482,
+          0.0
+        ],
+        [
+          0.3555,
+          0.0
+        ],
+        [
+          0.4036,
+          0.0957
+        ],
+        [
+          0.4036,
+          0.7051
+        ],
+        [
+          0.3555,
+          0.8008
+        ],
+        [
+          0.0482,
+          0.8008
+        ],
+        [
+          0.0,
+          0.7051
+        ],
+        [
+          0.0,
+          0.0957
+        ]
+      ],
+      "boundingBox": {
+        "x": 0,
+        "y": 0,
+        "width": 1240,
+        "height": 1640
+      },
+      "center": {
+        "x": 620,
+        "y": 820
+      },
+      "occluded": false,
+      "truncated": true,
+      "relatedIds": [],
+      "tags": [
+        "scene",
+        "wichtelbaum und feuerstelle"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": ""
+    },
+    {
+      "id": "szene-waldsee",
+      "title": "Waldsee und Bergpanorama",
+      "description": "See, Steg, Segelboot und Berge bilden den Hintergrund.",
+      "story": "Waldsee und Bergpanorama gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "scene",
+      "subcategory": "scene",
+      "level": "scene",
+      "polygon": [
+        [
+          1302,
+          0
+        ],
+        [
+          1958,
+          0
+        ],
+        [
+          2060,
+          120
+        ],
+        [
+          2060,
+          880
+        ],
+        [
+          1958,
+          1000
+        ],
+        [
+          1302,
+          1000
+        ],
+        [
+          1200,
+          880
+        ],
+        [
+          1200,
+          120
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.4238,
+          0.0
+        ],
+        [
+          0.6374,
+          0.0
+        ],
+        [
+          0.6706,
+          0.0586
+        ],
+        [
+          0.6706,
+          0.4297
+        ],
+        [
+          0.6374,
+          0.4883
+        ],
+        [
+          0.4238,
+          0.4883
+        ],
+        [
+          0.3906,
+          0.4297
+        ],
+        [
+          0.3906,
+          0.0586
+        ]
+      ],
+      "boundingBox": {
+        "x": 1200,
+        "y": 0,
+        "width": 860,
+        "height": 1000
+      },
+      "center": {
+        "x": 1630,
+        "y": 500
+      },
+      "occluded": false,
+      "truncated": true,
+      "relatedIds": [],
+      "tags": [
+        "scene",
+        "waldsee und bergpanorama"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": ""
+    },
+    {
+      "id": "szene-bachbruecke",
+      "title": "Bach mit Steinbrücke",
+      "description": "Geschwungener Bach mit Brücke, Felsen und Wasservögeln.",
+      "story": "Bach mit Steinbrücke gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "scene",
+      "subcategory": "scene",
+      "level": "scene",
+      "polygon": [
+        [
+          1306,
+          860
+        ],
+        [
+          2234,
+          860
+        ],
+        [
+          2380,
+          1002
+        ],
+        [
+          2380,
+          1906
+        ],
+        [
+          2234,
+          2048
+        ],
+        [
+          1306,
+          2048
+        ],
+        [
+          1160,
+          1906
+        ],
+        [
+          1160,
+          1002
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.4251,
+          0.4199
+        ],
+        [
+          0.7272,
+          0.4199
+        ],
+        [
+          0.7747,
+          0.4893
+        ],
+        [
+          0.7747,
+          0.9307
+        ],
+        [
+          0.7272,
+          1.0
+        ],
+        [
+          0.4251,
+          1.0
+        ],
+        [
+          0.3776,
+          0.9307
+        ],
+        [
+          0.3776,
+          0.4893
+        ]
+      ],
+      "boundingBox": {
+        "x": 1160,
+        "y": 860,
+        "width": 1220,
+        "height": 1188
+      },
+      "center": {
+        "x": 1770,
+        "y": 1454
+      },
+      "occluded": false,
+      "truncated": true,
+      "relatedIds": [],
+      "tags": [
+        "scene",
+        "bach mit steinbrücke"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": ""
+    },
+    {
+      "id": "szene-wasserfall",
+      "title": "Wasserfall und Bärenfelsen",
+      "description": "Wasserfall, Felsen und eine Bärenfamilie im rechten Bildbereich.",
+      "story": "Wasserfall und Bärenfelsen gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "scene",
+      "subcategory": "scene",
+      "level": "scene",
+      "polygon": [
+        [
+          2146,
+          380
+        ],
+        [
+          2946,
+          380
+        ],
+        [
+          3072,
+          528
+        ],
+        [
+          3072,
+          1472
+        ],
+        [
+          2946,
+          1620
+        ],
+        [
+          2146,
+          1620
+        ],
+        [
+          2020,
+          1472
+        ],
+        [
+          2020,
+          528
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.6986,
+          0.1855
+        ],
+        [
+          0.959,
+          0.1855
+        ],
+        [
+          1.0,
+          0.2578
+        ],
+        [
+          1.0,
+          0.7188
+        ],
+        [
+          0.959,
+          0.791
+        ],
+        [
+          0.6986,
+          0.791
+        ],
+        [
+          0.6576,
+          0.7188
+        ],
+        [
+          0.6576,
+          0.2578
+        ]
+      ],
+      "boundingBox": {
+        "x": 2020,
+        "y": 380,
+        "width": 1052,
+        "height": 1240
+      },
+      "center": {
+        "x": 2546,
+        "y": 1000
+      },
+      "occluded": false,
+      "truncated": true,
+      "relatedIds": [],
+      "tags": [
+        "scene",
+        "wasserfall und bärenfelsen"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": ""
+    },
+    {
+      "id": "szene-baumhaus",
+      "title": "Baumhaus am Seilsteg",
+      "description": "Baumhausplattform mit Seilbrücke und zwei Wichteln.",
+      "story": "Baumhaus am Seilsteg gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "scene",
+      "subcategory": "scene",
+      "level": "scene",
+      "polygon": [
+        [
+          2286,
+          0
+        ],
+        [
+          2966,
+          0
+        ],
+        [
+          3072,
+          60
+        ],
+        [
+          3072,
+          440
+        ],
+        [
+          2966,
+          500
+        ],
+        [
+          2286,
+          500
+        ],
+        [
+          2180,
+          440
+        ],
+        [
+          2180,
+          60
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.7441,
+          0.0
+        ],
+        [
+          0.9655,
+          0.0
+        ],
+        [
+          1.0,
+          0.0293
+        ],
+        [
+          1.0,
+          0.2148
+        ],
+        [
+          0.9655,
+          0.2441
+        ],
+        [
+          0.7441,
+          0.2441
+        ],
+        [
+          0.7096,
+          0.2148
+        ],
+        [
+          0.7096,
+          0.0293
+        ]
+      ],
+      "boundingBox": {
+        "x": 2180,
+        "y": 0,
+        "width": 892,
+        "height": 500
+      },
+      "center": {
+        "x": 2626,
+        "y": 250
+      },
+      "occluded": false,
+      "truncated": true,
+      "relatedIds": [],
+      "tags": [
+        "scene",
+        "baumhaus am seilsteg"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": ""
+    },
+    {
+      "id": "gebaeude-baumhaus-links",
+      "title": "Baumstammhaus",
+      "description": "Baumstammhaus ist in der Waldszene sichtbar.",
+      "story": "Baumstammhaus gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "building",
+      "subcategory": "building",
+      "level": "object",
+      "polygon": [
+        [
+          102,
+          0
+        ],
+        [
+          758,
+          0
+        ],
+        [
+          860,
+          150
+        ],
+        [
+          860,
+          1100
+        ],
+        [
+          758,
+          1250
+        ],
+        [
+          102,
+          1250
+        ],
+        [
+          0,
+          1100
+        ],
+        [
+          0,
+          150
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.0332,
+          0.0
+        ],
+        [
+          0.2467,
+          0.0
+        ],
+        [
+          0.2799,
+          0.0732
+        ],
+        [
+          0.2799,
+          0.5371
+        ],
+        [
+          0.2467,
+          0.6104
+        ],
+        [
+          0.0332,
+          0.6104
+        ],
+        [
+          0.0,
+          0.5371
+        ],
+        [
+          0.0,
+          0.0732
+        ]
+      ],
+      "boundingBox": {
+        "x": 0,
+        "y": 0,
+        "width": 860,
+        "height": 1250
+      },
+      "center": {
+        "x": 430,
+        "y": 625
+      },
+      "occluded": false,
+      "truncated": true,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "building",
+        "baumstammhaus"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "detail-fenster-oben-links",
+      "title": "Oberes Rundfenster",
+      "description": "Oberes Rundfenster ist in der Waldszene sichtbar.",
+      "story": "Oberes Rundfenster gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "architecture",
+      "subcategory": "architecture",
+      "level": "detail",
+      "polygon": [
+        [
+          16,
+          44
+        ],
+        [
+          124,
+          44
+        ],
+        [
+          140,
+          66
+        ],
+        [
+          140,
+          212
+        ],
+        [
+          124,
+          234
+        ],
+        [
+          16,
+          234
+        ],
+        [
+          0,
+          212
+        ],
+        [
+          0,
+          66
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.0052,
+          0.0215
+        ],
+        [
+          0.0404,
+          0.0215
+        ],
+        [
+          0.0456,
+          0.0322
+        ],
+        [
+          0.0456,
+          0.1035
+        ],
+        [
+          0.0404,
+          0.1143
+        ],
+        [
+          0.0052,
+          0.1143
+        ],
+        [
+          0.0,
+          0.1035
+        ],
+        [
+          0.0,
+          0.0322
+        ]
+      ],
+      "boundingBox": {
+        "x": 0,
+        "y": 44,
+        "width": 140,
+        "height": 190
+      },
+      "center": {
+        "x": 70,
+        "y": 139
+      },
+      "occluded": false,
+      "truncated": true,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "architecture",
+        "oberes rundfenster"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "tier-eichhoernchen-ast",
+      "title": "Eichhörnchen auf dem Ast",
+      "description": "Eichhörnchen auf dem Ast ist in der Waldszene sichtbar.",
+      "story": "Eichhörnchen auf dem Ast gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          170,
+          84
+        ],
+        [
+          310,
+          84
+        ],
+        [
+          330,
+          112
+        ],
+        [
+          330,
+          296
+        ],
+        [
+          310,
+          324
+        ],
+        [
+          170,
+          324
+        ],
+        [
+          150,
+          296
+        ],
+        [
+          150,
+          112
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.0553,
+          0.041
+        ],
+        [
+          0.1009,
+          0.041
+        ],
+        [
+          0.1074,
+          0.0547
+        ],
+        [
+          0.1074,
+          0.1445
+        ],
+        [
+          0.1009,
+          0.1582
+        ],
+        [
+          0.0553,
+          0.1582
+        ],
+        [
+          0.0488,
+          0.1445
+        ],
+        [
+          0.0488,
+          0.0547
+        ]
+      ],
+      "boundingBox": {
+        "x": 150,
+        "y": 84,
+        "width": 180,
+        "height": 240
+      },
+      "center": {
+        "x": 240,
+        "y": 204
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "animal",
+        "eichhörnchen auf dem ast"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "detail-fenster-oben-mitte",
+      "title": "Fenster im Stamm",
+      "description": "Fenster im Stamm ist in der Waldszene sichtbar.",
+      "story": "Fenster im Stamm gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "architecture",
+      "subcategory": "architecture",
+      "level": "detail",
+      "polygon": [
+        [
+          534,
+          90
+        ],
+        [
+          636,
+          90
+        ],
+        [
+          650,
+          114
+        ],
+        [
+          650,
+          266
+        ],
+        [
+          636,
+          290
+        ],
+        [
+          534,
+          290
+        ],
+        [
+          520,
+          266
+        ],
+        [
+          520,
+          114
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.1738,
+          0.0439
+        ],
+        [
+          0.207,
+          0.0439
+        ],
+        [
+          0.2116,
+          0.0557
+        ],
+        [
+          0.2116,
+          0.1299
+        ],
+        [
+          0.207,
+          0.1416
+        ],
+        [
+          0.1738,
+          0.1416
+        ],
+        [
+          0.1693,
+          0.1299
+        ],
+        [
+          0.1693,
+          0.0557
+        ]
+      ],
+      "boundingBox": {
+        "x": 520,
+        "y": 90,
+        "width": 130,
+        "height": 200
+      },
+      "center": {
+        "x": 585,
+        "y": 190
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "architecture",
+        "fenster im stamm"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "tier-eule-ast",
+      "title": "Eule auf dem Ast",
+      "description": "Eule auf dem Ast ist in der Waldszene sichtbar.",
+      "story": "Eule auf dem Ast gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          698,
+          110
+        ],
+        [
+          822,
+          110
+        ],
+        [
+          840,
+          138
+        ],
+        [
+          840,
+          322
+        ],
+        [
+          822,
+          350
+        ],
+        [
+          698,
+          350
+        ],
+        [
+          680,
+          322
+        ],
+        [
+          680,
+          138
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.2272,
+          0.0537
+        ],
+        [
+          0.2676,
+          0.0537
+        ],
+        [
+          0.2734,
+          0.0674
+        ],
+        [
+          0.2734,
+          0.1572
+        ],
+        [
+          0.2676,
+          0.1709
+        ],
+        [
+          0.2272,
+          0.1709
+        ],
+        [
+          0.2214,
+          0.1572
+        ],
+        [
+          0.2214,
+          0.0674
+        ]
+      ],
+      "boundingBox": {
+        "x": 680,
+        "y": 110,
+        "width": 160,
+        "height": 240
+      },
+      "center": {
+        "x": 760,
+        "y": 230
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "animal",
+        "eule auf dem ast"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "gebaeude-vogelhaus",
+      "title": "Vogelhaus",
+      "description": "Vogelhaus ist in der Waldszene sichtbar.",
+      "story": "Vogelhaus gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "building",
+      "subcategory": "building",
+      "level": "object",
+      "polygon": [
+        [
+          1074,
+          210
+        ],
+        [
+          1176,
+          210
+        ],
+        [
+          1190,
+          234
+        ],
+        [
+          1190,
+          396
+        ],
+        [
+          1176,
+          420
+        ],
+        [
+          1074,
+          420
+        ],
+        [
+          1060,
+          396
+        ],
+        [
+          1060,
+          234
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.3496,
+          0.1025
+        ],
+        [
+          0.3828,
+          0.1025
+        ],
+        [
+          0.3874,
+          0.1143
+        ],
+        [
+          0.3874,
+          0.1934
+        ],
+        [
+          0.3828,
+          0.2051
+        ],
+        [
+          0.3496,
+          0.2051
+        ],
+        [
+          0.3451,
+          0.1934
+        ],
+        [
+          0.3451,
+          0.1143
+        ]
+      ],
+      "boundingBox": {
+        "x": 1060,
+        "y": 210,
+        "width": 130,
+        "height": 210
+      },
+      "center": {
+        "x": 1125,
+        "y": 315
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "building",
+        "vogelhaus"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "tier-schmetterling-gelb",
+      "title": "Gelber Schmetterling",
+      "description": "Gelber Schmetterling ist in der Waldszene sichtbar.",
+      "story": "Gelber Schmetterling gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          1258,
+          230
+        ],
+        [
+          1312,
+          230
+        ],
+        [
+          1320,
+          238
+        ],
+        [
+          1320,
+          292
+        ],
+        [
+          1312,
+          300
+        ],
+        [
+          1258,
+          300
+        ],
+        [
+          1250,
+          292
+        ],
+        [
+          1250,
+          238
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.4095,
+          0.1123
+        ],
+        [
+          0.4271,
+          0.1123
+        ],
+        [
+          0.4297,
+          0.1162
+        ],
+        [
+          0.4297,
+          0.1426
+        ],
+        [
+          0.4271,
+          0.1465
+        ],
+        [
+          0.4095,
+          0.1465
+        ],
+        [
+          0.4069,
+          0.1426
+        ],
+        [
+          0.4069,
+          0.1162
+        ]
+      ],
+      "boundingBox": {
+        "x": 1250,
+        "y": 230,
+        "width": 70,
+        "height": 70
+      },
+      "center": {
+        "x": 1285,
+        "y": 265
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "animal",
+        "gelber schmetterling"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "schild-willkommen",
+      "title": "Willkommensschild",
+      "description": "Willkommensschild ist in der Waldszene sichtbar.",
+      "story": "Willkommensschild gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "sign",
+      "subcategory": "sign",
+      "level": "object",
+      "polygon": [
+        [
+          268,
+          460
+        ],
+        [
+          572,
+          460
+        ],
+        [
+          620,
+          484
+        ],
+        [
+          620,
+          636
+        ],
+        [
+          572,
+          660
+        ],
+        [
+          268,
+          660
+        ],
+        [
+          220,
+          636
+        ],
+        [
+          220,
+          484
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.0872,
+          0.2246
+        ],
+        [
+          0.1862,
+          0.2246
+        ],
+        [
+          0.2018,
+          0.2363
+        ],
+        [
+          0.2018,
+          0.3105
+        ],
+        [
+          0.1862,
+          0.3223
+        ],
+        [
+          0.0872,
+          0.3223
+        ],
+        [
+          0.0716,
+          0.3105
+        ],
+        [
+          0.0716,
+          0.2363
+        ]
+      ],
+      "boundingBox": {
+        "x": 220,
+        "y": 460,
+        "width": 400,
+        "height": 200
+      },
+      "center": {
+        "x": 420,
+        "y": 560
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "sign",
+        "willkommensschild"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "detail-laterne-haengend",
+      "title": "Hängende Laterne",
+      "description": "Hängende Laterne ist in der Waldszene sichtbar.",
+      "story": "Hängende Laterne gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "other",
+      "subcategory": "other",
+      "level": "detail",
+      "polygon": [
+        [
+          852,
+          470
+        ],
+        [
+          938,
+          470
+        ],
+        [
+          950,
+          492
+        ],
+        [
+          950,
+          638
+        ],
+        [
+          938,
+          660
+        ],
+        [
+          852,
+          660
+        ],
+        [
+          840,
+          638
+        ],
+        [
+          840,
+          492
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.2773,
+          0.2295
+        ],
+        [
+          0.3053,
+          0.2295
+        ],
+        [
+          0.3092,
+          0.2402
+        ],
+        [
+          0.3092,
+          0.3115
+        ],
+        [
+          0.3053,
+          0.3223
+        ],
+        [
+          0.2773,
+          0.3223
+        ],
+        [
+          0.2734,
+          0.3115
+        ],
+        [
+          0.2734,
+          0.2402
+        ]
+      ],
+      "boundingBox": {
+        "x": 840,
+        "y": 470,
+        "width": 110,
+        "height": 190
+      },
+      "center": {
+        "x": 895,
+        "y": 565
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "other",
+        "hängende laterne"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "fenster-baumhaus-links",
+      "title": "Beleuchtetes Fenster links",
+      "description": "Beleuchtetes Fenster links ist in der Waldszene sichtbar.",
+      "story": "Beleuchtetes Fenster links gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "architecture",
+      "subcategory": "architecture",
+      "level": "detail",
+      "polygon": [
+        [
+          32,
+          610
+        ],
+        [
+          178,
+          610
+        ],
+        [
+          200,
+          634
+        ],
+        [
+          200,
+          796
+        ],
+        [
+          178,
+          820
+        ],
+        [
+          32,
+          820
+        ],
+        [
+          10,
+          796
+        ],
+        [
+          10,
+          634
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.0104,
+          0.2979
+        ],
+        [
+          0.0579,
+          0.2979
+        ],
+        [
+          0.0651,
+          0.3096
+        ],
+        [
+          0.0651,
+          0.3887
+        ],
+        [
+          0.0579,
+          0.4004
+        ],
+        [
+          0.0104,
+          0.4004
+        ],
+        [
+          0.0033,
+          0.3887
+        ],
+        [
+          0.0033,
+          0.3096
+        ]
+      ],
+      "boundingBox": {
+        "x": 10,
+        "y": 610,
+        "width": 190,
+        "height": 210
+      },
+      "center": {
+        "x": 105,
+        "y": 715
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "architecture",
+        "beleuchtetes fenster links"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "tuer-baumhaus",
+      "title": "Grüne Baumhaustür",
+      "description": "Grüne Baumhaustür ist in der Waldszene sichtbar.",
+      "story": "Grüne Baumhaustür gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "architecture",
+      "subcategory": "architecture",
+      "level": "detail",
+      "polygon": [
+        [
+          238,
+          700
+        ],
+        [
+          422,
+          700
+        ],
+        [
+          450,
+          752
+        ],
+        [
+          450,
+          1088
+        ],
+        [
+          422,
+          1140
+        ],
+        [
+          238,
+          1140
+        ],
+        [
+          210,
+          1088
+        ],
+        [
+          210,
+          752
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.0775,
+          0.3418
+        ],
+        [
+          0.1374,
+          0.3418
+        ],
+        [
+          0.1465,
+          0.3672
+        ],
+        [
+          0.1465,
+          0.5312
+        ],
+        [
+          0.1374,
+          0.5566
+        ],
+        [
+          0.0775,
+          0.5566
+        ],
+        [
+          0.0684,
+          0.5312
+        ],
+        [
+          0.0684,
+          0.3672
+        ]
+      ],
+      "boundingBox": {
+        "x": 210,
+        "y": 700,
+        "width": 240,
+        "height": 440
+      },
+      "center": {
+        "x": 330,
+        "y": 920
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "architecture",
+        "grüne baumhaustür"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "fenster-baumhaus-rechts",
+      "title": "Beleuchtetes Fenster rechts",
+      "description": "Beleuchtetes Fenster rechts ist in der Waldszene sichtbar.",
+      "story": "Beleuchtetes Fenster rechts gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "architecture",
+      "subcategory": "architecture",
+      "level": "detail",
+      "polygon": [
+        [
+          656,
+          700
+        ],
+        [
+          764,
+          700
+        ],
+        [
+          780,
+          730
+        ],
+        [
+          780,
+          930
+        ],
+        [
+          764,
+          960
+        ],
+        [
+          656,
+          960
+        ],
+        [
+          640,
+          930
+        ],
+        [
+          640,
+          730
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.2135,
+          0.3418
+        ],
+        [
+          0.2487,
+          0.3418
+        ],
+        [
+          0.2539,
+          0.3564
+        ],
+        [
+          0.2539,
+          0.4541
+        ],
+        [
+          0.2487,
+          0.4688
+        ],
+        [
+          0.2135,
+          0.4688
+        ],
+        [
+          0.2083,
+          0.4541
+        ],
+        [
+          0.2083,
+          0.3564
+        ]
+      ],
+      "boundingBox": {
+        "x": 640,
+        "y": 700,
+        "width": 140,
+        "height": 260
+      },
+      "center": {
+        "x": 710,
+        "y": 830
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "architecture",
+        "beleuchtetes fenster rechts"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "detail-blumenkasten-links",
+      "title": "Blumenkasten links",
+      "description": "Blumenkasten links ist in der Waldszene sichtbar.",
+      "story": "Blumenkasten links gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "plant",
+      "subcategory": "plant",
+      "level": "object",
+      "polygon": [
+        [
+          28,
+          800
+        ],
+        [
+          212,
+          800
+        ],
+        [
+          240,
+          816
+        ],
+        [
+          240,
+          924
+        ],
+        [
+          212,
+          940
+        ],
+        [
+          28,
+          940
+        ],
+        [
+          0,
+          924
+        ],
+        [
+          0,
+          816
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.0091,
+          0.3906
+        ],
+        [
+          0.069,
+          0.3906
+        ],
+        [
+          0.0781,
+          0.3984
+        ],
+        [
+          0.0781,
+          0.4512
+        ],
+        [
+          0.069,
+          0.459
+        ],
+        [
+          0.0091,
+          0.459
+        ],
+        [
+          0.0,
+          0.4512
+        ],
+        [
+          0.0,
+          0.3984
+        ]
+      ],
+      "boundingBox": {
+        "x": 0,
+        "y": 800,
+        "width": 240,
+        "height": 140
+      },
+      "center": {
+        "x": 120,
+        "y": 870
+      },
+      "occluded": false,
+      "truncated": true,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "plant",
+        "blumenkasten links"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "detail-blumentopf-rechts",
+      "title": "Blumentopf am Fenster",
+      "description": "Blumentopf am Fenster ist in der Waldszene sichtbar.",
+      "story": "Blumentopf am Fenster gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "plant",
+      "subcategory": "plant",
+      "level": "object",
+      "polygon": [
+        [
+          668,
+          640
+        ],
+        [
+          754,
+          640
+        ],
+        [
+          766,
+          652
+        ],
+        [
+          766,
+          738
+        ],
+        [
+          754,
+          750
+        ],
+        [
+          668,
+          750
+        ],
+        [
+          656,
+          738
+        ],
+        [
+          656,
+          652
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.2174,
+          0.3125
+        ],
+        [
+          0.2454,
+          0.3125
+        ],
+        [
+          0.2493,
+          0.3184
+        ],
+        [
+          0.2493,
+          0.3604
+        ],
+        [
+          0.2454,
+          0.3662
+        ],
+        [
+          0.2174,
+          0.3662
+        ],
+        [
+          0.2135,
+          0.3604
+        ],
+        [
+          0.2135,
+          0.3184
+        ]
+      ],
+      "boundingBox": {
+        "x": 656,
+        "y": 640,
+        "width": 110,
+        "height": 110
+      },
+      "center": {
+        "x": 711,
+        "y": 695
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "plant",
+        "blumentopf am fenster"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "detail-tuerlampe",
+      "title": "Leuchtstern an der Tür",
+      "description": "Leuchtstern an der Tür ist in der Waldszene sichtbar.",
+      "story": "Leuchtstern an der Tür gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "other",
+      "subcategory": "other",
+      "level": "detail",
+      "polygon": [
+        [
+          300,
+          830
+        ],
+        [
+          370,
+          830
+        ],
+        [
+          380,
+          842
+        ],
+        [
+          380,
+          928
+        ],
+        [
+          370,
+          940
+        ],
+        [
+          300,
+          940
+        ],
+        [
+          290,
+          928
+        ],
+        [
+          290,
+          842
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.0977,
+          0.4053
+        ],
+        [
+          0.1204,
+          0.4053
+        ],
+        [
+          0.1237,
+          0.4111
+        ],
+        [
+          0.1237,
+          0.4531
+        ],
+        [
+          0.1204,
+          0.459
+        ],
+        [
+          0.0977,
+          0.459
+        ],
+        [
+          0.0944,
+          0.4531
+        ],
+        [
+          0.0944,
+          0.4111
+        ]
+      ],
+      "boundingBox": {
+        "x": 290,
+        "y": 830,
+        "width": 90,
+        "height": 110
+      },
+      "center": {
+        "x": 335,
+        "y": 885
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "other",
+        "leuchtstern an der tür"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "detail-tuerklinke",
+      "title": "Türklinke",
+      "description": "Türklinke ist in der Waldszene sichtbar.",
+      "story": "Türklinke gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "architecture",
+      "subcategory": "architecture",
+      "level": "detail",
+      "polygon": [
+        [
+          246,
+          970
+        ],
+        [
+          270,
+          970
+        ],
+        [
+          276,
+          976
+        ],
+        [
+          276,
+          1020
+        ],
+        [
+          270,
+          1026
+        ],
+        [
+          246,
+          1026
+        ],
+        [
+          240,
+          1020
+        ],
+        [
+          240,
+          976
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.0801,
+          0.4736
+        ],
+        [
+          0.0879,
+          0.4736
+        ],
+        [
+          0.0898,
+          0.4766
+        ],
+        [
+          0.0898,
+          0.498
+        ],
+        [
+          0.0879,
+          0.501
+        ],
+        [
+          0.0801,
+          0.501
+        ],
+        [
+          0.0781,
+          0.498
+        ],
+        [
+          0.0781,
+          0.4766
+        ]
+      ],
+      "boundingBox": {
+        "x": 240,
+        "y": 970,
+        "width": 36,
+        "height": 56
+      },
+      "center": {
+        "x": 258,
+        "y": 998
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "architecture",
+        "türklinke"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "person-wichtel-gitarre",
+      "title": "Wichtel mit Gitarre",
+      "description": "Wichtel mit Gitarre ist in der Waldszene sichtbar.",
+      "story": "Wichtel mit Gitarre gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "person",
+      "subcategory": "person",
+      "level": "object",
+      "polygon": [
+        [
+          382,
+          840
+        ],
+        [
+          648,
+          840
+        ],
+        [
+          690,
+          898
+        ],
+        [
+          690,
+          1272
+        ],
+        [
+          648,
+          1330
+        ],
+        [
+          382,
+          1330
+        ],
+        [
+          340,
+          1272
+        ],
+        [
+          340,
+          898
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.1243,
+          0.4102
+        ],
+        [
+          0.2109,
+          0.4102
+        ],
+        [
+          0.2246,
+          0.4385
+        ],
+        [
+          0.2246,
+          0.6211
+        ],
+        [
+          0.2109,
+          0.6494
+        ],
+        [
+          0.1243,
+          0.6494
+        ],
+        [
+          0.1107,
+          0.6211
+        ],
+        [
+          0.1107,
+          0.4385
+        ]
+      ],
+      "boundingBox": {
+        "x": 340,
+        "y": 840,
+        "width": 350,
+        "height": 490
+      },
+      "center": {
+        "x": 515,
+        "y": 1085
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "person",
+        "wichtel mit gitarre"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "detail-gitarre",
+      "title": "Gitarre",
+      "description": "Gitarre ist in der Waldszene sichtbar.",
+      "story": "Gitarre gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "other",
+      "subcategory": "other",
+      "level": "detail",
+      "polygon": [
+        [
+          470,
+          990
+        ],
+        [
+          660,
+          990
+        ],
+        [
+          690,
+          1016
+        ],
+        [
+          690,
+          1184
+        ],
+        [
+          660,
+          1210
+        ],
+        [
+          470,
+          1210
+        ],
+        [
+          440,
+          1184
+        ],
+        [
+          440,
+          1016
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.153,
+          0.4834
+        ],
+        [
+          0.2148,
+          0.4834
+        ],
+        [
+          0.2246,
+          0.4961
+        ],
+        [
+          0.2246,
+          0.5781
+        ],
+        [
+          0.2148,
+          0.5908
+        ],
+        [
+          0.153,
+          0.5908
+        ],
+        [
+          0.1432,
+          0.5781
+        ],
+        [
+          0.1432,
+          0.4961
+        ]
+      ],
+      "boundingBox": {
+        "x": 440,
+        "y": 990,
+        "width": 250,
+        "height": 220
+      },
+      "center": {
+        "x": 565,
+        "y": 1100
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "other",
+        "gitarre"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "furniture-bank-gitarre",
+      "title": "Holzbank am Baum",
+      "description": "Holzbank am Baum ist in der Waldszene sichtbar.",
+      "story": "Holzbank am Baum gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "furniture",
+      "subcategory": "furniture",
+      "level": "object",
+      "polygon": [
+        [
+          364,
+          1150
+        ],
+        [
+          716,
+          1150
+        ],
+        [
+          770,
+          1170
+        ],
+        [
+          770,
+          1310
+        ],
+        [
+          716,
+          1330
+        ],
+        [
+          364,
+          1330
+        ],
+        [
+          310,
+          1310
+        ],
+        [
+          310,
+          1170
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.1185,
+          0.5615
+        ],
+        [
+          0.2331,
+          0.5615
+        ],
+        [
+          0.2507,
+          0.5713
+        ],
+        [
+          0.2507,
+          0.6396
+        ],
+        [
+          0.2331,
+          0.6494
+        ],
+        [
+          0.1185,
+          0.6494
+        ],
+        [
+          0.1009,
+          0.6396
+        ],
+        [
+          0.1009,
+          0.5713
+        ]
+      ],
+      "boundingBox": {
+        "x": 310,
+        "y": 1150,
+        "width": 460,
+        "height": 180
+      },
+      "center": {
+        "x": 540,
+        "y": 1240
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "furniture",
+        "holzbank am baum"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "food-korb-gemuese",
+      "title": "Gemüsekorb am Fenster",
+      "description": "Gemüsekorb am Fenster ist in der Waldszene sichtbar.",
+      "story": "Gemüsekorb am Fenster gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "food",
+      "subcategory": "food",
+      "level": "detail",
+      "polygon": [
+        [
+          694,
+          880
+        ],
+        [
+          846,
+          880
+        ],
+        [
+          870,
+          898
+        ],
+        [
+          870,
+          1012
+        ],
+        [
+          846,
+          1030
+        ],
+        [
+          694,
+          1030
+        ],
+        [
+          670,
+          1012
+        ],
+        [
+          670,
+          898
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.2259,
+          0.4297
+        ],
+        [
+          0.2754,
+          0.4297
+        ],
+        [
+          0.2832,
+          0.4385
+        ],
+        [
+          0.2832,
+          0.4941
+        ],
+        [
+          0.2754,
+          0.5029
+        ],
+        [
+          0.2259,
+          0.5029
+        ],
+        [
+          0.2181,
+          0.4941
+        ],
+        [
+          0.2181,
+          0.4385
+        ]
+      ],
+      "boundingBox": {
+        "x": 670,
+        "y": 880,
+        "width": 200,
+        "height": 150
+      },
+      "center": {
+        "x": 770,
+        "y": 955
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "food",
+        "gemüsekorb am fenster"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "detail-pilze-baum-links",
+      "title": "Pilzgruppe am Baum",
+      "description": "Pilzgruppe am Baum ist in der Waldszene sichtbar.",
+      "story": "Pilzgruppe am Baum gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "plant",
+      "subcategory": "plant",
+      "level": "object",
+      "polygon": [
+        [
+          52,
+          1010
+        ],
+        [
+          258,
+          1010
+        ],
+        [
+          290,
+          1030
+        ],
+        [
+          290,
+          1160
+        ],
+        [
+          258,
+          1180
+        ],
+        [
+          52,
+          1180
+        ],
+        [
+          20,
+          1160
+        ],
+        [
+          20,
+          1030
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.0169,
+          0.4932
+        ],
+        [
+          0.084,
+          0.4932
+        ],
+        [
+          0.0944,
+          0.5029
+        ],
+        [
+          0.0944,
+          0.5664
+        ],
+        [
+          0.084,
+          0.5762
+        ],
+        [
+          0.0169,
+          0.5762
+        ],
+        [
+          0.0065,
+          0.5664
+        ],
+        [
+          0.0065,
+          0.5029
+        ]
+      ],
+      "boundingBox": {
+        "x": 20,
+        "y": 1010,
+        "width": 270,
+        "height": 170
+      },
+      "center": {
+        "x": 155,
+        "y": 1095
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "plant",
+        "pilzgruppe am baum"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "furniture-pilztisch",
+      "title": "Kleiner Pilztisch",
+      "description": "Kleiner Pilztisch ist in der Waldszene sichtbar.",
+      "story": "Kleiner Pilztisch gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "furniture",
+      "subcategory": "furniture",
+      "level": "object",
+      "polygon": [
+        [
+          154,
+          1040
+        ],
+        [
+          256,
+          1040
+        ],
+        [
+          270,
+          1062
+        ],
+        [
+          270,
+          1208
+        ],
+        [
+          256,
+          1230
+        ],
+        [
+          154,
+          1230
+        ],
+        [
+          140,
+          1208
+        ],
+        [
+          140,
+          1062
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.0501,
+          0.5078
+        ],
+        [
+          0.0833,
+          0.5078
+        ],
+        [
+          0.0879,
+          0.5186
+        ],
+        [
+          0.0879,
+          0.5898
+        ],
+        [
+          0.0833,
+          0.6006
+        ],
+        [
+          0.0501,
+          0.6006
+        ],
+        [
+          0.0456,
+          0.5898
+        ],
+        [
+          0.0456,
+          0.5186
+        ]
+      ],
+      "boundingBox": {
+        "x": 140,
+        "y": 1040,
+        "width": 130,
+        "height": 190
+      },
+      "center": {
+        "x": 205,
+        "y": 1135
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "furniture",
+        "kleiner pilztisch"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "person-wichtel-becher",
+      "title": "Wichtel mit Becher",
+      "description": "Wichtel mit Becher ist in der Waldszene sichtbar.",
+      "story": "Wichtel mit Becher gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "person",
+      "subcategory": "person",
+      "level": "object",
+      "polygon": [
+        [
+          70,
+          1130
+        ],
+        [
+          270,
+          1130
+        ],
+        [
+          300,
+          1174
+        ],
+        [
+          300,
+          1466
+        ],
+        [
+          270,
+          1510
+        ],
+        [
+          70,
+          1510
+        ],
+        [
+          40,
+          1466
+        ],
+        [
+          40,
+          1174
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.0228,
+          0.5518
+        ],
+        [
+          0.0879,
+          0.5518
+        ],
+        [
+          0.0977,
+          0.5732
+        ],
+        [
+          0.0977,
+          0.7158
+        ],
+        [
+          0.0879,
+          0.7373
+        ],
+        [
+          0.0228,
+          0.7373
+        ],
+        [
+          0.013,
+          0.7158
+        ],
+        [
+          0.013,
+          0.5732
+        ]
+      ],
+      "boundingBox": {
+        "x": 40,
+        "y": 1130,
+        "width": 260,
+        "height": 380
+      },
+      "center": {
+        "x": 170,
+        "y": 1320
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "person",
+        "wichtel mit becher"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "person-wichtel-lila",
+      "title": "Tanzwichtel in Lila",
+      "description": "Tanzwichtel in Lila ist in der Waldszene sichtbar.",
+      "story": "Tanzwichtel in Lila gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "person",
+      "subcategory": "person",
+      "level": "object",
+      "polygon": [
+        [
+          730,
+          1070
+        ],
+        [
+          920,
+          1070
+        ],
+        [
+          950,
+          1108
+        ],
+        [
+          950,
+          1362
+        ],
+        [
+          920,
+          1400
+        ],
+        [
+          730,
+          1400
+        ],
+        [
+          700,
+          1362
+        ],
+        [
+          700,
+          1108
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.2376,
+          0.5225
+        ],
+        [
+          0.2995,
+          0.5225
+        ],
+        [
+          0.3092,
+          0.541
+        ],
+        [
+          0.3092,
+          0.665
+        ],
+        [
+          0.2995,
+          0.6836
+        ],
+        [
+          0.2376,
+          0.6836
+        ],
+        [
+          0.2279,
+          0.665
+        ],
+        [
+          0.2279,
+          0.541
+        ]
+      ],
+      "boundingBox": {
+        "x": 700,
+        "y": 1070,
+        "width": 250,
+        "height": 330
+      },
+      "center": {
+        "x": 825,
+        "y": 1235
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "person",
+        "tanzwichtel in lila"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "person-wichtel-gelb",
+      "title": "Wichtel mit gelber Mütze",
+      "description": "Wichtel mit gelber Mütze ist in der Waldszene sichtbar.",
+      "story": "Wichtel mit gelber Mütze gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "person",
+      "subcategory": "person",
+      "level": "object",
+      "polygon": [
+        [
+          936,
+          1080
+        ],
+        [
+          1104,
+          1080
+        ],
+        [
+          1130,
+          1112
+        ],
+        [
+          1130,
+          1328
+        ],
+        [
+          1104,
+          1360
+        ],
+        [
+          936,
+          1360
+        ],
+        [
+          910,
+          1328
+        ],
+        [
+          910,
+          1112
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.3047,
+          0.5273
+        ],
+        [
+          0.3594,
+          0.5273
+        ],
+        [
+          0.3678,
+          0.543
+        ],
+        [
+          0.3678,
+          0.6484
+        ],
+        [
+          0.3594,
+          0.6641
+        ],
+        [
+          0.3047,
+          0.6641
+        ],
+        [
+          0.2962,
+          0.6484
+        ],
+        [
+          0.2962,
+          0.543
+        ]
+      ],
+      "boundingBox": {
+        "x": 910,
+        "y": 1080,
+        "width": 220,
+        "height": 280
+      },
+      "center": {
+        "x": 1020,
+        "y": 1220
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "person",
+        "wichtel mit gelber mütze"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "person-wichtel-gruen",
+      "title": "Wichtel am Baumstumpf",
+      "description": "Wichtel am Baumstumpf ist in der Waldszene sichtbar.",
+      "story": "Wichtel am Baumstumpf gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "person",
+      "subcategory": "person",
+      "level": "object",
+      "polygon": [
+        [
+          976,
+          1120
+        ],
+        [
+          1144,
+          1120
+        ],
+        [
+          1170,
+          1148
+        ],
+        [
+          1170,
+          1332
+        ],
+        [
+          1144,
+          1360
+        ],
+        [
+          976,
+          1360
+        ],
+        [
+          950,
+          1332
+        ],
+        [
+          950,
+          1148
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.3177,
+          0.5469
+        ],
+        [
+          0.3724,
+          0.5469
+        ],
+        [
+          0.3809,
+          0.5605
+        ],
+        [
+          0.3809,
+          0.6504
+        ],
+        [
+          0.3724,
+          0.6641
+        ],
+        [
+          0.3177,
+          0.6641
+        ],
+        [
+          0.3092,
+          0.6504
+        ],
+        [
+          0.3092,
+          0.5605
+        ]
+      ],
+      "boundingBox": {
+        "x": 950,
+        "y": 1120,
+        "width": 220,
+        "height": 240
+      },
+      "center": {
+        "x": 1060,
+        "y": 1240
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "person",
+        "wichtel am baumstumpf"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "szene-lagerfeuer",
+      "title": "Lagerfeuerplatz",
+      "description": "Lagerfeuerplatz ist in der Waldszene sichtbar.",
+      "story": "Lagerfeuerplatz gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "scene",
+      "subcategory": "scene",
+      "level": "scene",
+      "polygon": [
+        [
+          388,
+          1120
+        ],
+        [
+          952,
+          1120
+        ],
+        [
+          1040,
+          1172
+        ],
+        [
+          1040,
+          1508
+        ],
+        [
+          952,
+          1560
+        ],
+        [
+          388,
+          1560
+        ],
+        [
+          300,
+          1508
+        ],
+        [
+          300,
+          1172
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.1263,
+          0.5469
+        ],
+        [
+          0.3099,
+          0.5469
+        ],
+        [
+          0.3385,
+          0.5723
+        ],
+        [
+          0.3385,
+          0.7363
+        ],
+        [
+          0.3099,
+          0.7617
+        ],
+        [
+          0.1263,
+          0.7617
+        ],
+        [
+          0.0977,
+          0.7363
+        ],
+        [
+          0.0977,
+          0.5723
+        ]
+      ],
+      "boundingBox": {
+        "x": 300,
+        "y": 1120,
+        "width": 740,
+        "height": 440
+      },
+      "center": {
+        "x": 670,
+        "y": 1340
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "scene",
+        "lagerfeuerplatz"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "natural-object-lagerfeuer",
+      "title": "Lagerfeuer",
+      "description": "Lagerfeuer ist in der Waldszene sichtbar.",
+      "story": "Lagerfeuer gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "natural-object",
+      "subcategory": "natural-object",
+      "level": "object",
+      "polygon": [
+        [
+          624,
+          1200
+        ],
+        [
+          776,
+          1200
+        ],
+        [
+          800,
+          1238
+        ],
+        [
+          800,
+          1482
+        ],
+        [
+          776,
+          1520
+        ],
+        [
+          624,
+          1520
+        ],
+        [
+          600,
+          1482
+        ],
+        [
+          600,
+          1238
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.2031,
+          0.5859
+        ],
+        [
+          0.2526,
+          0.5859
+        ],
+        [
+          0.2604,
+          0.6045
+        ],
+        [
+          0.2604,
+          0.7236
+        ],
+        [
+          0.2526,
+          0.7422
+        ],
+        [
+          0.2031,
+          0.7422
+        ],
+        [
+          0.1953,
+          0.7236
+        ],
+        [
+          0.1953,
+          0.6045
+        ]
+      ],
+      "boundingBox": {
+        "x": 600,
+        "y": 1200,
+        "width": 200,
+        "height": 320
+      },
+      "center": {
+        "x": 700,
+        "y": 1360
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "natural-object",
+        "lagerfeuer"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "detail-feuersteine",
+      "title": "Steinring am Feuer",
+      "description": "Steinring am Feuer ist in der Waldszene sichtbar.",
+      "story": "Steinring am Feuer gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "natural-object",
+      "subcategory": "natural-object",
+      "level": "object",
+      "polygon": [
+        [
+          540,
+          1400
+        ],
+        [
+          860,
+          1400
+        ],
+        [
+          910,
+          1414
+        ],
+        [
+          910,
+          1516
+        ],
+        [
+          860,
+          1530
+        ],
+        [
+          540,
+          1530
+        ],
+        [
+          490,
+          1516
+        ],
+        [
+          490,
+          1414
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.1758,
+          0.6836
+        ],
+        [
+          0.2799,
+          0.6836
+        ],
+        [
+          0.2962,
+          0.6904
+        ],
+        [
+          0.2962,
+          0.7402
+        ],
+        [
+          0.2799,
+          0.7471
+        ],
+        [
+          0.1758,
+          0.7471
+        ],
+        [
+          0.1595,
+          0.7402
+        ],
+        [
+          0.1595,
+          0.6904
+        ]
+      ],
+      "boundingBox": {
+        "x": 490,
+        "y": 1400,
+        "width": 420,
+        "height": 130
+      },
+      "center": {
+        "x": 700,
+        "y": 1465
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "natural-object",
+        "steinring am feuer"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "furniture-holztisch-links",
+      "title": "Holztisch mit Krug",
+      "description": "Holztisch mit Krug ist in der Waldszene sichtbar.",
+      "story": "Holztisch mit Krug gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "furniture",
+      "subcategory": "furniture",
+      "level": "object",
+      "polygon": [
+        [
+          148,
+          1200
+        ],
+        [
+          332,
+          1200
+        ],
+        [
+          360,
+          1224
+        ],
+        [
+          360,
+          1376
+        ],
+        [
+          332,
+          1400
+        ],
+        [
+          148,
+          1400
+        ],
+        [
+          120,
+          1376
+        ],
+        [
+          120,
+          1224
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.0482,
+          0.5859
+        ],
+        [
+          0.1081,
+          0.5859
+        ],
+        [
+          0.1172,
+          0.5977
+        ],
+        [
+          0.1172,
+          0.6719
+        ],
+        [
+          0.1081,
+          0.6836
+        ],
+        [
+          0.0482,
+          0.6836
+        ],
+        [
+          0.0391,
+          0.6719
+        ],
+        [
+          0.0391,
+          0.5977
+        ]
+      ],
+      "boundingBox": {
+        "x": 120,
+        "y": 1200,
+        "width": 240,
+        "height": 200
+      },
+      "center": {
+        "x": 240,
+        "y": 1300
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "furniture",
+        "holztisch mit krug"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "food-bierkrug",
+      "title": "Großer Trinkkrug",
+      "description": "Großer Trinkkrug ist in der Waldszene sichtbar.",
+      "story": "Großer Trinkkrug gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "food",
+      "subcategory": "food",
+      "level": "object",
+      "polygon": [
+        [
+          228,
+          1230
+        ],
+        [
+          282,
+          1230
+        ],
+        [
+          290,
+          1244
+        ],
+        [
+          290,
+          1336
+        ],
+        [
+          282,
+          1350
+        ],
+        [
+          228,
+          1350
+        ],
+        [
+          220,
+          1336
+        ],
+        [
+          220,
+          1244
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.0742,
+          0.6006
+        ],
+        [
+          0.0918,
+          0.6006
+        ],
+        [
+          0.0944,
+          0.6074
+        ],
+        [
+          0.0944,
+          0.6523
+        ],
+        [
+          0.0918,
+          0.6592
+        ],
+        [
+          0.0742,
+          0.6592
+        ],
+        [
+          0.0716,
+          0.6523
+        ],
+        [
+          0.0716,
+          0.6074
+        ]
+      ],
+      "boundingBox": {
+        "x": 220,
+        "y": 1230,
+        "width": 70,
+        "height": 120
+      },
+      "center": {
+        "x": 255,
+        "y": 1290
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "food",
+        "großer trinkkrug"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "furniture-baumstumpf-tisch",
+      "title": "Baumstumpftisch",
+      "description": "Baumstumpftisch ist in der Waldszene sichtbar.",
+      "story": "Baumstumpftisch gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "furniture",
+      "subcategory": "furniture",
+      "level": "object",
+      "polygon": [
+        [
+          966,
+          1300
+        ],
+        [
+          1144,
+          1300
+        ],
+        [
+          1170,
+          1324
+        ],
+        [
+          1170,
+          1486
+        ],
+        [
+          1144,
+          1510
+        ],
+        [
+          966,
+          1510
+        ],
+        [
+          940,
+          1486
+        ],
+        [
+          940,
+          1324
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.3145,
+          0.6348
+        ],
+        [
+          0.3724,
+          0.6348
+        ],
+        [
+          0.3809,
+          0.6465
+        ],
+        [
+          0.3809,
+          0.7256
+        ],
+        [
+          0.3724,
+          0.7373
+        ],
+        [
+          0.3145,
+          0.7373
+        ],
+        [
+          0.306,
+          0.7256
+        ],
+        [
+          0.306,
+          0.6465
+        ]
+      ],
+      "boundingBox": {
+        "x": 940,
+        "y": 1300,
+        "width": 230,
+        "height": 210
+      },
+      "center": {
+        "x": 1055,
+        "y": 1405
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "furniture",
+        "baumstumpftisch"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "food-tasse-stumpf",
+      "title": "Tasse auf dem Baumstumpf",
+      "description": "Tasse auf dem Baumstumpf ist in der Waldszene sichtbar.",
+      "story": "Tasse auf dem Baumstumpf gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "food",
+      "subcategory": "food",
+      "level": "object",
+      "polygon": [
+        [
+          1018,
+          1250
+        ],
+        [
+          1072,
+          1250
+        ],
+        [
+          1080,
+          1260
+        ],
+        [
+          1080,
+          1330
+        ],
+        [
+          1072,
+          1340
+        ],
+        [
+          1018,
+          1340
+        ],
+        [
+          1010,
+          1330
+        ],
+        [
+          1010,
+          1260
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.3314,
+          0.6104
+        ],
+        [
+          0.349,
+          0.6104
+        ],
+        [
+          0.3516,
+          0.6152
+        ],
+        [
+          0.3516,
+          0.6494
+        ],
+        [
+          0.349,
+          0.6543
+        ],
+        [
+          0.3314,
+          0.6543
+        ],
+        [
+          0.3288,
+          0.6494
+        ],
+        [
+          0.3288,
+          0.6152
+        ]
+      ],
+      "boundingBox": {
+        "x": 1010,
+        "y": 1250,
+        "width": 70,
+        "height": 90
+      },
+      "center": {
+        "x": 1045,
+        "y": 1295
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "food",
+        "tasse auf dem baumstumpf"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "tier-kaninchen-feuer",
+      "title": "Kaninchen am Feuer",
+      "description": "Kaninchen am Feuer ist in der Waldszene sichtbar.",
+      "story": "Kaninchen am Feuer gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          400,
+          1300
+        ],
+        [
+          540,
+          1300
+        ],
+        [
+          560,
+          1336
+        ],
+        [
+          560,
+          1564
+        ],
+        [
+          540,
+          1600
+        ],
+        [
+          400,
+          1600
+        ],
+        [
+          380,
+          1564
+        ],
+        [
+          380,
+          1336
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.1302,
+          0.6348
+        ],
+        [
+          0.1758,
+          0.6348
+        ],
+        [
+          0.1823,
+          0.6523
+        ],
+        [
+          0.1823,
+          0.7637
+        ],
+        [
+          0.1758,
+          0.7812
+        ],
+        [
+          0.1302,
+          0.7812
+        ],
+        [
+          0.1237,
+          0.7637
+        ],
+        [
+          0.1237,
+          0.6523
+        ]
+      ],
+      "boundingBox": {
+        "x": 380,
+        "y": 1300,
+        "width": 180,
+        "height": 300
+      },
+      "center": {
+        "x": 470,
+        "y": 1450
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "animal",
+        "kaninchen am feuer"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "tier-igel",
+      "title": "Igel auf dem Weg",
+      "description": "Igel auf dem Weg ist in der Waldszene sichtbar.",
+      "story": "Igel auf dem Weg gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          816,
+          1460
+        ],
+        [
+          1044,
+          1460
+        ],
+        [
+          1080,
+          1482
+        ],
+        [
+          1080,
+          1628
+        ],
+        [
+          1044,
+          1650
+        ],
+        [
+          816,
+          1650
+        ],
+        [
+          780,
+          1628
+        ],
+        [
+          780,
+          1482
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.2656,
+          0.7129
+        ],
+        [
+          0.3398,
+          0.7129
+        ],
+        [
+          0.3516,
+          0.7236
+        ],
+        [
+          0.3516,
+          0.7949
+        ],
+        [
+          0.3398,
+          0.8057
+        ],
+        [
+          0.2656,
+          0.8057
+        ],
+        [
+          0.2539,
+          0.7949
+        ],
+        [
+          0.2539,
+          0.7236
+        ]
+      ],
+      "boundingBox": {
+        "x": 780,
+        "y": 1460,
+        "width": 300,
+        "height": 190
+      },
+      "center": {
+        "x": 930,
+        "y": 1555
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "animal",
+        "igel auf dem weg"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "tier-maus-eimer",
+      "title": "Maus beim Eimer",
+      "description": "Maus beim Eimer ist in der Waldszene sichtbar.",
+      "story": "Maus beim Eimer gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          1134,
+          1400
+        ],
+        [
+          1236,
+          1400
+        ],
+        [
+          1250,
+          1424
+        ],
+        [
+          1250,
+          1576
+        ],
+        [
+          1236,
+          1600
+        ],
+        [
+          1134,
+          1600
+        ],
+        [
+          1120,
+          1576
+        ],
+        [
+          1120,
+          1424
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.3691,
+          0.6836
+        ],
+        [
+          0.4023,
+          0.6836
+        ],
+        [
+          0.4069,
+          0.6953
+        ],
+        [
+          0.4069,
+          0.7695
+        ],
+        [
+          0.4023,
+          0.7812
+        ],
+        [
+          0.3691,
+          0.7812
+        ],
+        [
+          0.3646,
+          0.7695
+        ],
+        [
+          0.3646,
+          0.6953
+        ]
+      ],
+      "boundingBox": {
+        "x": 1120,
+        "y": 1400,
+        "width": 130,
+        "height": 200
+      },
+      "center": {
+        "x": 1185,
+        "y": 1500
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "animal",
+        "maus beim eimer"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "tool-kleiner-eimer",
+      "title": "Kleiner Eimer",
+      "description": "Kleiner Eimer ist in der Waldszene sichtbar.",
+      "story": "Kleiner Eimer gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "tool",
+      "subcategory": "tool",
+      "level": "object",
+      "polygon": [
+        [
+          1098,
+          1440
+        ],
+        [
+          1162,
+          1440
+        ],
+        [
+          1170,
+          1454
+        ],
+        [
+          1170,
+          1556
+        ],
+        [
+          1162,
+          1570
+        ],
+        [
+          1098,
+          1570
+        ],
+        [
+          1090,
+          1556
+        ],
+        [
+          1090,
+          1454
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.3574,
+          0.7031
+        ],
+        [
+          0.3783,
+          0.7031
+        ],
+        [
+          0.3809,
+          0.71
+        ],
+        [
+          0.3809,
+          0.7598
+        ],
+        [
+          0.3783,
+          0.7666
+        ],
+        [
+          0.3574,
+          0.7666
+        ],
+        [
+          0.3548,
+          0.7598
+        ],
+        [
+          0.3548,
+          0.71
+        ]
+      ],
+      "boundingBox": {
+        "x": 1090,
+        "y": 1440,
+        "width": 80,
+        "height": 130
+      },
+      "center": {
+        "x": 1130,
+        "y": 1505
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "tool",
+        "kleiner eimer"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "tier-fuchs-vorne",
+      "title": "Fuchs im Vordergrund",
+      "description": "Fuchs im Vordergrund ist in der Waldszene sichtbar.",
+      "story": "Fuchs im Vordergrund gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          84,
+          1580
+        ],
+        [
+          616,
+          1580
+        ],
+        [
+          700,
+          1630
+        ],
+        [
+          700,
+          1960
+        ],
+        [
+          616,
+          2010
+        ],
+        [
+          84,
+          2010
+        ],
+        [
+          0,
+          1960
+        ],
+        [
+          0,
+          1630
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.0273,
+          0.7715
+        ],
+        [
+          0.2005,
+          0.7715
+        ],
+        [
+          0.2279,
+          0.7959
+        ],
+        [
+          0.2279,
+          0.957
+        ],
+        [
+          0.2005,
+          0.9814
+        ],
+        [
+          0.0273,
+          0.9814
+        ],
+        [
+          0.0,
+          0.957
+        ],
+        [
+          0.0,
+          0.7959
+        ]
+      ],
+      "boundingBox": {
+        "x": 0,
+        "y": 1580,
+        "width": 700,
+        "height": 430
+      },
+      "center": {
+        "x": 350,
+        "y": 1795
+      },
+      "occluded": false,
+      "truncated": true,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "animal",
+        "fuchs im vordergrund"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "tier-maus-blaubeeren",
+      "title": "Maus bei den Blaubeeren",
+      "description": "Maus bei den Blaubeeren ist in der Waldszene sichtbar.",
+      "story": "Maus bei den Blaubeeren gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          942,
+          1680
+        ],
+        [
+          1028,
+          1680
+        ],
+        [
+          1040,
+          1696
+        ],
+        [
+          1040,
+          1804
+        ],
+        [
+          1028,
+          1820
+        ],
+        [
+          942,
+          1820
+        ],
+        [
+          930,
+          1804
+        ],
+        [
+          930,
+          1696
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.3066,
+          0.8203
+        ],
+        [
+          0.3346,
+          0.8203
+        ],
+        [
+          0.3385,
+          0.8281
+        ],
+        [
+          0.3385,
+          0.8809
+        ],
+        [
+          0.3346,
+          0.8887
+        ],
+        [
+          0.3066,
+          0.8887
+        ],
+        [
+          0.3027,
+          0.8809
+        ],
+        [
+          0.3027,
+          0.8281
+        ]
+      ],
+      "boundingBox": {
+        "x": 930,
+        "y": 1680,
+        "width": 110,
+        "height": 140
+      },
+      "center": {
+        "x": 985,
+        "y": 1750
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "animal",
+        "maus bei den blaubeeren"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "tier-maus-weg",
+      "title": "Maus auf dem Weg",
+      "description": "Maus auf dem Weg ist in der Waldszene sichtbar.",
+      "story": "Maus auf dem Weg gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          1102,
+          1750
+        ],
+        [
+          1178,
+          1750
+        ],
+        [
+          1190,
+          1766
+        ],
+        [
+          1190,
+          1874
+        ],
+        [
+          1178,
+          1890
+        ],
+        [
+          1102,
+          1890
+        ],
+        [
+          1090,
+          1874
+        ],
+        [
+          1090,
+          1766
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.3587,
+          0.8545
+        ],
+        [
+          0.3835,
+          0.8545
+        ],
+        [
+          0.3874,
+          0.8623
+        ],
+        [
+          0.3874,
+          0.915
+        ],
+        [
+          0.3835,
+          0.9229
+        ],
+        [
+          0.3587,
+          0.9229
+        ],
+        [
+          0.3548,
+          0.915
+        ],
+        [
+          0.3548,
+          0.8623
+        ]
+      ],
+      "boundingBox": {
+        "x": 1090,
+        "y": 1750,
+        "width": 100,
+        "height": 140
+      },
+      "center": {
+        "x": 1140,
+        "y": 1820
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "animal",
+        "maus auf dem weg"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "food-beerenkorb-links",
+      "title": "Beerenkorb links",
+      "description": "Beerenkorb links ist in der Waldszene sichtbar.",
+      "story": "Beerenkorb links gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "food",
+      "subcategory": "food",
+      "level": "object",
+      "polygon": [
+        [
+          546,
+          1860
+        ],
+        [
+          774,
+          1860
+        ],
+        [
+          810,
+          1880
+        ],
+        [
+          810,
+          2020
+        ],
+        [
+          774,
+          2040
+        ],
+        [
+          546,
+          2040
+        ],
+        [
+          510,
+          2020
+        ],
+        [
+          510,
+          1880
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.1777,
+          0.9082
+        ],
+        [
+          0.252,
+          0.9082
+        ],
+        [
+          0.2637,
+          0.918
+        ],
+        [
+          0.2637,
+          0.9863
+        ],
+        [
+          0.252,
+          0.9961
+        ],
+        [
+          0.1777,
+          0.9961
+        ],
+        [
+          0.166,
+          0.9863
+        ],
+        [
+          0.166,
+          0.918
+        ]
+      ],
+      "boundingBox": {
+        "x": 510,
+        "y": 1860,
+        "width": 300,
+        "height": 180
+      },
+      "center": {
+        "x": 660,
+        "y": 1950
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "food",
+        "beerenkorb links"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "food-beerenkorb-rechts",
+      "title": "Beerenkorb rechts",
+      "description": "Beerenkorb rechts ist in der Waldszene sichtbar.",
+      "story": "Beerenkorb rechts gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "food",
+      "subcategory": "food",
+      "level": "object",
+      "polygon": [
+        [
+          1516,
+          1870
+        ],
+        [
+          1754,
+          1870
+        ],
+        [
+          1790,
+          1890
+        ],
+        [
+          1790,
+          2026
+        ],
+        [
+          1754,
+          2046
+        ],
+        [
+          1516,
+          2046
+        ],
+        [
+          1480,
+          2026
+        ],
+        [
+          1480,
+          1890
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.4935,
+          0.9131
+        ],
+        [
+          0.571,
+          0.9131
+        ],
+        [
+          0.5827,
+          0.9229
+        ],
+        [
+          0.5827,
+          0.9893
+        ],
+        [
+          0.571,
+          0.999
+        ],
+        [
+          0.4935,
+          0.999
+        ],
+        [
+          0.4818,
+          0.9893
+        ],
+        [
+          0.4818,
+          0.9229
+        ]
+      ],
+      "boundingBox": {
+        "x": 1480,
+        "y": 1870,
+        "width": 310,
+        "height": 176
+      },
+      "center": {
+        "x": 1635,
+        "y": 1958
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "food",
+        "beerenkorb rechts"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "plant-fliegenpilz-vorne-links",
+      "title": "Großer Fliegenpilz links",
+      "description": "Großer Fliegenpilz links ist in der Waldszene sichtbar.",
+      "story": "Großer Fliegenpilz links gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "plant",
+      "subcategory": "plant",
+      "level": "object",
+      "polygon": [
+        [
+          132,
+          1520
+        ],
+        [
+          338,
+          1520
+        ],
+        [
+          370,
+          1554
+        ],
+        [
+          370,
+          1776
+        ],
+        [
+          338,
+          1810
+        ],
+        [
+          132,
+          1810
+        ],
+        [
+          100,
+          1776
+        ],
+        [
+          100,
+          1554
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.043,
+          0.7422
+        ],
+        [
+          0.11,
+          0.7422
+        ],
+        [
+          0.1204,
+          0.7588
+        ],
+        [
+          0.1204,
+          0.8672
+        ],
+        [
+          0.11,
+          0.8838
+        ],
+        [
+          0.043,
+          0.8838
+        ],
+        [
+          0.0326,
+          0.8672
+        ],
+        [
+          0.0326,
+          0.7588
+        ]
+      ],
+      "boundingBox": {
+        "x": 100,
+        "y": 1520,
+        "width": 270,
+        "height": 290
+      },
+      "center": {
+        "x": 235,
+        "y": 1665
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "plant",
+        "großer fliegenpilz links"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "plant-fliegenpilze-mitte",
+      "title": "Fliegenpilzgruppe Mitte",
+      "description": "Fliegenpilzgruppe Mitte ist in der Waldszene sichtbar.",
+      "story": "Fliegenpilzgruppe Mitte gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "plant",
+      "subcategory": "plant",
+      "level": "object",
+      "polygon": [
+        [
+          1310,
+          1730
+        ],
+        [
+          1510,
+          1730
+        ],
+        [
+          1540,
+          1756
+        ],
+        [
+          1540,
+          1934
+        ],
+        [
+          1510,
+          1960
+        ],
+        [
+          1310,
+          1960
+        ],
+        [
+          1280,
+          1934
+        ],
+        [
+          1280,
+          1756
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.4264,
+          0.8447
+        ],
+        [
+          0.4915,
+          0.8447
+        ],
+        [
+          0.5013,
+          0.8574
+        ],
+        [
+          0.5013,
+          0.9443
+        ],
+        [
+          0.4915,
+          0.957
+        ],
+        [
+          0.4264,
+          0.957
+        ],
+        [
+          0.4167,
+          0.9443
+        ],
+        [
+          0.4167,
+          0.8574
+        ]
+      ],
+      "boundingBox": {
+        "x": 1280,
+        "y": 1730,
+        "width": 260,
+        "height": 230
+      },
+      "center": {
+        "x": 1410,
+        "y": 1845
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "plant",
+        "fliegenpilzgruppe mitte"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "plant-fliegenpilze-rechts",
+      "title": "Fliegenpilze rechts",
+      "description": "Fliegenpilze rechts ist in der Waldszene sichtbar.",
+      "story": "Fliegenpilze rechts gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "plant",
+      "subcategory": "plant",
+      "level": "object",
+      "polygon": [
+        [
+          2796,
+          1750
+        ],
+        [
+          3036,
+          1750
+        ],
+        [
+          3072,
+          1784
+        ],
+        [
+          3072,
+          2014
+        ],
+        [
+          3036,
+          2048
+        ],
+        [
+          2796,
+          2048
+        ],
+        [
+          2760,
+          2014
+        ],
+        [
+          2760,
+          1784
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.9102,
+          0.8545
+        ],
+        [
+          0.9883,
+          0.8545
+        ],
+        [
+          1.0,
+          0.8711
+        ],
+        [
+          1.0,
+          0.9834
+        ],
+        [
+          0.9883,
+          1.0
+        ],
+        [
+          0.9102,
+          1.0
+        ],
+        [
+          0.8984,
+          0.9834
+        ],
+        [
+          0.8984,
+          0.8711
+        ]
+      ],
+      "boundingBox": {
+        "x": 2760,
+        "y": 1750,
+        "width": 312,
+        "height": 298
+      },
+      "center": {
+        "x": 2916,
+        "y": 1899
+      },
+      "occluded": false,
+      "truncated": true,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "plant",
+        "fliegenpilze rechts"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "plant-blaue-blumen-vorne",
+      "title": "Blaue Waldblumen",
+      "description": "Blaue Waldblumen ist in der Waldszene sichtbar.",
+      "story": "Blaue Waldblumen gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "plant",
+      "subcategory": "plant",
+      "level": "object",
+      "polygon": [
+        [
+          742,
+          1610
+        ],
+        [
+          1008,
+          1610
+        ],
+        [
+          1050,
+          1652
+        ],
+        [
+          1050,
+          1928
+        ],
+        [
+          1008,
+          1970
+        ],
+        [
+          742,
+          1970
+        ],
+        [
+          700,
+          1928
+        ],
+        [
+          700,
+          1652
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.2415,
+          0.7861
+        ],
+        [
+          0.3281,
+          0.7861
+        ],
+        [
+          0.3418,
+          0.8066
+        ],
+        [
+          0.3418,
+          0.9414
+        ],
+        [
+          0.3281,
+          0.9619
+        ],
+        [
+          0.2415,
+          0.9619
+        ],
+        [
+          0.2279,
+          0.9414
+        ],
+        [
+          0.2279,
+          0.8066
+        ]
+      ],
+      "boundingBox": {
+        "x": 700,
+        "y": 1610,
+        "width": 350,
+        "height": 360
+      },
+      "center": {
+        "x": 875,
+        "y": 1790
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wichtelbaum"
+      ],
+      "tags": [
+        "plant",
+        "blaue waldblumen"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wichtelbaum"
+    },
+    {
+      "id": "schild-wegweiser-gesamt",
+      "title": "Wegweiser",
+      "description": "Wegweiser ist in der Waldszene sichtbar.",
+      "story": "Wegweiser gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "sign",
+      "subcategory": "sign",
+      "level": "object",
+      "polygon": [
+        [
+          1124,
+          380
+        ],
+        [
+          1346,
+          380
+        ],
+        [
+          1380,
+          434
+        ],
+        [
+          1380,
+          786
+        ],
+        [
+          1346,
+          840
+        ],
+        [
+          1124,
+          840
+        ],
+        [
+          1090,
+          786
+        ],
+        [
+          1090,
+          434
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.3659,
+          0.1855
+        ],
+        [
+          0.4382,
+          0.1855
+        ],
+        [
+          0.4492,
+          0.2119
+        ],
+        [
+          0.4492,
+          0.3838
+        ],
+        [
+          0.4382,
+          0.4102
+        ],
+        [
+          0.3659,
+          0.4102
+        ],
+        [
+          0.3548,
+          0.3838
+        ],
+        [
+          0.3548,
+          0.2119
+        ]
+      ],
+      "boundingBox": {
+        "x": 1090,
+        "y": 380,
+        "width": 290,
+        "height": 460
+      },
+      "center": {
+        "x": 1235,
+        "y": 610
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-waldsee"
+      ],
+      "tags": [
+        "sign",
+        "wegweiser"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-waldsee"
+    },
+    {
+      "id": "detail-schild-abenteuer",
+      "title": "Schild Abenteuer",
+      "description": "Schild Abenteuer ist in der Waldszene sichtbar.",
+      "story": "Schild Abenteuer gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "sign",
+      "subcategory": "sign",
+      "level": "object",
+      "polygon": [
+        [
+          1140,
+          410
+        ],
+        [
+          1340,
+          410
+        ],
+        [
+          1370,
+          420
+        ],
+        [
+          1370,
+          490
+        ],
+        [
+          1340,
+          500
+        ],
+        [
+          1140,
+          500
+        ],
+        [
+          1110,
+          490
+        ],
+        [
+          1110,
+          420
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.3711,
+          0.2002
+        ],
+        [
+          0.4362,
+          0.2002
+        ],
+        [
+          0.446,
+          0.2051
+        ],
+        [
+          0.446,
+          0.2393
+        ],
+        [
+          0.4362,
+          0.2441
+        ],
+        [
+          0.3711,
+          0.2441
+        ],
+        [
+          0.3613,
+          0.2393
+        ],
+        [
+          0.3613,
+          0.2051
+        ]
+      ],
+      "boundingBox": {
+        "x": 1110,
+        "y": 410,
+        "width": 260,
+        "height": 90
+      },
+      "center": {
+        "x": 1240,
+        "y": 455
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-waldsee"
+      ],
+      "tags": [
+        "sign",
+        "schild abenteuer"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-waldsee"
+    },
+    {
+      "id": "detail-schild-see",
+      "title": "Schild See",
+      "description": "Schild See ist in der Waldszene sichtbar.",
+      "story": "Schild See gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "sign",
+      "subcategory": "sign",
+      "level": "object",
+      "polygon": [
+        [
+          1164,
+          510
+        ],
+        [
+          1316,
+          510
+        ],
+        [
+          1340,
+          520
+        ],
+        [
+          1340,
+          584
+        ],
+        [
+          1316,
+          594
+        ],
+        [
+          1164,
+          594
+        ],
+        [
+          1140,
+          584
+        ],
+        [
+          1140,
+          520
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.3789,
+          0.249
+        ],
+        [
+          0.4284,
+          0.249
+        ],
+        [
+          0.4362,
+          0.2539
+        ],
+        [
+          0.4362,
+          0.2852
+        ],
+        [
+          0.4284,
+          0.29
+        ],
+        [
+          0.3789,
+          0.29
+        ],
+        [
+          0.3711,
+          0.2852
+        ],
+        [
+          0.3711,
+          0.2539
+        ]
+      ],
+      "boundingBox": {
+        "x": 1140,
+        "y": 510,
+        "width": 200,
+        "height": 84
+      },
+      "center": {
+        "x": 1240,
+        "y": 552
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-waldsee"
+      ],
+      "tags": [
+        "sign",
+        "schild see"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-waldsee"
+    },
+    {
+      "id": "detail-schild-wichteldorf",
+      "title": "Schild Wichteldorf",
+      "description": "Schild Wichteldorf ist in der Waldszene sichtbar.",
+      "story": "Schild Wichteldorf gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "sign",
+      "subcategory": "sign",
+      "level": "object",
+      "polygon": [
+        [
+          1124,
+          600
+        ],
+        [
+          1346,
+          600
+        ],
+        [
+          1380,
+          610
+        ],
+        [
+          1380,
+          680
+        ],
+        [
+          1346,
+          690
+        ],
+        [
+          1124,
+          690
+        ],
+        [
+          1090,
+          680
+        ],
+        [
+          1090,
+          610
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.3659,
+          0.293
+        ],
+        [
+          0.4382,
+          0.293
+        ],
+        [
+          0.4492,
+          0.2979
+        ],
+        [
+          0.4492,
+          0.332
+        ],
+        [
+          0.4382,
+          0.3369
+        ],
+        [
+          0.3659,
+          0.3369
+        ],
+        [
+          0.3548,
+          0.332
+        ],
+        [
+          0.3548,
+          0.2979
+        ]
+      ],
+      "boundingBox": {
+        "x": 1090,
+        "y": 600,
+        "width": 290,
+        "height": 90
+      },
+      "center": {
+        "x": 1235,
+        "y": 645
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-waldsee"
+      ],
+      "tags": [
+        "sign",
+        "schild wichteldorf"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-waldsee"
+    },
+    {
+      "id": "detail-schild-berge",
+      "title": "Schild Berge",
+      "description": "Schild Berge ist in der Waldszene sichtbar.",
+      "story": "Schild Berge gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "sign",
+      "subcategory": "sign",
+      "level": "object",
+      "polygon": [
+        [
+          1156,
+          700
+        ],
+        [
+          1334,
+          700
+        ],
+        [
+          1360,
+          710
+        ],
+        [
+          1360,
+          780
+        ],
+        [
+          1334,
+          790
+        ],
+        [
+          1156,
+          790
+        ],
+        [
+          1130,
+          780
+        ],
+        [
+          1130,
+          710
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.3763,
+          0.3418
+        ],
+        [
+          0.4342,
+          0.3418
+        ],
+        [
+          0.4427,
+          0.3467
+        ],
+        [
+          0.4427,
+          0.3809
+        ],
+        [
+          0.4342,
+          0.3857
+        ],
+        [
+          0.3763,
+          0.3857
+        ],
+        [
+          0.3678,
+          0.3809
+        ],
+        [
+          0.3678,
+          0.3467
+        ]
+      ],
+      "boundingBox": {
+        "x": 1130,
+        "y": 700,
+        "width": 230,
+        "height": 90
+      },
+      "center": {
+        "x": 1245,
+        "y": 745
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-waldsee"
+      ],
+      "tags": [
+        "sign",
+        "schild berge"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-waldsee"
+    },
+    {
+      "id": "tier-hirsch",
+      "title": "Hirsch",
+      "description": "Hirsch ist in der Waldszene sichtbar.",
+      "story": "Hirsch gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          872,
+          600
+        ],
+        [
+          1088,
+          600
+        ],
+        [
+          1120,
+          656
+        ],
+        [
+          1120,
+          1014
+        ],
+        [
+          1088,
+          1070
+        ],
+        [
+          872,
+          1070
+        ],
+        [
+          840,
+          1014
+        ],
+        [
+          840,
+          656
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.2839,
+          0.293
+        ],
+        [
+          0.3542,
+          0.293
+        ],
+        [
+          0.3646,
+          0.3203
+        ],
+        [
+          0.3646,
+          0.4951
+        ],
+        [
+          0.3542,
+          0.5225
+        ],
+        [
+          0.2839,
+          0.5225
+        ],
+        [
+          0.2734,
+          0.4951
+        ],
+        [
+          0.2734,
+          0.3203
+        ]
+      ],
+      "boundingBox": {
+        "x": 840,
+        "y": 600,
+        "width": 280,
+        "height": 470
+      },
+      "center": {
+        "x": 980,
+        "y": 835
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-waldsee"
+      ],
+      "tags": [
+        "animal",
+        "hirsch"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-waldsee"
+    },
+    {
+      "id": "tier-rehkitz",
+      "title": "Rehkitz",
+      "description": "Rehkitz ist in der Waldszene sichtbar.",
+      "story": "Rehkitz gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          1078,
+          780
+        ],
+        [
+          1262,
+          780
+        ],
+        [
+          1290,
+          820
+        ],
+        [
+          1290,
+          1080
+        ],
+        [
+          1262,
+          1120
+        ],
+        [
+          1078,
+          1120
+        ],
+        [
+          1050,
+          1080
+        ],
+        [
+          1050,
+          820
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.3509,
+          0.3809
+        ],
+        [
+          0.4108,
+          0.3809
+        ],
+        [
+          0.4199,
+          0.4004
+        ],
+        [
+          0.4199,
+          0.5273
+        ],
+        [
+          0.4108,
+          0.5469
+        ],
+        [
+          0.3509,
+          0.5469
+        ],
+        [
+          0.3418,
+          0.5273
+        ],
+        [
+          0.3418,
+          0.4004
+        ]
+      ],
+      "boundingBox": {
+        "x": 1050,
+        "y": 780,
+        "width": 240,
+        "height": 340
+      },
+      "center": {
+        "x": 1170,
+        "y": 950
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-waldsee"
+      ],
+      "tags": [
+        "animal",
+        "rehkitz"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-waldsee"
+    },
+    {
+      "id": "tier-reh-hinten",
+      "title": "Reh im Hintergrund",
+      "description": "Reh im Hintergrund ist in der Waldszene sichtbar.",
+      "story": "Reh im Hintergrund gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          1324,
+          850
+        ],
+        [
+          1416,
+          850
+        ],
+        [
+          1430,
+          874
+        ],
+        [
+          1430,
+          1026
+        ],
+        [
+          1416,
+          1050
+        ],
+        [
+          1324,
+          1050
+        ],
+        [
+          1310,
+          1026
+        ],
+        [
+          1310,
+          874
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.431,
+          0.415
+        ],
+        [
+          0.4609,
+          0.415
+        ],
+        [
+          0.4655,
+          0.4268
+        ],
+        [
+          0.4655,
+          0.501
+        ],
+        [
+          0.4609,
+          0.5127
+        ],
+        [
+          0.431,
+          0.5127
+        ],
+        [
+          0.4264,
+          0.501
+        ],
+        [
+          0.4264,
+          0.4268
+        ]
+      ],
+      "boundingBox": {
+        "x": 1310,
+        "y": 850,
+        "width": 120,
+        "height": 200
+      },
+      "center": {
+        "x": 1370,
+        "y": 950
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-waldsee"
+      ],
+      "tags": [
+        "animal",
+        "reh im hintergrund"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-waldsee"
+    },
+    {
+      "id": "tier-waschbaer",
+      "title": "Waschbär am Weg",
+      "description": "Waschbär am Weg ist in der Waldszene sichtbar.",
+      "story": "Waschbär am Weg gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          1306,
+          950
+        ],
+        [
+          1474,
+          950
+        ],
+        [
+          1500,
+          982
+        ],
+        [
+          1500,
+          1198
+        ],
+        [
+          1474,
+          1230
+        ],
+        [
+          1306,
+          1230
+        ],
+        [
+          1280,
+          1198
+        ],
+        [
+          1280,
+          982
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.4251,
+          0.4639
+        ],
+        [
+          0.4798,
+          0.4639
+        ],
+        [
+          0.4883,
+          0.4795
+        ],
+        [
+          0.4883,
+          0.585
+        ],
+        [
+          0.4798,
+          0.6006
+        ],
+        [
+          0.4251,
+          0.6006
+        ],
+        [
+          0.4167,
+          0.585
+        ],
+        [
+          0.4167,
+          0.4795
+        ]
+      ],
+      "boundingBox": {
+        "x": 1280,
+        "y": 950,
+        "width": 220,
+        "height": 280
+      },
+      "center": {
+        "x": 1390,
+        "y": 1090
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-waldsee"
+      ],
+      "tags": [
+        "animal",
+        "waschbär am weg"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-waldsee"
+    },
+    {
+      "id": "gebaeude-seehuette",
+      "title": "Hütte am See",
+      "description": "Hütte am See ist in der Waldszene sichtbar.",
+      "story": "Hütte am See gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "building",
+      "subcategory": "building",
+      "level": "object",
+      "polygon": [
+        [
+          1658,
+          540
+        ],
+        [
+          1772,
+          540
+        ],
+        [
+          1790,
+          554
+        ],
+        [
+          1790,
+          656
+        ],
+        [
+          1772,
+          670
+        ],
+        [
+          1658,
+          670
+        ],
+        [
+          1640,
+          656
+        ],
+        [
+          1640,
+          554
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.5397,
+          0.2637
+        ],
+        [
+          0.5768,
+          0.2637
+        ],
+        [
+          0.5827,
+          0.2705
+        ],
+        [
+          0.5827,
+          0.3203
+        ],
+        [
+          0.5768,
+          0.3271
+        ],
+        [
+          0.5397,
+          0.3271
+        ],
+        [
+          0.5339,
+          0.3203
+        ],
+        [
+          0.5339,
+          0.2705
+        ]
+      ],
+      "boundingBox": {
+        "x": 1640,
+        "y": 540,
+        "width": 150,
+        "height": 130
+      },
+      "center": {
+        "x": 1715,
+        "y": 605
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-waldsee"
+      ],
+      "tags": [
+        "building",
+        "hütte am see"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-waldsee"
+    },
+    {
+      "id": "vehicle-segelboot",
+      "title": "Segelboot",
+      "description": "Segelboot ist in der Waldszene sichtbar.",
+      "story": "Segelboot gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "vehicle",
+      "subcategory": "vehicle",
+      "level": "object",
+      "polygon": [
+        [
+          1852,
+          600
+        ],
+        [
+          1938,
+          600
+        ],
+        [
+          1950,
+          624
+        ],
+        [
+          1950,
+          776
+        ],
+        [
+          1938,
+          800
+        ],
+        [
+          1852,
+          800
+        ],
+        [
+          1840,
+          776
+        ],
+        [
+          1840,
+          624
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.6029,
+          0.293
+        ],
+        [
+          0.6309,
+          0.293
+        ],
+        [
+          0.6348,
+          0.3047
+        ],
+        [
+          0.6348,
+          0.3789
+        ],
+        [
+          0.6309,
+          0.3906
+        ],
+        [
+          0.6029,
+          0.3906
+        ],
+        [
+          0.599,
+          0.3789
+        ],
+        [
+          0.599,
+          0.3047
+        ]
+      ],
+      "boundingBox": {
+        "x": 1840,
+        "y": 600,
+        "width": 110,
+        "height": 200
+      },
+      "center": {
+        "x": 1895,
+        "y": 700
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-waldsee"
+      ],
+      "tags": [
+        "vehicle",
+        "segelboot"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-waldsee"
+    },
+    {
+      "id": "furniture-holzsteg-see",
+      "title": "Holzsteg am See",
+      "description": "Holzsteg am See ist in der Waldszene sichtbar.",
+      "story": "Holzsteg am See gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "furniture",
+      "subcategory": "furniture",
+      "level": "object",
+      "polygon": [
+        [
+          1716,
+          810
+        ],
+        [
+          1944,
+          810
+        ],
+        [
+          1980,
+          820
+        ],
+        [
+          1980,
+          890
+        ],
+        [
+          1944,
+          900
+        ],
+        [
+          1716,
+          900
+        ],
+        [
+          1680,
+          890
+        ],
+        [
+          1680,
+          820
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.5586,
+          0.3955
+        ],
+        [
+          0.6328,
+          0.3955
+        ],
+        [
+          0.6445,
+          0.4004
+        ],
+        [
+          0.6445,
+          0.4346
+        ],
+        [
+          0.6328,
+          0.4395
+        ],
+        [
+          0.5586,
+          0.4395
+        ],
+        [
+          0.5469,
+          0.4346
+        ],
+        [
+          0.5469,
+          0.4004
+        ]
+      ],
+      "boundingBox": {
+        "x": 1680,
+        "y": 810,
+        "width": 300,
+        "height": 90
+      },
+      "center": {
+        "x": 1830,
+        "y": 855
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-waldsee"
+      ],
+      "tags": [
+        "furniture",
+        "holzsteg am see"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-waldsee"
+    },
+    {
+      "id": "natural-object-berge",
+      "title": "Bergkette",
+      "description": "Bergkette ist in der Waldszene sichtbar.",
+      "story": "Bergkette gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "natural-object",
+      "subcategory": "natural-object",
+      "level": "object",
+      "polygon": [
+        [
+          1486,
+          90
+        ],
+        [
+          2034,
+          90
+        ],
+        [
+          2120,
+          134
+        ],
+        [
+          2120,
+          426
+        ],
+        [
+          2034,
+          470
+        ],
+        [
+          1486,
+          470
+        ],
+        [
+          1400,
+          426
+        ],
+        [
+          1400,
+          134
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.4837,
+          0.0439
+        ],
+        [
+          0.6621,
+          0.0439
+        ],
+        [
+          0.6901,
+          0.0654
+        ],
+        [
+          0.6901,
+          0.208
+        ],
+        [
+          0.6621,
+          0.2295
+        ],
+        [
+          0.4837,
+          0.2295
+        ],
+        [
+          0.4557,
+          0.208
+        ],
+        [
+          0.4557,
+          0.0654
+        ]
+      ],
+      "boundingBox": {
+        "x": 1400,
+        "y": 90,
+        "width": 720,
+        "height": 380
+      },
+      "center": {
+        "x": 1760,
+        "y": 280
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-waldsee"
+      ],
+      "tags": [
+        "natural-object",
+        "bergkette"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-waldsee"
+    },
+    {
+      "id": "plant-tannenwald-hinten",
+      "title": "Tannenwald am See",
+      "description": "Tannenwald am See ist in der Waldszene sichtbar.",
+      "story": "Tannenwald am See gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "plant",
+      "subcategory": "plant",
+      "level": "object",
+      "polygon": [
+        [
+          1392,
+          340
+        ],
+        [
+          1988,
+          340
+        ],
+        [
+          2080,
+          394
+        ],
+        [
+          2080,
+          746
+        ],
+        [
+          1988,
+          800
+        ],
+        [
+          1392,
+          800
+        ],
+        [
+          1300,
+          746
+        ],
+        [
+          1300,
+          394
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.4531,
+          0.166
+        ],
+        [
+          0.6471,
+          0.166
+        ],
+        [
+          0.6771,
+          0.1924
+        ],
+        [
+          0.6771,
+          0.3643
+        ],
+        [
+          0.6471,
+          0.3906
+        ],
+        [
+          0.4531,
+          0.3906
+        ],
+        [
+          0.4232,
+          0.3643
+        ],
+        [
+          0.4232,
+          0.1924
+        ]
+      ],
+      "boundingBox": {
+        "x": 1300,
+        "y": 340,
+        "width": 780,
+        "height": 460
+      },
+      "center": {
+        "x": 1690,
+        "y": 570
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-waldsee"
+      ],
+      "tags": [
+        "plant",
+        "tannenwald am see"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-waldsee"
+    },
+    {
+      "id": "tier-bergziege",
+      "title": "Bergziege auf Felsen",
+      "description": "Bergziege auf Felsen ist in der Waldszene sichtbar.",
+      "story": "Bergziege auf Felsen gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          2020,
+          230
+        ],
+        [
+          2150,
+          230
+        ],
+        [
+          2170,
+          254
+        ],
+        [
+          2170,
+          416
+        ],
+        [
+          2150,
+          440
+        ],
+        [
+          2020,
+          440
+        ],
+        [
+          2000,
+          416
+        ],
+        [
+          2000,
+          254
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.6576,
+          0.1123
+        ],
+        [
+          0.6999,
+          0.1123
+        ],
+        [
+          0.7064,
+          0.124
+        ],
+        [
+          0.7064,
+          0.2031
+        ],
+        [
+          0.6999,
+          0.2148
+        ],
+        [
+          0.6576,
+          0.2148
+        ],
+        [
+          0.651,
+          0.2031
+        ],
+        [
+          0.651,
+          0.124
+        ]
+      ],
+      "boundingBox": {
+        "x": 2000,
+        "y": 230,
+        "width": 170,
+        "height": 210
+      },
+      "center": {
+        "x": 2085,
+        "y": 335
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-waldsee"
+      ],
+      "tags": [
+        "animal",
+        "bergziege auf felsen"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-waldsee"
+    },
+    {
+      "id": "architecture-steinbruecke",
+      "title": "Steinbrücke",
+      "description": "Steinbrücke ist in der Waldszene sichtbar.",
+      "story": "Steinbrücke gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "architecture",
+      "subcategory": "architecture",
+      "level": "object",
+      "polygon": [
+        [
+          1482,
+          1070
+        ],
+        [
+          2138,
+          1070
+        ],
+        [
+          2240,
+          1120
+        ],
+        [
+          2240,
+          1440
+        ],
+        [
+          2138,
+          1490
+        ],
+        [
+          1482,
+          1490
+        ],
+        [
+          1380,
+          1440
+        ],
+        [
+          1380,
+          1120
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.4824,
+          0.5225
+        ],
+        [
+          0.696,
+          0.5225
+        ],
+        [
+          0.7292,
+          0.5469
+        ],
+        [
+          0.7292,
+          0.7031
+        ],
+        [
+          0.696,
+          0.7275
+        ],
+        [
+          0.4824,
+          0.7275
+        ],
+        [
+          0.4492,
+          0.7031
+        ],
+        [
+          0.4492,
+          0.5469
+        ]
+      ],
+      "boundingBox": {
+        "x": 1380,
+        "y": 1070,
+        "width": 860,
+        "height": 420
+      },
+      "center": {
+        "x": 1810,
+        "y": 1280
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "architecture",
+        "steinbrücke"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "detail-brueckengelaender",
+      "title": "Brückengeländer",
+      "description": "Brückengeländer ist in der Waldszene sichtbar.",
+      "story": "Brückengeländer gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "architecture",
+      "subcategory": "architecture",
+      "level": "object",
+      "polygon": [
+        [
+          1510,
+          1000
+        ],
+        [
+          2090,
+          1000
+        ],
+        [
+          2180,
+          1026
+        ],
+        [
+          2180,
+          1204
+        ],
+        [
+          2090,
+          1230
+        ],
+        [
+          1510,
+          1230
+        ],
+        [
+          1420,
+          1204
+        ],
+        [
+          1420,
+          1026
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.4915,
+          0.4883
+        ],
+        [
+          0.6803,
+          0.4883
+        ],
+        [
+          0.7096,
+          0.501
+        ],
+        [
+          0.7096,
+          0.5879
+        ],
+        [
+          0.6803,
+          0.6006
+        ],
+        [
+          0.4915,
+          0.6006
+        ],
+        [
+          0.4622,
+          0.5879
+        ],
+        [
+          0.4622,
+          0.501
+        ]
+      ],
+      "boundingBox": {
+        "x": 1420,
+        "y": 1000,
+        "width": 760,
+        "height": 230
+      },
+      "center": {
+        "x": 1800,
+        "y": 1115
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "architecture",
+        "brückengeländer"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "person-wichtel-wanderer",
+      "title": "Wanderwichtel mit blauer Mütze",
+      "description": "Wanderwichtel mit blauer Mütze ist in der Waldszene sichtbar.",
+      "story": "Wanderwichtel mit blauer Mütze gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "person",
+      "subcategory": "person",
+      "level": "object",
+      "polygon": [
+        [
+          1560,
+          870
+        ],
+        [
+          1750,
+          870
+        ],
+        [
+          1780,
+          908
+        ],
+        [
+          1780,
+          1162
+        ],
+        [
+          1750,
+          1200
+        ],
+        [
+          1560,
+          1200
+        ],
+        [
+          1530,
+          1162
+        ],
+        [
+          1530,
+          908
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.5078,
+          0.4248
+        ],
+        [
+          0.5697,
+          0.4248
+        ],
+        [
+          0.5794,
+          0.4434
+        ],
+        [
+          0.5794,
+          0.5674
+        ],
+        [
+          0.5697,
+          0.5859
+        ],
+        [
+          0.5078,
+          0.5859
+        ],
+        [
+          0.498,
+          0.5674
+        ],
+        [
+          0.498,
+          0.4434
+        ]
+      ],
+      "boundingBox": {
+        "x": 1530,
+        "y": 870,
+        "width": 250,
+        "height": 330
+      },
+      "center": {
+        "x": 1655,
+        "y": 1035
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "person",
+        "wanderwichtel mit blauer mütze"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "clothing-rucksack-wanderer",
+      "title": "Rucksack des Wanderwichtels",
+      "description": "Rucksack des Wanderwichtels ist in der Waldszene sichtbar.",
+      "story": "Rucksack des Wanderwichtels gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "clothing",
+      "subcategory": "clothing",
+      "level": "object",
+      "polygon": [
+        [
+          1534,
+          950
+        ],
+        [
+          1626,
+          950
+        ],
+        [
+          1640,
+          972
+        ],
+        [
+          1640,
+          1118
+        ],
+        [
+          1626,
+          1140
+        ],
+        [
+          1534,
+          1140
+        ],
+        [
+          1520,
+          1118
+        ],
+        [
+          1520,
+          972
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.4993,
+          0.4639
+        ],
+        [
+          0.5293,
+          0.4639
+        ],
+        [
+          0.5339,
+          0.4746
+        ],
+        [
+          0.5339,
+          0.5459
+        ],
+        [
+          0.5293,
+          0.5566
+        ],
+        [
+          0.4993,
+          0.5566
+        ],
+        [
+          0.4948,
+          0.5459
+        ],
+        [
+          0.4948,
+          0.4746
+        ]
+      ],
+      "boundingBox": {
+        "x": 1520,
+        "y": 950,
+        "width": 120,
+        "height": 190
+      },
+      "center": {
+        "x": 1580,
+        "y": 1045
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "clothing",
+        "rucksack des wanderwichtels"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "tool-wanderstock",
+      "title": "Wanderstock",
+      "description": "Wanderstock ist in der Waldszene sichtbar.",
+      "story": "Wanderstock gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "tool",
+      "subcategory": "tool",
+      "level": "object",
+      "polygon": [
+        [
+          1736,
+          1020
+        ],
+        [
+          1756,
+          1020
+        ],
+        [
+          1762,
+          1048
+        ],
+        [
+          1762,
+          1232
+        ],
+        [
+          1756,
+          1260
+        ],
+        [
+          1736,
+          1260
+        ],
+        [
+          1730,
+          1232
+        ],
+        [
+          1730,
+          1048
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.5651,
+          0.498
+        ],
+        [
+          0.5716,
+          0.498
+        ],
+        [
+          0.5736,
+          0.5117
+        ],
+        [
+          0.5736,
+          0.6016
+        ],
+        [
+          0.5716,
+          0.6152
+        ],
+        [
+          0.5651,
+          0.6152
+        ],
+        [
+          0.5632,
+          0.6016
+        ],
+        [
+          0.5632,
+          0.5117
+        ]
+      ],
+      "boundingBox": {
+        "x": 1730,
+        "y": 1020,
+        "width": 32,
+        "height": 240
+      },
+      "center": {
+        "x": 1746,
+        "y": 1140
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "tool",
+        "wanderstock"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "person-wichtel-angler",
+      "title": "Angelnder Wichtel",
+      "description": "Angelnder Wichtel ist in der Waldszene sichtbar.",
+      "story": "Angelnder Wichtel gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "person",
+      "subcategory": "person",
+      "level": "object",
+      "polygon": [
+        [
+          2170,
+          1060
+        ],
+        [
+          2370,
+          1060
+        ],
+        [
+          2400,
+          1104
+        ],
+        [
+          2400,
+          1386
+        ],
+        [
+          2370,
+          1430
+        ],
+        [
+          2170,
+          1430
+        ],
+        [
+          2140,
+          1386
+        ],
+        [
+          2140,
+          1104
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.7064,
+          0.5176
+        ],
+        [
+          0.7715,
+          0.5176
+        ],
+        [
+          0.7812,
+          0.5391
+        ],
+        [
+          0.7812,
+          0.6768
+        ],
+        [
+          0.7715,
+          0.6982
+        ],
+        [
+          0.7064,
+          0.6982
+        ],
+        [
+          0.6966,
+          0.6768
+        ],
+        [
+          0.6966,
+          0.5391
+        ]
+      ],
+      "boundingBox": {
+        "x": 2140,
+        "y": 1060,
+        "width": 260,
+        "height": 370
+      },
+      "center": {
+        "x": 2270,
+        "y": 1245
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "person",
+        "angelnder wichtel"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "tool-angelrute",
+      "title": "Angelrute",
+      "description": "Angelrute ist in der Waldszene sichtbar.",
+      "story": "Angelrute gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "tool",
+      "subcategory": "tool",
+      "level": "object",
+      "polygon": [
+        [
+          2374,
+          1110
+        ],
+        [
+          2726,
+          1110
+        ],
+        [
+          2780,
+          1128
+        ],
+        [
+          2780,
+          1242
+        ],
+        [
+          2726,
+          1260
+        ],
+        [
+          2374,
+          1260
+        ],
+        [
+          2320,
+          1242
+        ],
+        [
+          2320,
+          1128
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.7728,
+          0.542
+        ],
+        [
+          0.8874,
+          0.542
+        ],
+        [
+          0.9049,
+          0.5508
+        ],
+        [
+          0.9049,
+          0.6064
+        ],
+        [
+          0.8874,
+          0.6152
+        ],
+        [
+          0.7728,
+          0.6152
+        ],
+        [
+          0.7552,
+          0.6064
+        ],
+        [
+          0.7552,
+          0.5508
+        ]
+      ],
+      "boundingBox": {
+        "x": 2320,
+        "y": 1110,
+        "width": 460,
+        "height": 150
+      },
+      "center": {
+        "x": 2550,
+        "y": 1185
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "tool",
+        "angelrute"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "tool-blecheimer",
+      "title": "Blecheimer",
+      "description": "Blecheimer ist in der Waldszene sichtbar.",
+      "story": "Blecheimer gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "tool",
+      "subcategory": "tool",
+      "level": "object",
+      "polygon": [
+        [
+          2170,
+          1320
+        ],
+        [
+          2240,
+          1320
+        ],
+        [
+          2250,
+          1334
+        ],
+        [
+          2250,
+          1426
+        ],
+        [
+          2240,
+          1440
+        ],
+        [
+          2170,
+          1440
+        ],
+        [
+          2160,
+          1426
+        ],
+        [
+          2160,
+          1334
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.7064,
+          0.6445
+        ],
+        [
+          0.7292,
+          0.6445
+        ],
+        [
+          0.7324,
+          0.6514
+        ],
+        [
+          0.7324,
+          0.6963
+        ],
+        [
+          0.7292,
+          0.7031
+        ],
+        [
+          0.7064,
+          0.7031
+        ],
+        [
+          0.7031,
+          0.6963
+        ],
+        [
+          0.7031,
+          0.6514
+        ]
+      ],
+      "boundingBox": {
+        "x": 2160,
+        "y": 1320,
+        "width": 90,
+        "height": 120
+      },
+      "center": {
+        "x": 2205,
+        "y": 1380
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "tool",
+        "blecheimer"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "tier-fisch-springend",
+      "title": "Springender Fisch",
+      "description": "Springender Fisch ist in der Waldszene sichtbar.",
+      "story": "Springender Fisch gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          2584,
+          1220
+        ],
+        [
+          2686,
+          1220
+        ],
+        [
+          2700,
+          1244
+        ],
+        [
+          2700,
+          1406
+        ],
+        [
+          2686,
+          1430
+        ],
+        [
+          2584,
+          1430
+        ],
+        [
+          2570,
+          1406
+        ],
+        [
+          2570,
+          1244
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.8411,
+          0.5957
+        ],
+        [
+          0.8743,
+          0.5957
+        ],
+        [
+          0.8789,
+          0.6074
+        ],
+        [
+          0.8789,
+          0.6865
+        ],
+        [
+          0.8743,
+          0.6982
+        ],
+        [
+          0.8411,
+          0.6982
+        ],
+        [
+          0.8366,
+          0.6865
+        ],
+        [
+          0.8366,
+          0.6074
+        ]
+      ],
+      "boundingBox": {
+        "x": 2570,
+        "y": 1220,
+        "width": 130,
+        "height": 210
+      },
+      "center": {
+        "x": 2635,
+        "y": 1325
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "animal",
+        "springender fisch"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "natural-object-bach",
+      "title": "Bachlauf",
+      "description": "Bachlauf ist in der Waldszene sichtbar.",
+      "story": "Bachlauf gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "natural-object",
+      "subcategory": "natural-object",
+      "level": "object",
+      "polygon": [
+        [
+          1608,
+          1300
+        ],
+        [
+          2672,
+          1300
+        ],
+        [
+          2840,
+          1388
+        ],
+        [
+          2840,
+          1960
+        ],
+        [
+          2672,
+          2048
+        ],
+        [
+          1608,
+          2048
+        ],
+        [
+          1440,
+          1960
+        ],
+        [
+          1440,
+          1388
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.5234,
+          0.6348
+        ],
+        [
+          0.8698,
+          0.6348
+        ],
+        [
+          0.9245,
+          0.6777
+        ],
+        [
+          0.9245,
+          0.957
+        ],
+        [
+          0.8698,
+          1.0
+        ],
+        [
+          0.5234,
+          1.0
+        ],
+        [
+          0.4688,
+          0.957
+        ],
+        [
+          0.4688,
+          0.6777
+        ]
+      ],
+      "boundingBox": {
+        "x": 1440,
+        "y": 1300,
+        "width": 1400,
+        "height": 748
+      },
+      "center": {
+        "x": 2140,
+        "y": 1674
+      },
+      "occluded": false,
+      "truncated": true,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "natural-object",
+        "bachlauf"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "natural-object-kleiner-wasserfall",
+      "title": "Kleine Stromschnelle",
+      "description": "Kleine Stromschnelle ist in der Waldszene sichtbar.",
+      "story": "Kleine Stromschnelle gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "natural-object",
+      "subcategory": "natural-object",
+      "level": "object",
+      "polygon": [
+        [
+          1682,
+          1330
+        ],
+        [
+          1958,
+          1330
+        ],
+        [
+          2000,
+          1352
+        ],
+        [
+          2000,
+          1498
+        ],
+        [
+          1958,
+          1520
+        ],
+        [
+          1682,
+          1520
+        ],
+        [
+          1640,
+          1498
+        ],
+        [
+          1640,
+          1352
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.5475,
+          0.6494
+        ],
+        [
+          0.6374,
+          0.6494
+        ],
+        [
+          0.651,
+          0.6602
+        ],
+        [
+          0.651,
+          0.7314
+        ],
+        [
+          0.6374,
+          0.7422
+        ],
+        [
+          0.5475,
+          0.7422
+        ],
+        [
+          0.5339,
+          0.7314
+        ],
+        [
+          0.5339,
+          0.6602
+        ]
+      ],
+      "boundingBox": {
+        "x": 1640,
+        "y": 1330,
+        "width": 360,
+        "height": 190
+      },
+      "center": {
+        "x": 1820,
+        "y": 1425
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "natural-object",
+        "kleine stromschnelle"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "natural-object-felsen-mitte",
+      "title": "Großer Felsen Mitte",
+      "description": "Großer Felsen Mitte ist in der Waldszene sichtbar.",
+      "story": "Großer Felsen Mitte gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "natural-object",
+      "subcategory": "natural-object",
+      "level": "object",
+      "polygon": [
+        [
+          1630,
+          1660
+        ],
+        [
+          1950,
+          1660
+        ],
+        [
+          2000,
+          1696
+        ],
+        [
+          2000,
+          1924
+        ],
+        [
+          1950,
+          1960
+        ],
+        [
+          1630,
+          1960
+        ],
+        [
+          1580,
+          1924
+        ],
+        [
+          1580,
+          1696
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.5306,
+          0.8105
+        ],
+        [
+          0.6348,
+          0.8105
+        ],
+        [
+          0.651,
+          0.8281
+        ],
+        [
+          0.651,
+          0.9395
+        ],
+        [
+          0.6348,
+          0.957
+        ],
+        [
+          0.5306,
+          0.957
+        ],
+        [
+          0.5143,
+          0.9395
+        ],
+        [
+          0.5143,
+          0.8281
+        ]
+      ],
+      "boundingBox": {
+        "x": 1580,
+        "y": 1660,
+        "width": 420,
+        "height": 300
+      },
+      "center": {
+        "x": 1790,
+        "y": 1810
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "natural-object",
+        "großer felsen mitte"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "plant-rote-blumen-bruecke",
+      "title": "Rote Blumen an der Brücke",
+      "description": "Rote Blumen an der Brücke ist in der Waldszene sichtbar.",
+      "story": "Rote Blumen an der Brücke gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "plant",
+      "subcategory": "plant",
+      "level": "object",
+      "polygon": [
+        [
+          1410,
+          1380
+        ],
+        [
+          1610,
+          1380
+        ],
+        [
+          1640,
+          1408
+        ],
+        [
+          1640,
+          1592
+        ],
+        [
+          1610,
+          1620
+        ],
+        [
+          1410,
+          1620
+        ],
+        [
+          1380,
+          1592
+        ],
+        [
+          1380,
+          1408
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.459,
+          0.6738
+        ],
+        [
+          0.5241,
+          0.6738
+        ],
+        [
+          0.5339,
+          0.6875
+        ],
+        [
+          0.5339,
+          0.7773
+        ],
+        [
+          0.5241,
+          0.791
+        ],
+        [
+          0.459,
+          0.791
+        ],
+        [
+          0.4492,
+          0.7773
+        ],
+        [
+          0.4492,
+          0.6875
+        ]
+      ],
+      "boundingBox": {
+        "x": 1380,
+        "y": 1380,
+        "width": 260,
+        "height": 240
+      },
+      "center": {
+        "x": 1510,
+        "y": 1500
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "plant",
+        "rote blumen an der brücke"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "tier-ente-maennlich",
+      "title": "Grünköpfige Ente",
+      "description": "Grünköpfige Ente ist in der Waldszene sichtbar.",
+      "story": "Grünköpfige Ente gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          1704,
+          1460
+        ],
+        [
+          1926,
+          1460
+        ],
+        [
+          1960,
+          1480
+        ],
+        [
+          1960,
+          1610
+        ],
+        [
+          1926,
+          1630
+        ],
+        [
+          1704,
+          1630
+        ],
+        [
+          1670,
+          1610
+        ],
+        [
+          1670,
+          1480
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.5547,
+          0.7129
+        ],
+        [
+          0.627,
+          0.7129
+        ],
+        [
+          0.638,
+          0.7227
+        ],
+        [
+          0.638,
+          0.7861
+        ],
+        [
+          0.627,
+          0.7959
+        ],
+        [
+          0.5547,
+          0.7959
+        ],
+        [
+          0.5436,
+          0.7861
+        ],
+        [
+          0.5436,
+          0.7227
+        ]
+      ],
+      "boundingBox": {
+        "x": 1670,
+        "y": 1460,
+        "width": 290,
+        "height": 170
+      },
+      "center": {
+        "x": 1815,
+        "y": 1545
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "animal",
+        "grünköpfige ente"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "tier-ente-weiblich",
+      "title": "Braune Ente",
+      "description": "Braune Ente ist in der Waldszene sichtbar.",
+      "story": "Braune Ente gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          1996,
+          1500
+        ],
+        [
+          2174,
+          1500
+        ],
+        [
+          2200,
+          1518
+        ],
+        [
+          2200,
+          1642
+        ],
+        [
+          2174,
+          1660
+        ],
+        [
+          1996,
+          1660
+        ],
+        [
+          1970,
+          1642
+        ],
+        [
+          1970,
+          1518
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.6497,
+          0.7324
+        ],
+        [
+          0.7077,
+          0.7324
+        ],
+        [
+          0.7161,
+          0.7412
+        ],
+        [
+          0.7161,
+          0.8018
+        ],
+        [
+          0.7077,
+          0.8105
+        ],
+        [
+          0.6497,
+          0.8105
+        ],
+        [
+          0.6413,
+          0.8018
+        ],
+        [
+          0.6413,
+          0.7412
+        ]
+      ],
+      "boundingBox": {
+        "x": 1970,
+        "y": 1500,
+        "width": 230,
+        "height": 160
+      },
+      "center": {
+        "x": 2085,
+        "y": 1580
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "animal",
+        "braune ente"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "tier-entenkueken-mitte",
+      "title": "Entenküken in der Mitte",
+      "description": "Entenküken in der Mitte ist in der Waldszene sichtbar.",
+      "story": "Entenküken in der Mitte gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          1942,
+          1520
+        ],
+        [
+          2028,
+          1520
+        ],
+        [
+          2040,
+          1532
+        ],
+        [
+          2040,
+          1608
+        ],
+        [
+          2028,
+          1620
+        ],
+        [
+          1942,
+          1620
+        ],
+        [
+          1930,
+          1608
+        ],
+        [
+          1930,
+          1532
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.6322,
+          0.7422
+        ],
+        [
+          0.6602,
+          0.7422
+        ],
+        [
+          0.6641,
+          0.748
+        ],
+        [
+          0.6641,
+          0.7852
+        ],
+        [
+          0.6602,
+          0.791
+        ],
+        [
+          0.6322,
+          0.791
+        ],
+        [
+          0.6283,
+          0.7852
+        ],
+        [
+          0.6283,
+          0.748
+        ]
+      ],
+      "boundingBox": {
+        "x": 1930,
+        "y": 1520,
+        "width": 110,
+        "height": 100
+      },
+      "center": {
+        "x": 1985,
+        "y": 1570
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "animal",
+        "entenküken in der mitte"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "tier-entenkueken-rechts",
+      "title": "Gelbes Entenküken",
+      "description": "Gelbes Entenküken ist in der Waldszene sichtbar.",
+      "story": "Gelbes Entenküken gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          2202,
+          1610
+        ],
+        [
+          2288,
+          1610
+        ],
+        [
+          2300,
+          1622
+        ],
+        [
+          2300,
+          1698
+        ],
+        [
+          2288,
+          1710
+        ],
+        [
+          2202,
+          1710
+        ],
+        [
+          2190,
+          1698
+        ],
+        [
+          2190,
+          1622
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.7168,
+          0.7861
+        ],
+        [
+          0.7448,
+          0.7861
+        ],
+        [
+          0.7487,
+          0.792
+        ],
+        [
+          0.7487,
+          0.8291
+        ],
+        [
+          0.7448,
+          0.835
+        ],
+        [
+          0.7168,
+          0.835
+        ],
+        [
+          0.7129,
+          0.8291
+        ],
+        [
+          0.7129,
+          0.792
+        ]
+      ],
+      "boundingBox": {
+        "x": 2190,
+        "y": 1610,
+        "width": 110,
+        "height": 100
+      },
+      "center": {
+        "x": 2245,
+        "y": 1660
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "animal",
+        "gelbes entenküken"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "tier-frosch-stein",
+      "title": "Frosch auf dem Stein",
+      "description": "Frosch auf dem Stein ist in der Waldszene sichtbar.",
+      "story": "Frosch auf dem Stein gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          2518,
+          1630
+        ],
+        [
+          2642,
+          1630
+        ],
+        [
+          2660,
+          1648
+        ],
+        [
+          2660,
+          1772
+        ],
+        [
+          2642,
+          1790
+        ],
+        [
+          2518,
+          1790
+        ],
+        [
+          2500,
+          1772
+        ],
+        [
+          2500,
+          1648
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.8197,
+          0.7959
+        ],
+        [
+          0.86,
+          0.7959
+        ],
+        [
+          0.8659,
+          0.8047
+        ],
+        [
+          0.8659,
+          0.8652
+        ],
+        [
+          0.86,
+          0.874
+        ],
+        [
+          0.8197,
+          0.874
+        ],
+        [
+          0.8138,
+          0.8652
+        ],
+        [
+          0.8138,
+          0.8047
+        ]
+      ],
+      "boundingBox": {
+        "x": 2500,
+        "y": 1630,
+        "width": 160,
+        "height": 160
+      },
+      "center": {
+        "x": 2580,
+        "y": 1710
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "animal",
+        "frosch auf dem stein"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "natural-object-froschstein",
+      "title": "Stein unter dem Frosch",
+      "description": "Stein unter dem Frosch ist in der Waldszene sichtbar.",
+      "story": "Stein unter dem Frosch gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "natural-object",
+      "subcategory": "natural-object",
+      "level": "object",
+      "polygon": [
+        [
+          2502,
+          1750
+        ],
+        [
+          2768,
+          1750
+        ],
+        [
+          2810,
+          1764
+        ],
+        [
+          2810,
+          1866
+        ],
+        [
+          2768,
+          1880
+        ],
+        [
+          2502,
+          1880
+        ],
+        [
+          2460,
+          1866
+        ],
+        [
+          2460,
+          1764
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.8145,
+          0.8545
+        ],
+        [
+          0.901,
+          0.8545
+        ],
+        [
+          0.9147,
+          0.8613
+        ],
+        [
+          0.9147,
+          0.9111
+        ],
+        [
+          0.901,
+          0.918
+        ],
+        [
+          0.8145,
+          0.918
+        ],
+        [
+          0.8008,
+          0.9111
+        ],
+        [
+          0.8008,
+          0.8613
+        ]
+      ],
+      "boundingBox": {
+        "x": 2460,
+        "y": 1750,
+        "width": 350,
+        "height": 130
+      },
+      "center": {
+        "x": 2635,
+        "y": 1815
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "natural-object",
+        "stein unter dem frosch"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "tier-schildkroete",
+      "title": "Schildkröte am Wasser",
+      "description": "Schildkröte am Wasser ist in der Waldszene sichtbar.",
+      "story": "Schildkröte am Wasser gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          2730,
+          1530
+        ],
+        [
+          2870,
+          1530
+        ],
+        [
+          2890,
+          1544
+        ],
+        [
+          2890,
+          1646
+        ],
+        [
+          2870,
+          1660
+        ],
+        [
+          2730,
+          1660
+        ],
+        [
+          2710,
+          1646
+        ],
+        [
+          2710,
+          1544
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.8887,
+          0.7471
+        ],
+        [
+          0.9342,
+          0.7471
+        ],
+        [
+          0.9408,
+          0.7539
+        ],
+        [
+          0.9408,
+          0.8037
+        ],
+        [
+          0.9342,
+          0.8105
+        ],
+        [
+          0.8887,
+          0.8105
+        ],
+        [
+          0.8822,
+          0.8037
+        ],
+        [
+          0.8822,
+          0.7539
+        ]
+      ],
+      "boundingBox": {
+        "x": 2710,
+        "y": 1530,
+        "width": 180,
+        "height": 130
+      },
+      "center": {
+        "x": 2800,
+        "y": 1595
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "animal",
+        "schildkröte am wasser"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "plant-schilf-vorne",
+      "title": "Schilf im Vordergrund",
+      "description": "Schilf im Vordergrund ist in der Waldszene sichtbar.",
+      "story": "Schilf im Vordergrund gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "plant",
+      "subcategory": "plant",
+      "level": "object",
+      "polygon": [
+        [
+          2434,
+          1740
+        ],
+        [
+          2776,
+          1740
+        ],
+        [
+          2830,
+          1776
+        ],
+        [
+          2830,
+          2012
+        ],
+        [
+          2776,
+          2048
+        ],
+        [
+          2434,
+          2048
+        ],
+        [
+          2380,
+          2012
+        ],
+        [
+          2380,
+          1776
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.7923,
+          0.8496
+        ],
+        [
+          0.9036,
+          0.8496
+        ],
+        [
+          0.9212,
+          0.8672
+        ],
+        [
+          0.9212,
+          0.9824
+        ],
+        [
+          0.9036,
+          1.0
+        ],
+        [
+          0.7923,
+          1.0
+        ],
+        [
+          0.7747,
+          0.9824
+        ],
+        [
+          0.7747,
+          0.8672
+        ]
+      ],
+      "boundingBox": {
+        "x": 2380,
+        "y": 1740,
+        "width": 450,
+        "height": 308
+      },
+      "center": {
+        "x": 2605,
+        "y": 1894
+      },
+      "occluded": false,
+      "truncated": true,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "plant",
+        "schilf im vordergrund"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "plant-weisse-blumen-bach",
+      "title": "Weiße Blumen am Bach",
+      "description": "Weiße Blumen am Bach ist in der Waldszene sichtbar.",
+      "story": "Weiße Blumen am Bach gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "plant",
+      "subcategory": "plant",
+      "level": "object",
+      "polygon": [
+        [
+          2096,
+          1800
+        ],
+        [
+          2324,
+          1800
+        ],
+        [
+          2360,
+          1828
+        ],
+        [
+          2360,
+          2020
+        ],
+        [
+          2324,
+          2048
+        ],
+        [
+          2096,
+          2048
+        ],
+        [
+          2060,
+          2020
+        ],
+        [
+          2060,
+          1828
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.6823,
+          0.8789
+        ],
+        [
+          0.7565,
+          0.8789
+        ],
+        [
+          0.7682,
+          0.8926
+        ],
+        [
+          0.7682,
+          0.9863
+        ],
+        [
+          0.7565,
+          1.0
+        ],
+        [
+          0.6823,
+          1.0
+        ],
+        [
+          0.6706,
+          0.9863
+        ],
+        [
+          0.6706,
+          0.8926
+        ]
+      ],
+      "boundingBox": {
+        "x": 2060,
+        "y": 1800,
+        "width": 300,
+        "height": 248
+      },
+      "center": {
+        "x": 2210,
+        "y": 1924
+      },
+      "occluded": false,
+      "truncated": true,
+      "relatedIds": [
+        "szene-bachbruecke"
+      ],
+      "tags": [
+        "plant",
+        "weiße blumen am bach"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-bachbruecke"
+    },
+    {
+      "id": "natural-object-wasserfall",
+      "title": "Großer Wasserfall",
+      "description": "Großer Wasserfall ist in der Waldszene sichtbar.",
+      "story": "Großer Wasserfall gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "natural-object",
+      "subcategory": "natural-object",
+      "level": "object",
+      "polygon": [
+        [
+          2586,
+          530
+        ],
+        [
+          2824,
+          530
+        ],
+        [
+          2860,
+          606
+        ],
+        [
+          2860,
+          1094
+        ],
+        [
+          2824,
+          1170
+        ],
+        [
+          2586,
+          1170
+        ],
+        [
+          2550,
+          1094
+        ],
+        [
+          2550,
+          606
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.8418,
+          0.2588
+        ],
+        [
+          0.9193,
+          0.2588
+        ],
+        [
+          0.931,
+          0.2959
+        ],
+        [
+          0.931,
+          0.5342
+        ],
+        [
+          0.9193,
+          0.5713
+        ],
+        [
+          0.8418,
+          0.5713
+        ],
+        [
+          0.8301,
+          0.5342
+        ],
+        [
+          0.8301,
+          0.2959
+        ]
+      ],
+      "boundingBox": {
+        "x": 2550,
+        "y": 530,
+        "width": 310,
+        "height": 640
+      },
+      "center": {
+        "x": 2705,
+        "y": 850
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wasserfall"
+      ],
+      "tags": [
+        "natural-object",
+        "großer wasserfall"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wasserfall"
+    },
+    {
+      "id": "natural-object-felsen-wasserfall",
+      "title": "Felsen am Wasserfall",
+      "description": "Felsen am Wasserfall ist in der Waldszene sichtbar.",
+      "story": "Felsen am Wasserfall gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "natural-object",
+      "subcategory": "natural-object",
+      "level": "object",
+      "polygon": [
+        [
+          2156,
+          370
+        ],
+        [
+          2764,
+          370
+        ],
+        [
+          2860,
+          468
+        ],
+        [
+          2860,
+          1092
+        ],
+        [
+          2764,
+          1190
+        ],
+        [
+          2156,
+          1190
+        ],
+        [
+          2060,
+          1092
+        ],
+        [
+          2060,
+          468
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.7018,
+          0.1807
+        ],
+        [
+          0.8997,
+          0.1807
+        ],
+        [
+          0.931,
+          0.2285
+        ],
+        [
+          0.931,
+          0.5332
+        ],
+        [
+          0.8997,
+          0.5811
+        ],
+        [
+          0.7018,
+          0.5811
+        ],
+        [
+          0.6706,
+          0.5332
+        ],
+        [
+          0.6706,
+          0.2285
+        ]
+      ],
+      "boundingBox": {
+        "x": 2060,
+        "y": 370,
+        "width": 800,
+        "height": 820
+      },
+      "center": {
+        "x": 2460,
+        "y": 780
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wasserfall"
+      ],
+      "tags": [
+        "natural-object",
+        "felsen am wasserfall"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wasserfall"
+    },
+    {
+      "id": "tier-baer-gross",
+      "title": "Großer Braunbär",
+      "description": "Großer Braunbär ist in der Waldszene sichtbar.",
+      "story": "Großer Braunbär gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          2158,
+          700
+        ],
+        [
+          2532,
+          700
+        ],
+        [
+          2590,
+          754
+        ],
+        [
+          2590,
+          1106
+        ],
+        [
+          2532,
+          1160
+        ],
+        [
+          2158,
+          1160
+        ],
+        [
+          2100,
+          1106
+        ],
+        [
+          2100,
+          754
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.7025,
+          0.3418
+        ],
+        [
+          0.8242,
+          0.3418
+        ],
+        [
+          0.8431,
+          0.3682
+        ],
+        [
+          0.8431,
+          0.54
+        ],
+        [
+          0.8242,
+          0.5664
+        ],
+        [
+          0.7025,
+          0.5664
+        ],
+        [
+          0.6836,
+          0.54
+        ],
+        [
+          0.6836,
+          0.3682
+        ]
+      ],
+      "boundingBox": {
+        "x": 2100,
+        "y": 700,
+        "width": 490,
+        "height": 460
+      },
+      "center": {
+        "x": 2345,
+        "y": 930
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wasserfall"
+      ],
+      "tags": [
+        "animal",
+        "großer braunbär"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wasserfall"
+    },
+    {
+      "id": "tier-baerenjunges",
+      "title": "Bärenjunges",
+      "description": "Bärenjunges ist in der Waldszene sichtbar.",
+      "story": "Bärenjunges gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          2510,
+          910
+        ],
+        [
+          2700,
+          910
+        ],
+        [
+          2730,
+          940
+        ],
+        [
+          2730,
+          1130
+        ],
+        [
+          2700,
+          1160
+        ],
+        [
+          2510,
+          1160
+        ],
+        [
+          2480,
+          1130
+        ],
+        [
+          2480,
+          940
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.8171,
+          0.4443
+        ],
+        [
+          0.8789,
+          0.4443
+        ],
+        [
+          0.8887,
+          0.459
+        ],
+        [
+          0.8887,
+          0.5518
+        ],
+        [
+          0.8789,
+          0.5664
+        ],
+        [
+          0.8171,
+          0.5664
+        ],
+        [
+          0.8073,
+          0.5518
+        ],
+        [
+          0.8073,
+          0.459
+        ]
+      ],
+      "boundingBox": {
+        "x": 2480,
+        "y": 910,
+        "width": 250,
+        "height": 250
+      },
+      "center": {
+        "x": 2605,
+        "y": 1035
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wasserfall"
+      ],
+      "tags": [
+        "animal",
+        "bärenjunges"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wasserfall"
+    },
+    {
+      "id": "tier-dachs",
+      "title": "Dachs am rechten Ufer",
+      "description": "Dachs am rechten Ufer ist in der Waldszene sichtbar.",
+      "story": "Dachs am rechten Ufer gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          2774,
+          1360
+        ],
+        [
+          2996,
+          1360
+        ],
+        [
+          3030,
+          1392
+        ],
+        [
+          3030,
+          1598
+        ],
+        [
+          2996,
+          1630
+        ],
+        [
+          2774,
+          1630
+        ],
+        [
+          2740,
+          1598
+        ],
+        [
+          2740,
+          1392
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.903,
+          0.6641
+        ],
+        [
+          0.9753,
+          0.6641
+        ],
+        [
+          0.9863,
+          0.6797
+        ],
+        [
+          0.9863,
+          0.7803
+        ],
+        [
+          0.9753,
+          0.7959
+        ],
+        [
+          0.903,
+          0.7959
+        ],
+        [
+          0.8919,
+          0.7803
+        ],
+        [
+          0.8919,
+          0.6797
+        ]
+      ],
+      "boundingBox": {
+        "x": 2740,
+        "y": 1360,
+        "width": 290,
+        "height": 270
+      },
+      "center": {
+        "x": 2885,
+        "y": 1495
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wasserfall"
+      ],
+      "tags": [
+        "animal",
+        "dachs am rechten ufer"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wasserfall"
+    },
+    {
+      "id": "schild-natur-gluecklich",
+      "title": "Schild Natur macht glücklich",
+      "description": "Schild Natur macht glücklich ist in der Waldszene sichtbar.",
+      "story": "Schild Natur macht glücklich gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "sign",
+      "subcategory": "sign",
+      "level": "object",
+      "polygon": [
+        [
+          2814,
+          1090
+        ],
+        [
+          3036,
+          1090
+        ],
+        [
+          3070,
+          1126
+        ],
+        [
+          3070,
+          1354
+        ],
+        [
+          3036,
+          1390
+        ],
+        [
+          2814,
+          1390
+        ],
+        [
+          2780,
+          1354
+        ],
+        [
+          2780,
+          1126
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.916,
+          0.5322
+        ],
+        [
+          0.9883,
+          0.5322
+        ],
+        [
+          0.9993,
+          0.5498
+        ],
+        [
+          0.9993,
+          0.6611
+        ],
+        [
+          0.9883,
+          0.6787
+        ],
+        [
+          0.916,
+          0.6787
+        ],
+        [
+          0.9049,
+          0.6611
+        ],
+        [
+          0.9049,
+          0.5498
+        ]
+      ],
+      "boundingBox": {
+        "x": 2780,
+        "y": 1090,
+        "width": 290,
+        "height": 300
+      },
+      "center": {
+        "x": 2925,
+        "y": 1240
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wasserfall"
+      ],
+      "tags": [
+        "sign",
+        "schild natur macht glücklich"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wasserfall"
+    },
+    {
+      "id": "tier-specht",
+      "title": "Specht am Baum",
+      "description": "Specht am Baum ist in der Waldszene sichtbar.",
+      "story": "Specht am Baum gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          2886,
+          350
+        ],
+        [
+          2994,
+          350
+        ],
+        [
+          3010,
+          386
+        ],
+        [
+          3010,
+          624
+        ],
+        [
+          2994,
+          660
+        ],
+        [
+          2886,
+          660
+        ],
+        [
+          2870,
+          624
+        ],
+        [
+          2870,
+          386
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.9395,
+          0.1709
+        ],
+        [
+          0.9746,
+          0.1709
+        ],
+        [
+          0.9798,
+          0.1885
+        ],
+        [
+          0.9798,
+          0.3047
+        ],
+        [
+          0.9746,
+          0.3223
+        ],
+        [
+          0.9395,
+          0.3223
+        ],
+        [
+          0.9342,
+          0.3047
+        ],
+        [
+          0.9342,
+          0.1885
+        ]
+      ],
+      "boundingBox": {
+        "x": 2870,
+        "y": 350,
+        "width": 140,
+        "height": 310
+      },
+      "center": {
+        "x": 2940,
+        "y": 505
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wasserfall"
+      ],
+      "tags": [
+        "animal",
+        "specht am baum"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wasserfall"
+    },
+    {
+      "id": "tier-eichhoernchen-felsen",
+      "title": "Eichhörnchen am Felsen",
+      "description": "Eichhörnchen am Felsen ist in der Waldszene sichtbar.",
+      "story": "Eichhörnchen am Felsen gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "animal",
+      "subcategory": "animal",
+      "level": "object",
+      "polygon": [
+        [
+          2342,
+          440
+        ],
+        [
+          2428,
+          440
+        ],
+        [
+          2440,
+          458
+        ],
+        [
+          2440,
+          572
+        ],
+        [
+          2428,
+          590
+        ],
+        [
+          2342,
+          590
+        ],
+        [
+          2330,
+          572
+        ],
+        [
+          2330,
+          458
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.7624,
+          0.2148
+        ],
+        [
+          0.7904,
+          0.2148
+        ],
+        [
+          0.7943,
+          0.2236
+        ],
+        [
+          0.7943,
+          0.2793
+        ],
+        [
+          0.7904,
+          0.2881
+        ],
+        [
+          0.7624,
+          0.2881
+        ],
+        [
+          0.7585,
+          0.2793
+        ],
+        [
+          0.7585,
+          0.2236
+        ]
+      ],
+      "boundingBox": {
+        "x": 2330,
+        "y": 440,
+        "width": 110,
+        "height": 150
+      },
+      "center": {
+        "x": 2385,
+        "y": 515
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wasserfall"
+      ],
+      "tags": [
+        "animal",
+        "eichhörnchen am felsen"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wasserfall"
+    },
+    {
+      "id": "natural-object-fels-angler",
+      "title": "Felsen des Anglers",
+      "description": "Felsen des Anglers ist in der Waldszene sichtbar.",
+      "story": "Felsen des Anglers gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "natural-object",
+      "subcategory": "natural-object",
+      "level": "object",
+      "polygon": [
+        [
+          2124,
+          1300
+        ],
+        [
+          2476,
+          1300
+        ],
+        [
+          2530,
+          1328
+        ],
+        [
+          2530,
+          1512
+        ],
+        [
+          2476,
+          1540
+        ],
+        [
+          2124,
+          1540
+        ],
+        [
+          2070,
+          1512
+        ],
+        [
+          2070,
+          1328
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.6914,
+          0.6348
+        ],
+        [
+          0.806,
+          0.6348
+        ],
+        [
+          0.8236,
+          0.6484
+        ],
+        [
+          0.8236,
+          0.7383
+        ],
+        [
+          0.806,
+          0.752
+        ],
+        [
+          0.6914,
+          0.752
+        ],
+        [
+          0.6738,
+          0.7383
+        ],
+        [
+          0.6738,
+          0.6484
+        ]
+      ],
+      "boundingBox": {
+        "x": 2070,
+        "y": 1300,
+        "width": 460,
+        "height": 240
+      },
+      "center": {
+        "x": 2300,
+        "y": 1420
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-wasserfall"
+      ],
+      "tags": [
+        "natural-object",
+        "felsen des anglers"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wasserfall"
+    },
+    {
+      "id": "natural-object-wasserbecken",
+      "title": "Wasserbecken am Fall",
+      "description": "Wasserbecken am Fall ist in der Waldszene sichtbar.",
+      "story": "Wasserbecken am Fall gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "natural-object",
+      "subcategory": "natural-object",
+      "level": "object",
+      "polygon": [
+        [
+          2444,
+          1080
+        ],
+        [
+          2988,
+          1080
+        ],
+        [
+          3072,
+          1146
+        ],
+        [
+          3072,
+          1574
+        ],
+        [
+          2988,
+          1640
+        ],
+        [
+          2444,
+          1640
+        ],
+        [
+          2360,
+          1574
+        ],
+        [
+          2360,
+          1146
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.7956,
+          0.5273
+        ],
+        [
+          0.9727,
+          0.5273
+        ],
+        [
+          1.0,
+          0.5596
+        ],
+        [
+          1.0,
+          0.7686
+        ],
+        [
+          0.9727,
+          0.8008
+        ],
+        [
+          0.7956,
+          0.8008
+        ],
+        [
+          0.7682,
+          0.7686
+        ],
+        [
+          0.7682,
+          0.5596
+        ]
+      ],
+      "boundingBox": {
+        "x": 2360,
+        "y": 1080,
+        "width": 712,
+        "height": 560
+      },
+      "center": {
+        "x": 2716,
+        "y": 1360
+      },
+      "occluded": false,
+      "truncated": true,
+      "relatedIds": [
+        "szene-wasserfall"
+      ],
+      "tags": [
+        "natural-object",
+        "wasserbecken am fall"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-wasserfall"
+    },
+    {
+      "id": "gebaeude-baumhaus-rechts",
+      "title": "Baumhaus rechts",
+      "description": "Baumhaus rechts ist in der Waldszene sichtbar.",
+      "story": "Baumhaus rechts gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "building",
+      "subcategory": "building",
+      "level": "object",
+      "polygon": [
+        [
+          2306,
+          30
+        ],
+        [
+          2534,
+          30
+        ],
+        [
+          2570,
+          68
+        ],
+        [
+          2570,
+          322
+        ],
+        [
+          2534,
+          360
+        ],
+        [
+          2306,
+          360
+        ],
+        [
+          2270,
+          322
+        ],
+        [
+          2270,
+          68
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.7507,
+          0.0146
+        ],
+        [
+          0.8249,
+          0.0146
+        ],
+        [
+          0.8366,
+          0.0332
+        ],
+        [
+          0.8366,
+          0.1572
+        ],
+        [
+          0.8249,
+          0.1758
+        ],
+        [
+          0.7507,
+          0.1758
+        ],
+        [
+          0.7389,
+          0.1572
+        ],
+        [
+          0.7389,
+          0.0332
+        ]
+      ],
+      "boundingBox": {
+        "x": 2270,
+        "y": 30,
+        "width": 300,
+        "height": 330
+      },
+      "center": {
+        "x": 2420,
+        "y": 195
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-baumhaus"
+      ],
+      "tags": [
+        "building",
+        "baumhaus rechts"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-baumhaus"
+    },
+    {
+      "id": "architecture-seilbruecke",
+      "title": "Seilbrücke",
+      "description": "Seilbrücke ist in der Waldszene sichtbar.",
+      "story": "Seilbrücke gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "architecture",
+      "subcategory": "architecture",
+      "level": "object",
+      "polygon": [
+        [
+          2578,
+          130
+        ],
+        [
+          2952,
+          130
+        ],
+        [
+          3010,
+          152
+        ],
+        [
+          3010,
+          298
+        ],
+        [
+          2952,
+          320
+        ],
+        [
+          2578,
+          320
+        ],
+        [
+          2520,
+          298
+        ],
+        [
+          2520,
+          152
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.8392,
+          0.0635
+        ],
+        [
+          0.9609,
+          0.0635
+        ],
+        [
+          0.9798,
+          0.0742
+        ],
+        [
+          0.9798,
+          0.1455
+        ],
+        [
+          0.9609,
+          0.1562
+        ],
+        [
+          0.8392,
+          0.1562
+        ],
+        [
+          0.8203,
+          0.1455
+        ],
+        [
+          0.8203,
+          0.0742
+        ]
+      ],
+      "boundingBox": {
+        "x": 2520,
+        "y": 130,
+        "width": 490,
+        "height": 190
+      },
+      "center": {
+        "x": 2765,
+        "y": 225
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-baumhaus"
+      ],
+      "tags": [
+        "architecture",
+        "seilbrücke"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-baumhaus"
+    },
+    {
+      "id": "person-wichtel-baumhaus-links",
+      "title": "Wichtel auf der Seilbrücke",
+      "description": "Wichtel auf der Seilbrücke ist in der Waldszene sichtbar.",
+      "story": "Wichtel auf der Seilbrücke gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "person",
+      "subcategory": "person",
+      "level": "object",
+      "polygon": [
+        [
+          2754,
+          70
+        ],
+        [
+          2846,
+          70
+        ],
+        [
+          2860,
+          92
+        ],
+        [
+          2860,
+          238
+        ],
+        [
+          2846,
+          260
+        ],
+        [
+          2754,
+          260
+        ],
+        [
+          2740,
+          238
+        ],
+        [
+          2740,
+          92
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.8965,
+          0.0342
+        ],
+        [
+          0.9264,
+          0.0342
+        ],
+        [
+          0.931,
+          0.0449
+        ],
+        [
+          0.931,
+          0.1162
+        ],
+        [
+          0.9264,
+          0.127
+        ],
+        [
+          0.8965,
+          0.127
+        ],
+        [
+          0.8919,
+          0.1162
+        ],
+        [
+          0.8919,
+          0.0449
+        ]
+      ],
+      "boundingBox": {
+        "x": 2740,
+        "y": 70,
+        "width": 120,
+        "height": 190
+      },
+      "center": {
+        "x": 2800,
+        "y": 165
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-baumhaus"
+      ],
+      "tags": [
+        "person",
+        "wichtel auf der seilbrücke"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-baumhaus"
+    },
+    {
+      "id": "person-wichtel-baumhaus-rechts",
+      "title": "Wichtel am rechten Brückenende",
+      "description": "Wichtel am rechten Brückenende ist in der Waldszene sichtbar.",
+      "story": "Wichtel am rechten Brückenende gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "person",
+      "subcategory": "person",
+      "level": "object",
+      "polygon": [
+        [
+          2916,
+          50
+        ],
+        [
+          3024,
+          50
+        ],
+        [
+          3040,
+          74
+        ],
+        [
+          3040,
+          226
+        ],
+        [
+          3024,
+          250
+        ],
+        [
+          2916,
+          250
+        ],
+        [
+          2900,
+          226
+        ],
+        [
+          2900,
+          74
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.9492,
+          0.0244
+        ],
+        [
+          0.9844,
+          0.0244
+        ],
+        [
+          0.9896,
+          0.0361
+        ],
+        [
+          0.9896,
+          0.1104
+        ],
+        [
+          0.9844,
+          0.1221
+        ],
+        [
+          0.9492,
+          0.1221
+        ],
+        [
+          0.944,
+          0.1104
+        ],
+        [
+          0.944,
+          0.0361
+        ]
+      ],
+      "boundingBox": {
+        "x": 2900,
+        "y": 50,
+        "width": 140,
+        "height": 200
+      },
+      "center": {
+        "x": 2970,
+        "y": 150
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-baumhaus"
+      ],
+      "tags": [
+        "person",
+        "wichtel am rechten brückenende"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-baumhaus"
+    },
+    {
+      "id": "detail-fenster-baumhaus-rechts",
+      "title": "Leuchtendes Baumhausfenster",
+      "description": "Leuchtendes Baumhausfenster ist in der Waldszene sichtbar.",
+      "story": "Leuchtendes Baumhausfenster gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "architecture",
+      "subcategory": "architecture",
+      "level": "object",
+      "polygon": [
+        [
+          2360,
+          110
+        ],
+        [
+          2430,
+          110
+        ],
+        [
+          2440,
+          122
+        ],
+        [
+          2440,
+          208
+        ],
+        [
+          2430,
+          220
+        ],
+        [
+          2360,
+          220
+        ],
+        [
+          2350,
+          208
+        ],
+        [
+          2350,
+          122
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.7682,
+          0.0537
+        ],
+        [
+          0.791,
+          0.0537
+        ],
+        [
+          0.7943,
+          0.0596
+        ],
+        [
+          0.7943,
+          0.1016
+        ],
+        [
+          0.791,
+          0.1074
+        ],
+        [
+          0.7682,
+          0.1074
+        ],
+        [
+          0.765,
+          0.1016
+        ],
+        [
+          0.765,
+          0.0596
+        ]
+      ],
+      "boundingBox": {
+        "x": 2350,
+        "y": 110,
+        "width": 90,
+        "height": 110
+      },
+      "center": {
+        "x": 2395,
+        "y": 165
+      },
+      "occluded": false,
+      "truncated": false,
+      "relatedIds": [
+        "szene-baumhaus"
+      ],
+      "tags": [
+        "architecture",
+        "leuchtendes baumhausfenster"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-baumhaus"
+    },
+    {
+      "id": "plant-baumkrone-rechts",
+      "title": "Baumkrone rechts",
+      "description": "Baumkrone rechts ist in der Waldszene sichtbar.",
+      "story": "Baumkrone rechts gehört zu einem kleinen Abenteuer im Wichtelwald.",
+      "category": "plant",
+      "subcategory": "plant",
+      "level": "object",
+      "polygon": [
+        [
+          2110,
+          0
+        ],
+        [
+          2942,
+          0
+        ],
+        [
+          3072,
+          54
+        ],
+        [
+          3072,
+          406
+        ],
+        [
+          2942,
+          460
+        ],
+        [
+          2110,
+          460
+        ],
+        [
+          1980,
+          406
+        ],
+        [
+          1980,
+          54
+        ]
+      ],
+      "normalizedPolygon": [
+        [
+          0.6868,
+          0.0
+        ],
+        [
+          0.9577,
+          0.0
+        ],
+        [
+          1.0,
+          0.0264
+        ],
+        [
+          1.0,
+          0.1982
+        ],
+        [
+          0.9577,
+          0.2246
+        ],
+        [
+          0.6868,
+          0.2246
+        ],
+        [
+          0.6445,
+          0.1982
+        ],
+        [
+          0.6445,
+          0.0264
+        ]
+      ],
+      "boundingBox": {
+        "x": 1980,
+        "y": 0,
+        "width": 1092,
+        "height": 460
+      },
+      "center": {
+        "x": 2526,
+        "y": 230
+      },
+      "occluded": false,
+      "truncated": true,
+      "relatedIds": [
+        "szene-baumhaus"
+      ],
+      "tags": [
+        "plant",
+        "baumkrone rechts"
+      ],
+      "confidenceLevel": "high",
+      "annotationNotes": "",
+      "parentId": "szene-baumhaus"
+    }
+  ]
+}
