@@ -5,5 +5,5 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   plugins: [react()],
   // Deployed unter GitHub Pages auf dem Root-Pfad /wimmel-interactive/
-  base: '/wimmel-interactive/',
+  base: '/interactive-wimmel/',
 })
