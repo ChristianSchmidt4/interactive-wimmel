@@ -8,7 +8,7 @@ import type {
 } from '../types';
 
 /** Basis-URL unter der die Szenenordner liegen (relative zu public/). */
-const SCENES_BASE = '/scenes';
+const SCENES_BASE = 'scenes';
 
 /**
  * Lädt die meta.json einer Szene und reichert sie zur Laufzeit an.

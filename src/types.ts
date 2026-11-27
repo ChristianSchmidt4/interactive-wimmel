@@ -116,7 +116,7 @@ export interface Scene {
   id: string;
   /** Die unveränderten Metadaten aus meta.json */
   meta: SceneMeta;
-  /** Absoluter URL-Pfad zum Bild (z.B. "/scenes/schloss-weihnachtsmarkt/scene.png") */
+  /** Relativer URL-Pfad zum Bild (z.B. "scenes/schloss-weihnachtsmarkt/scene.png") */
   imageSrc: string;
   /** Nicht-scene-Annotationen, die als Overlays klickbar sind */
   hotspots: Annotation[];
