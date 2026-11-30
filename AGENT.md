@@ -69,6 +69,37 @@ verhaltensrelevant (alle überlappenden Elemente sollen erreichbar bleiben).
   `src/lib/scenes.ts` liest `title` und `story` aus der Annotation.
 - Fehlt `story`, funktioniert das Spiel weiterhin (nur Hinweis + Lob).
 
+### Qualitätskriterien für Geschichten
+
+Geschichten in `meta.json` müssen **einzigartig und fantasievoll** sein.
+Insbesondere gilt:
+
+1. **Keine Duplikate**: Jede Annotation bekommt eine eigene, individuelle
+   Geschichte. Identische oder fast identische Texte (wie der generische
+   Platzhalter *"gehört zu einem kleinen Abenteuer im Wichtelwald."*) sind
+   **unzulässig** – sie wirken langweilig und enttäuschen die Nutzer:innen.
+2. **Je 6–7 Sätze** pro Story – lang genug für eine kleine Geschichte,
+   kurz genug, um vorgelesen zu werden.
+3. **Kreativ & kindgerecht**: Magische Elemente, sprechende Tiere,
+   charakterstarke Figuren. Vermeide generische Beschreibungen.
+4. **Objektspezifisch**: Die Story muss zum konkreten Objekt passen
+   (z. B. der Bär hat eine andere Geschichte als der Frosch).
+5. **Sprachlich abwechslungsreich**: Verschiedene Satzanfänge, Synonyme,
+   lebendige Verben. Nicht immer mit "Dieses Objekt ist …" beginnen.
+
+**Checkliste beim Überarbeiten gleicher Stories:**
+
+```
+[ ] Alle Geschichten sind eindeutig voneinander verschieden
+[ ] Keine generischen Platzhalter-Texte mehr vorhanden
+[ ] Je Story 6–7 Sätze
+[ ] Fantasievolle, kindgerechte Inhalte
+[ ] Jedes Objekt bekommt seine eigene Identität
+```
+
+Wenn du in `meta.json` Szenen mit zu ähnlichen oder identischen Stories
+findest, überarbeite sie nach obenstehenden Kriterien.
+
 ## Aufgaben (Stand)
 
 - `tasksFor(scene)` in `src/lib/scenes.ts`: Hat eine Szene eine **`task.json`**,
